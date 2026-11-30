@@ -43,6 +43,10 @@ class TestAll(SnowTest):
         processor = avacore.processor_caamlv6.Processor()
         self._test_processor(processor, "IT-21")
 
+    def test_albina_2026_11_30(self):
+        processor = avacore.processor_caamlv6.Processor()
+        self._test_processor(processor, "AT-07")
+
     def test_albina_ampm(self):
         processor = avacore.processor_caamlv5.Processor()
         bulletins = self._test_processor(processor, "IT-32-TN")
