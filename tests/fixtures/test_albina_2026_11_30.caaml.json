@@ -54,7 +54,101 @@
       "bulletinID": "06b6fd19-3d84-419e-885b-7b225fe6b0b3",
       "customData": {
         "ALBINA": {
-          "mainDate": "2026-11-30"
+          "bulletinPhotos": [
+            {
+              "copyright": "Hugo Reindl",
+              "date": "2026-11-27",
+              "locationName": "Bereich Obergurgl",
+              "microRegionId": "AT-07-21",
+              "url": "https://avalanche.report/media_files/AT-07/c2f114f0-d513-4755-b454-45b66f007110.webp"
+            },
+            {
+              "copyright": "Hugo Reindl",
+              "date": "2026-11-27",
+              "locationName": "Bereich Obergurgl",
+              "microRegionId": "AT-07-21",
+              "url": "https://avalanche.report/media_files/AT-07/f3b4e632-a9f0-4970-975e-acd68c9bdb12.webp"
+            },
+            {
+              "copyright": "Hugo Reindl",
+              "date": "2026-11-27",
+              "locationName": "Bereich Obergurgl",
+              "microRegionId": "AT-07-21",
+              "url": "https://avalanche.report/media_files/AT-07/ccd9693c-78d8-40dc-9de3-6e82c26226fd.webp"
+            },
+            {
+              "copyright": "Tobias Holzknecht",
+              "date": "2026-11-29",
+              "locationName": "Rotkogel",
+              "microRegionId": "AT-07-20",
+              "url": "https://avalanche.report/media_files/AT-07/bdef9222-66ac-49f9-856a-a49a48e225d3.webp"
+            }
+          ],
+          "mainDate": "2026-11-30",
+          "tendencyProgression": {
+            "dangerRatings": {
+              "AT-07-12": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-13": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-19": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-20": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-21": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-22": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-23-01": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-23-02": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-24": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-26-01": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-05-03": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ]
+            },
+            "dates": [
+              "2026-11-27",
+              "2026-11-28",
+              "2026-11-29"
+            ]
+          }
         },
         "LWD_Tyrol": {
           "dangerPatterns": [
@@ -207,7 +301,95 @@
       "bulletinID": "5f3fee84-933e-4f90-bc11-3a567e9038ff",
       "customData": {
         "ALBINA": {
-          "mainDate": "2026-11-30"
+          "bulletinPhotos": [
+            {
+              "copyright": "Elisabeth Zangerl",
+              "date": "2026-11-29",
+              "locationName": "Fallerschein",
+              "microRegionId": "AT-07-02-02",
+              "url": "https://avalanche.report/media_files/AT-07/8812c1a4-c846-49db-9a23-f12c67bbafd9.webp"
+            }
+          ],
+          "mainDate": "2026-11-30",
+          "tendencyProgression": {
+            "dangerRatings": {
+              "AT-07-01": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-02-02": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-03": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-04-01": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-07": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-08": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-09": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-10": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-11": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-14-01": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-14-02": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-14-03": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-14-04": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-14-05": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ]
+            },
+            "dates": [
+              "2026-11-27",
+              "2026-11-28",
+              "2026-11-29"
+            ]
+          }
         },
         "LWD_Tyrol": {
           "dangerPatterns": [
@@ -372,7 +554,171 @@
       "bulletinID": "dec6ba73-ee6d-4597-9d62-9079b0a8192a",
       "customData": {
         "ALBINA": {
-          "mainDate": "2026-11-30"
+          "bulletinPhotos": [
+            {
+              "copyright": "Tobias Leitner",
+              "date": "2026-11-28",
+              "locationName": "Suldenspitze - Cima Solda",
+              "microRegionId": "IT-32-BZ-14",
+              "url": "https://avalanche.report/media_files/IT-32-BZ/515f13d8-a3aa-4364-8598-c90d7ac22053.webp"
+            },
+            {
+              "copyright": "Pierpaolo Macconi",
+              "date": "2026-11-28",
+              "locationName": "Kachelstube",
+              "microRegionId": "IT-32-BZ-15",
+              "url": "https://avalanche.report/media_files/IT-32-BZ/b8a46d56-7072-4c8c-bb19-615e75621c9f.webp"
+            },
+            {
+              "copyright": "foto-webcam.eu",
+              "date": "2026-11-27",
+              "locationName": "Weissbrunnferner - Ghiacciaio di Fontana Bianca",
+              "microRegionId": "IT-32-BZ-14",
+              "url": "https://avalanche.report/media_files/IT-32-BZ/4032f1a4-fff1-4524-8c95-64f70ee8c3c2.webp"
+            },
+            {
+              "copyright": "Tobias Leitner",
+              "date": "2026-11-28",
+              "locationName": "Suldenspitze - Cima Solda",
+              "microRegionId": "IT-32-BZ-14",
+              "url": "https://avalanche.report/media_files/IT-32-BZ/6be4bb71-cc90-4835-bd25-601ae230fe08.webp"
+            }
+          ],
+          "mainDate": "2026-11-30",
+          "tendencyProgression": {
+            "dangerRatings": {
+              "IT-32-BZ-01-01": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-01-02": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-02-01": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-02-02": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-03": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-04-01": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-04-02": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-05-01": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-05-02": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-06": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-07-01": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-07-02": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-08-01": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-08-02": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-09": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-10": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-11": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-12": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-13": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-14": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-15": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-18-01": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-18-02": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-19": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "IT-32-BZ-20": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ]
+            },
+            "dates": [
+              "2026-11-27",
+              "2026-11-28",
+              "2026-11-29"
+            ]
+          }
         },
         "LWD_Tyrol": {
           "dangerPatterns": [
@@ -559,7 +905,33 @@
       "bulletinID": "6cd146c4-4569-4144-ab9e-37be5515a951",
       "customData": {
         "ALBINA": {
-          "mainDate": "2026-11-30"
+          "bulletinPhotos": [
+            {
+              "copyright": "foto-webcam.eu",
+              "date": "2026-11-28",
+              "url": "https://avalanche.report/media_files/AT-07/60ba2dc6-4399-455c-bead-1ea6b4f43df1.webp"
+            }
+          ],
+          "mainDate": "2026-11-30",
+          "tendencyProgression": {
+            "dangerRatings": {
+              "AT-07-25": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-26-02": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ]
+            },
+            "dates": [
+              "2026-11-27",
+              "2026-11-28",
+              "2026-11-29"
+            ]
+          }
         },
         "LWD_Tyrol": {
           "dangerPatterns": [
@@ -628,7 +1000,100 @@
       "bulletinID": "37123f78-87b3-4208-b7b0-45cf7544df79",
       "customData": {
         "ALBINA": {
-          "mainDate": "2026-11-30"
+          "bulletinPhotos": [
+            {
+              "copyright": "foto-webcam.eu",
+              "date": "2026-11-28",
+              "url": "https://avalanche.report/media_files/AT-07/8883d103-c412-49c2-a2c5-0718a743f5fc.webp"
+            },
+            {
+              "copyright": "Michael Gasteiger",
+              "date": "2026-11-29",
+              "locationName": "Stanserjoch",
+              "microRegionId": "AT-07-04-02",
+              "url": "https://avalanche.report/media_files/AT-07/f68a3252-ce3d-4b1c-ab6a-1128702dcba4.webp"
+            },
+            {
+              "copyright": "foto-webcam.eu",
+              "date": "2026-11-28",
+              "url": "https://avalanche.report/media_files/AT-07/9bdad654-c870-4ca4-b895-346d29e5ecb9.webp"
+            },
+            {
+              "copyright": "foto-webcam.eu",
+              "date": "2026-11-28",
+              "url": "https://avalanche.report/media_files/AT-07/411661bb-23cf-47f2-9a21-dfbd3f06600b.webp"
+            }
+          ],
+          "mainDate": "2026-11-30",
+          "tendencyProgression": {
+            "dangerRatings": {
+              "AT-07-02-01": [
+                "low",
+                "low",
+                "low"
+              ],
+              "AT-07-04-02": [
+                "low",
+                "low",
+                "low"
+              ],
+              "AT-07-05": [
+                "low",
+                "low",
+                "low"
+              ],
+              "AT-07-06": [
+                "low",
+                "low",
+                "low"
+              ],
+              "AT-07-17-01": [
+                "low",
+                "low",
+                "low"
+              ],
+              "AT-07-17-02": [
+                "low",
+                "low",
+                "low"
+              ],
+              "AT-07-18": [
+                "low",
+                "low",
+                "low"
+              ],
+              "AT-07-27": [
+                "moderate",
+                "moderate",
+                "low"
+              ],
+              "AT-07-28": [
+                "moderate",
+                "moderate",
+                "low"
+              ],
+              "AT-07-29-01": [
+                "moderate",
+                "moderate",
+                "low"
+              ],
+              "AT-07-29-02": [
+                "moderate",
+                "moderate",
+                "low"
+              ],
+              "AT-07-29-03": [
+                "moderate",
+                "moderate",
+                "low"
+              ]
+            },
+            "dates": [
+              "2026-11-27",
+              "2026-11-28",
+              "2026-11-29"
+            ]
+          }
         },
         "LWD_Tyrol": {
           "dangerPatterns": []
@@ -725,7 +1190,47 @@
       "bulletinID": "2cd46200-b0b2-41ee-b0cc-4c9dc4b54636",
       "customData": {
         "ALBINA": {
-          "mainDate": "2026-11-30"
+          "bulletinPhotos": [
+            {
+              "copyright": "ras.bz.it",
+              "date": "2026-11-26",
+              "locationName": "Fennberg",
+              "microRegionId": "IT-32-BZ-16",
+              "url": "https://avalanche.report/media_files/IT-32-BZ/9d70773d-ce2a-4aa3-b843-3dcd2d0a4c13.webp"
+            },
+            {
+              "copyright": "foto-webcam.eu",
+              "date": "2026-11-27",
+              "locationName": "Rittnerhorn - Corno del Renon",
+              "microRegionId": "IT-32-BZ-08-03",
+              "url": "https://avalanche.report/media_files/IT-32-BZ/7f1203c3-2cd7-4072-90be-3f1685a0a474.webp"
+            }
+          ],
+          "mainDate": "2026-11-30",
+          "tendencyProgression": {
+            "dangerRatings": {
+              "IT-32-BZ-08-03": [
+                "low",
+                "low",
+                "low"
+              ],
+              "IT-32-BZ-16": [
+                "low",
+                "low",
+                "low"
+              ],
+              "IT-32-BZ-17": [
+                "low",
+                "low",
+                "low"
+              ]
+            },
+            "dates": [
+              "2026-11-27",
+              "2026-11-28",
+              "2026-11-29"
+            ]
+          }
         },
         "LWD_Tyrol": {
           "dangerPatterns": []
@@ -810,7 +1315,26 @@
       "bulletinID": "a8da1bb8-9994-41cd-b605-d8f78b0a97d2",
       "customData": {
         "ALBINA": {
-          "mainDate": "2026-11-30"
+          "mainDate": "2026-11-30",
+          "tendencyProgression": {
+            "dangerRatings": {
+              "AT-07-15": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ],
+              "AT-07-16": [
+                "moderate",
+                "moderate",
+                "moderate"
+              ]
+            },
+            "dates": [
+              "2026-11-27",
+              "2026-11-28",
+              "2026-11-29"
+            ]
+          }
         },
         "LWD_Tyrol": {
           "dangerPatterns": [

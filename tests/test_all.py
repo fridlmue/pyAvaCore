@@ -45,7 +45,11 @@ class TestAll(SnowTest):
 
     def test_albina_2026_11_30(self):
         processor = avacore.processor_caamlv6.Processor()
-        self._test_processor(processor, "AT-07")
+        bulletins = self._test_processor(processor, "AT-07")
+        albina = bulletins[0].customData["ALBINA"]
+        self.assertEqual(albina["mainDate"], "2026-11-30")
+        self.assertIn("bulletinPhotos", albina)
+        self.assertIn("tendencyProgression", albina)
 
     def test_albina_ampm(self):
         processor = avacore.processor_caamlv5.Processor()
