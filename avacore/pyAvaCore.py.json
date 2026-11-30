@@ -1199,7 +1199,7 @@
       {
         "name": "ARSO METEO",
         "url": {
-          "si": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/",
+          "sl": "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/",
           "en": "https://meteo.arso.gov.si/met/en/weather/bulletin/mountain/avalanche/bulletin/",
           "api": "https://static.si.lawinen-warnung.eu/bulletins/latest/{region}_{lang}_CAAMLv6.json",
           "api:date": "https://static.si.lawinen-warnung.eu/bulletins/{date}/{date}_{region}_{lang}_CAAMLv6.json",
@@ -1207,7 +1207,7 @@
             "en",
             "de",
             "it",
-            "si"
+            "sl"
           ],
           "mail": "mailto:plaz.arso@gov.si",
           "facebook": "https://www.facebook.com/ArsoVreme/",
