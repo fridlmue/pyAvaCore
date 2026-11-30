@@ -68,9 +68,8 @@ class Bulletins:
     def append_main_date(self):
         for bulletin in self.bulletins:
             bulletin.customData = bulletin.customData or {}
-            bulletin.customData.update(
-                dict(ALBINA=dict(mainDate=bulletin.main_date().isoformat()))
-            )
+            albina = bulletin.customData.setdefault("ALBINA", {})
+            albina["mainDate"] = bulletin.main_date().isoformat()
 
     def main_date(self) -> date:
         """
