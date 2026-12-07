@@ -35,6 +35,16 @@ ASPECTS = ["N", "NE", "E", "SE", "S", "SW", "W", "NW"]
 
 PERIODS = {
     "allday": "all_day",
+    "morning": "earlier",
+    "afternoon": "later",
+}
+
+# "tendencja bez zmian", "tendencja rosnąca" seen on lawiny.topr.pl;
+# "malejąca" assumed as the counterpart of "rosnąca"
+TENDENCIES = {
+    "bez zmian": "steady",
+    "rosnąca": "increasing",
+    "malejąca": "decreasing",
 }
 
 
@@ -99,7 +109,10 @@ class Processor(HtmlProcessor):
         bulletin.tendency = [
             Tendency(
                 comment=tendency,
-                tendencyType="steady" if "bez zmian" in tendency else None,
+                tendencyType=next(
+                    (t for text, t in TENDENCIES.items() if text in tendency.lower()),
+                    None,
+                ),
             )
         ]
 

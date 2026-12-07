@@ -191,6 +191,26 @@ class TestAll(SnowTest):
         bulletins = self._test_processor(processor, "PL-12")
         self.assertEqual("2026-11-26", bulletins.main_date().isoformat())
 
+    def test_PL_12_2026_12_07(self):
+        # morning/afternoon periods instead of allday
+        processor = avacore.processor_PL_12.Processor()
+        bulletins = self._test_processor(processor, "PL-12")
+        self.assertEqual("2026-12-08", bulletins.main_date().isoformat())
+        [bulletin] = bulletins.bulletins
+        self.assertEqual(
+            ["earlier", "later"],
+            [r.validTimePeriod for r in bulletin.dangerRatings],
+        )
+        self.assertEqual(
+            [
+                ("earlier", "no_distinct_avalanche_problem"),
+                ("later", "persistent_weak_layers"),
+                ("later", "wind_slab"),
+            ],
+            [(p.validTimePeriod, p.problemType) for p in bulletin.avalancheProblems],
+        )
+        self.assertEqual("increasing", bulletin.tendency[0].tendencyType)
+
     def test_PL_2026_10_16(self):
         processor = avacore.processor_PL.Processor()
         self._test_processor(processor, "PL")

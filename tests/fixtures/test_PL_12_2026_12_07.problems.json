@@ -1,0 +1,35 @@
+{
+  "avalancheProblems": {
+    "PL-12": [
+      "no_distinct_avalanche_problem",
+      "persistent_weak_layers",
+      "wind_slab"
+    ],
+    "PL-12:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "PL-12:high": [
+      "no_distinct_avalanche_problem",
+      "persistent_weak_layers",
+      "wind_slab"
+    ],
+    "PL-12:high:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "PL-12:high:pm": [
+      "persistent_weak_layers",
+      "wind_slab"
+    ],
+    "PL-12:low": [
+      "no_distinct_avalanche_problem"
+    ],
+    "PL-12:low:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "PL-12:low:pm": [],
+    "PL-12:pm": [
+      "persistent_weak_layers",
+      "wind_slab"
+    ]
+  }
+}
