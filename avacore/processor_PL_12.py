@@ -138,12 +138,14 @@ class Processor(HtmlProcessor):
                 rating.set_mainValue_int(values[0])
                 bulletin.dangerRatings.append(rating)
             else:
-                bound = re.search(r'class="elevation-text"[^>]*>(\d+)<', danger_icon)
+                # a metre value, or the treeline icon with no number
+                match = re.search(r'class="elevation-text"[^>]*>(\d+)<', danger_icon)
+                bound = match.group(1) if match else "treeline"
                 for value, elevation in zip(
                     values,
                     [
-                        Elevation(lowerBound=bound.group(1)),
-                        Elevation(upperBound=bound.group(1)),
+                        Elevation(lowerBound=bound),
+                        Elevation(upperBound=bound),
                     ],
                 ):
                     rating = DangerRating(

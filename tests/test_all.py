@@ -211,6 +211,23 @@ class TestAll(SnowTest):
         )
         self.assertEqual("increasing", bulletin.tendency[0].tendencyType)
 
+    def test_PL_12_2026_12_10(self):
+        # danger rating split at the treeline (icon, no metre value)
+        processor = avacore.processor_PL_12.Processor()
+        bulletins = self._test_processor(processor, "PL-12")
+        self.assertEqual("2026-12-11", bulletins.main_date().isoformat())
+        [bulletin] = bulletins.bulletins
+        self.assertEqual(
+            [
+                ("moderate", "treeline", None),
+                ("low", None, "treeline"),
+            ],
+            [
+                (r.mainValue, r.elevation.lowerBound, r.elevation.upperBound)
+                for r in bulletin.dangerRatings
+            ],
+        )
+
     def test_PL_2026_10_16(self):
         processor = avacore.processor_PL.Processor()
         self._test_processor(processor, "PL")
