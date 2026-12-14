@@ -38,7 +38,8 @@
             "fr",
             "es",
             "ca",
-            "oc"
+            "oc",
+            "sl"
           ],
           "mail": "mailto:lawine@ktn.gv.at",
           "facebook": "https://www.facebook.com/Lawinenwarndienst-Krnten-182262981858129/"
@@ -178,7 +179,8 @@
             "fr",
             "es",
             "ca",
-            "oc"
+            "oc",
+            "sl"
           ],
           "mail": "mailto:lawine@tirol.gv.at",
           "telegram:de": "https://t.me/lawinenwarndienst_tirol",
@@ -308,7 +310,7 @@
     "id": "ES-AR",
     "aws": [
       {
-        "name": "Centro de Aludes de Aragón",
+        "name": "Aludes Aragón, Gobierno Aragón",
         "url": {
           "es": "https://aludes.aragon.es/",
           "api": "https://static-aludes.aragon.es/bulletins/latest/{region}_{lang}_CAAMLv6.json",
@@ -708,7 +710,8 @@
             "fr",
             "es",
             "ca",
-            "oc"
+            "oc",
+            "sl"
           ],
           "whatsapp:de": "https://whatsapp.com/channel/0029VbBQNt9GzzKZNXIFjG0S",
           "whatsapp:it": "https://whatsapp.com/channel/0029VbBFSLlFCCoSZm1c2U0e",
@@ -757,7 +760,8 @@
             "fr",
             "es",
             "ca",
-            "oc"
+            "oc",
+            "sl"
           ],
           "telegram:de": "https://t.me/lawinenwarndienst_trentino",
           "telegram:it": "https://t.me/servizio_valanghe_trento",
