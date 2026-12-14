@@ -35,6 +35,16 @@ ASPECTS = ["N", "NE", "E", "SE", "S", "SW", "W", "NW"]
 
 PERIODS = {
     "allday": "all_day",
+    "morning": "earlier",
+    "afternoon": "later",
+}
+
+# "tendencja bez zmian", "tendencja rosnąca" seen on lawiny.topr.pl;
+# "malejąca" assumed as the counterpart of "rosnąca"
+TENDENCIES = {
+    "bez zmian": "steady",
+    "rosnąca": "increasing",
+    "malejąca": "decreasing",
 }
 
 
@@ -99,7 +109,10 @@ class Processor(HtmlProcessor):
         bulletin.tendency = [
             Tendency(
                 comment=tendency,
-                tendencyType="steady" if "bez zmian" in tendency else None,
+                tendencyType=next(
+                    (t for text, t in TENDENCIES.items() if text in tendency.lower()),
+                    None,
+                ),
             )
         ]
 
@@ -125,12 +138,14 @@ class Processor(HtmlProcessor):
                 rating.set_mainValue_int(values[0])
                 bulletin.dangerRatings.append(rating)
             else:
-                bound = re.search(r'class="elevation-text"[^>]*>(\d+)<', danger_icon)
+                # a metre value, or the treeline icon with no number
+                match = re.search(r'class="elevation-text"[^>]*>(\d+)<', danger_icon)
+                bound = match.group(1) if match else "treeline"
                 for value, elevation in zip(
                     values,
                     [
-                        Elevation(lowerBound=bound.group(1)),
-                        Elevation(upperBound=bound.group(1)),
+                        Elevation(lowerBound=bound),
+                        Elevation(upperBound=bound),
                     ],
                 ):
                     rating = DangerRating(
