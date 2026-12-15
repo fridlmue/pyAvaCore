@@ -101,7 +101,7 @@ At the moment the following regions are supported with the localization versions
 
 ### RegionIDs
 
-The IDs for the different regions currently supported can be found [here](REGIONS.md).
+Region IDs follow the [EAWS regions](https://gitlab.com/eaws/eaws-regions) (names: [micro-regions_names/en.json](https://gitlab.com/eaws/eaws-regions/-/blob/master/public/micro-regions_names/en.json), map: https://regions.avalanches.org/).
 
 ## Credits
 

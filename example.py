@@ -7,7 +7,7 @@ from avacore import pyAvaCore
 print("Enter region ID to print report:")
 region_id = input("(e.g. 'FR-01' or 'AT-07-05'): ")
 
-# Supported region ID's are listed in the REGIONS.md file
+# Region IDs follow the EAWS regions: https://gitlab.com/eaws/eaws-regions
 if region_id == "":
     region_id = "AT-07-01"
 
