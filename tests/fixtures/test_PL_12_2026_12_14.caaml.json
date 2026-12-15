@@ -1,0 +1,92 @@
+{
+  "bulletins": [
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "problemType": "persistent_weak_layers",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "treeline"
+          },
+          "problemType": "wind_slab",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "bulletinID": "PLTOPR263076",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-15"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "highlights": "Snowfall and strong winds throughout the day have created many fresh snow deposits lying on top of an \u201colder,\u201d harder layer; this situation adversely affects the stability of the snowpack. Pay special attention to areas with drifted snow in all concave formations, beneath ridges, beneath cliffs, and on vast snowfields. \n[ATTENTION: The translation is automatic]",
+      "lang": "en",
+      "publicationTime": "2026-12-14T17:21:00+01:00",
+      "regions": [
+        {
+          "name": "Tatry Wysokie",
+          "regionID": "PL-12-01"
+        },
+        {
+          "name": "Tatry Zachodnie",
+          "regionID": "PL-12-02"
+        }
+      ],
+      "source": {
+        "provider": {
+          "contactPerson": {
+            "name": "Marcin Witek"
+          },
+          "name": "Tatrza\u0144skie OPR",
+          "website": "https://lawiny.topr.pl/en/home-english/"
+        }
+      },
+      "tendency": [
+        {
+          "tendencyType": "steady"
+        }
+      ],
+      "validTime": {
+        "endTime": "2026-12-15T20:00:00+01:00",
+        "startTime": "2026-12-14T17:00:00+01:00"
+      }
+    }
+  ]
+}
