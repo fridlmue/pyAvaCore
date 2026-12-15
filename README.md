@@ -82,7 +82,7 @@ At the moment the following regions are supported with the localization versions
 - ES Pyrenees Basque (http://www.aemet.es/xml/montana/p18tarn1.xml) (ES)
 - ES Pyrenees Catalan (https://bpa.icgc.cat) (ES)
 - ES Val d'Aran (https://lauegi.conselharan.org/) (EN/DE)
-- FR (https://meteofrance.com/meteo-montagne) (FR)
+- FR (https://meteofrance.com/meteo-montagne) (FR) – set `METEOFRANCE_API_KEY` or `METEOFRANCE_APPLICATION_ID` to use the [official API](https://portail-api.meteofrance.fr/web/en/api/DonneesPubliquesBRA)
 - GB (https://www.sais.gov.uk/) (EN)
 - IS (https://en.vedur.is/avalanches/forecast) (IS/EN)
 - IT Bolzano (https://avalanche.report) (EN/DE)

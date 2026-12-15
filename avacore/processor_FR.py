@@ -14,12 +14,16 @@ along with pyAvaCore. If not, see <http://www.gnu.org/licenses/>.
 """
 
 from datetime import datetime
+import json
+import os
+import time
 from urllib.error import HTTPError
 from urllib.request import urlopen, Request
 import logging
 import re
 import string
 import typing
+from typing import Dict, Optional
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
@@ -34,8 +38,59 @@ from avacore.avabulletins import Bulletins
 from avacore.processor import XmlProcessor
 
 
+# Official Météo-France API "DonneesPubliquesBRA", see
+# https://portail-api.meteofrance.fr/web/en/api/DonneesPubliquesBRA
+API_URL = "https://public-api.meteofrance.fr/public/DPBRA/v1/massif/BRA?id-massif={micro_region}&format=xml"
+TOKEN_URL = "https://portail-api.meteofrance.fr/token"
+
+
 class Processor(XmlProcessor):
+    """
+    Uses the official Météo-France API when credentials are configured:
+
+    - METEOFRANCE_API_KEY: API key, sent as "apikey" header
+    - METEOFRANCE_APPLICATION_ID: application ID (base64 client_id:client_secret),
+      used to obtain an OAuth2 token via client_credentials
+
+    Without credentials, falls back to the meteofrance.com website API.
+    """
+
+    _oauth_token: Optional[str] = None
+    _oauth_token_expires: float = 0.0
+
+    def _official_auth_header(self) -> Optional[Dict[str, str]]:
+        if api_key := os.getenv("METEOFRANCE_API_KEY"):
+            return {"apikey": api_key}
+        if application_id := os.getenv("METEOFRANCE_APPLICATION_ID"):
+            if not self._oauth_token or time.time() >= self._oauth_token_expires:
+                req = Request(
+                    TOKEN_URL,
+                    data=b"grant_type=client_credentials",
+                    headers={"Authorization": "Basic " + application_id},
+                )
+                logging.info("Fetching %s", req.full_url)
+                with urlopen(req) as response:
+                    token = json.load(response)
+                self._oauth_token = token["access_token"]
+                self._oauth_token_expires = (
+                    time.time() + int(token.get("expires_in", 3600)) - 60
+                )
+            return {"Authorization": "Bearer " + self._oauth_token}
+        return None
+
     def _fetch_url(self, url, headers) -> str:
+        if url.startswith(API_URL.split("?")[0]):
+            auth = self._official_auth_header() or {}
+            req = Request(url, headers={**headers, **auth})
+        else:
+            req = Request(url, headers=headers)
+            req.add_header("Authorization", "Bearer " + self._website_token())
+        logging.info("Fetching %s", req.full_url)
+        with urlopen(req) as response_content:
+            return response_content.read().decode("utf-8")
+
+    @staticmethod
+    def _website_token() -> str:
         with urlopen("https://meteofrance.com/") as response:
             session_cookie_raw = response.getheader("Set-Cookie")
         session_cookie = re.sub("mfsession=", "", session_cookie_raw.split(";")[0])
@@ -49,19 +104,15 @@ class Processor(XmlProcessor):
                 c_a = "A" if c.isupper() else "a"
                 index = ord(c) - ord(c_a)
                 access_token += chr(ord(c_a) + (index + shift_by) % 26)
-
-        req = Request(url, headers=headers)
-        req.add_header("Authorization", "Bearer " + access_token)
-        logging.info("Fetching %s", req.full_url)
-        with urlopen(req) as response_content:
-            return response_content.read().decode("utf-8")
+        return access_token
 
     def process_bulletin(self, region_id: str) -> Bulletins:
         if region_id == "FR":
             return self.process_all_reports_fr()
-        url = self.url.format(
-            micro_region=region_id.removeprefix("FR-").lstrip("0") or "0"
-        )
+        url = self.url
+        if self._official_auth_header() is not None:
+            url = API_URL
+        url = url.format(micro_region=region_id.removeprefix("FR-").lstrip("0") or "0")
         root = self._fetch_xml(url, {})
         return self.parse_xml(region_id, root)
 

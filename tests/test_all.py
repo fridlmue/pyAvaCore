@@ -132,6 +132,60 @@ class TestAll(SnowTest):
         self.assertEqual(len(bulletins.bulletins), 1)
         self.assertTrue(processor.raw_data.startswith("<ROOT>"))
 
+    def test_FR_official_api_key(self):
+        xml = (self._fixture("xml").parent / "test_FR.xml").read_text(encoding="utf-8")
+        requests = []
+
+        def urlopen(req):
+            requests.append(req)
+            return mock.MagicMock(
+                __enter__=lambda s: io.BytesIO(xml.encode("utf-8")),
+                __exit__=lambda *a: None,
+            )
+
+        processor = avacore.processor_FR.Processor()
+        processor.url = "https://example.com/BRA_{micro_region}.xml"
+        with (
+            mock.patch.dict("os.environ", {"METEOFRANCE_API_KEY": "secret"}),
+            mock.patch.object(avacore.processor_FR, "urlopen", side_effect=urlopen),
+        ):
+            bulletins = processor.process_bulletin("FR-04")
+        self.assertEqual(len(bulletins.bulletins), 1)
+        self.assertEqual(
+            requests[0].full_url,
+            "https://public-api.meteofrance.fr/public/DPBRA/v1/massif/BRA?id-massif=4&format=xml",
+        )
+        self.assertEqual(requests[0].get_header("Apikey"), "secret")
+
+    def test_FR_official_oauth_token(self):
+        xml = (self._fixture("xml").parent / "test_FR.xml").read_text(encoding="utf-8")
+        requests = []
+
+        def urlopen(req):
+            requests.append(req)
+            body = (
+                b'{"access_token": "tok", "expires_in": 3600}'
+                if req.full_url == avacore.processor_FR.TOKEN_URL
+                else xml.encode("utf-8")
+            )
+            return mock.MagicMock(
+                __enter__=lambda s: io.BytesIO(body), __exit__=lambda *a: None
+            )
+
+        processor = avacore.processor_FR.Processor()
+        with (
+            mock.patch.dict("os.environ", {"METEOFRANCE_APPLICATION_ID": "appid"}),
+            mock.patch.object(avacore.processor_FR, "urlopen", side_effect=urlopen),
+        ):
+            processor.process_bulletin("FR-04")
+            processor.process_bulletin("FR-05")
+        token_requests = [
+            r for r in requests if r.full_url == avacore.processor_FR.TOKEN_URL
+        ]
+        self.assertEqual(len(token_requests), 1)
+        self.assertEqual(token_requests[0].get_header("Authorization"), "Basic appid")
+        self.assertEqual(requests[-1].get_header("Authorization"), "Bearer tok")
+
     def test_FR_propagates_other_http_errors(self):
         def fetch_url(url, headers):
             raise HTTPError(url, 500, "Server Error", {}, None)
