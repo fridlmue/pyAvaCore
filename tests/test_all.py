@@ -4,7 +4,6 @@ from unittest import mock
 from urllib.error import HTTPError
 from tests import SnowTest
 import avacore.processor_AD
-import avacore.processor_caamlv5
 import avacore.processor_caamlv6
 import avacore.processor_ES_CT
 import avacore.processor_CZ
@@ -35,10 +34,6 @@ class TestAll(SnowTest):
         processor = avacore.processor_caamlv6.Processor2022()
         self._test_processor(processor, "AT-07")
 
-    def test_IT_AINEVA(self):
-        processor = avacore.processor_caamlv5.Processor()
-        self._test_processor(processor, "IT-21")
-
     def test_albina_2023_11_27(self):
         processor = avacore.processor_caamlv6.Processor()
         self._test_processor(processor, "IT-21")
@@ -50,25 +45,6 @@ class TestAll(SnowTest):
         self.assertEqual(albina["mainDate"], "2026-11-30")
         self.assertIn("bulletinPhotos", albina)
         self.assertIn("tendencyProgression", albina)
-
-    def test_albina_ampm(self):
-        processor = avacore.processor_caamlv5.Processor()
-        bulletins = self._test_processor(processor, "IT-32-TN")
-        self.assertEqual(bulletins.main_date().isoformat(), "2021-02-22")
-
-    def test_albina_elevation_band(self):
-        processor = avacore.processor_caamlv5.Processor()
-        self._test_processor(processor, "AT-07")
-
-    def test_albina_ratings(self):
-        processor = avacore.processor_caamlv5.Processor()
-        bulletins = self._test_processor(processor, "IT-32-BZ")
-        self.assertEqual(bulletins.main_date().isoformat(), "2022-03-22")
-
-    def test_albina(self):
-        processor = avacore.processor_caamlv5.Processor()
-        bulletins = self._test_processor(processor, "AT-07")
-        self.assertEqual(bulletins.main_date().isoformat(), "2021-02-10")
 
     def test_CH_2023_11_27(self):
         processor = avacore.processor_caamlv6.Processor()
