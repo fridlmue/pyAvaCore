@@ -7,9 +7,11 @@
       },
       "avalancheProblems": [
         {
+          "avalancheSize": 1,
           "problemType": "wind_slab"
         },
         {
+          "avalancheSize": 1,
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -61,6 +63,7 @@
       },
       "avalancheProblems": [
         {
+          "avalancheSize": 1,
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -112,6 +115,7 @@
       },
       "avalancheProblems": [
         {
+          "avalancheSize": 1,
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -163,6 +167,7 @@
       },
       "avalancheProblems": [
         {
+          "avalancheSize": 1,
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -174,10 +179,16 @@
       },
       "dangerRatings": [
         {
+          "elevation": {
+            "upperBound": "2400"
+          },
           "mainValue": "low",
           "validTimePeriod": "all_day"
         },
         {
+          "elevation": {
+            "lowerBound": "2400"
+          },
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
         }
@@ -308,6 +319,7 @@
       },
       "avalancheProblems": [
         {
+          "avalancheSize": 1,
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -319,10 +331,16 @@
       },
       "dangerRatings": [
         {
+          "elevation": {
+            "upperBound": "2400"
+          },
           "mainValue": "low",
           "validTimePeriod": "all_day"
         },
         {
+          "elevation": {
+            "lowerBound": "2400"
+          },
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
         }

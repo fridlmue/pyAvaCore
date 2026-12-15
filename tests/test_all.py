@@ -1,8 +1,11 @@
+import copy
 import datetime
+import json
 import io
 from unittest import mock
 from urllib.error import HTTPError
 from tests import SnowTest
+from avacore.avabulletin import Elevation
 import avacore.processor_AD
 import avacore.processor_caamlv6
 import avacore.processor_ES_CT
@@ -61,6 +64,92 @@ class TestAll(SnowTest):
     def test_ES_CT_2026_02_28(self):
         processor = avacore.processor_ES_CT.Processor()
         self._test_processor(processor, "ES-CT-L")
+
+    def test_ES_CT_distribution(self):
+        data = self._fixture("png").read_bytes()
+        aspects, elevation = avacore.processor_ES_CT.parse_distribution(data)
+        self.assertEqual(aspects, ["N", "NE", "E", "W", "NW"])
+        self.assertEqual(elevation, Elevation(lowerBound="2100"))
+
+    def test_ES_CT_distribution_band(self):
+        data = self._fixture("png").read_bytes()
+        aspects, elevation = avacore.processor_ES_CT.parse_distribution(data)
+        self.assertEqual(aspects, ["NE", "E", "SE", "S"])
+        self.assertEqual(elevation, Elevation(lowerBound="2100"))
+
+    def test_ES_CT_danger_elevations(self):
+        parse = avacore.processor_ES_CT.parse_danger_elevations
+        self.assertEqual(
+            parse("MARCAT (3) per damunt de 2.200 m.\nMODERAT (2) per sota."),
+            {3: Elevation(lowerBound="2200"), 2: Elevation(upperBound="2200")},
+        )
+        self.assertEqual(
+            parse("FEBLE (1) per sota de 2.400 m\nMODERAT (2) per damunt\n"),
+            {1: Elevation(upperBound="2400"), 2: Elevation(lowerBound="2400")},
+        )
+        self.assertEqual(
+            parse(
+                "MARCAT (3), per damunt del límit del bosc.\nMODERAT (2), a la resta."
+            ),
+            {3: Elevation(lowerBound="treeline"), 2: Elevation(upperBound="treeline")},
+        )
+        self.assertEqual(
+            parse("LIMITADO (2) por encima de 2.200 m.\nDÉBIL (1) por debajo."),
+            {2: Elevation(lowerBound="2200"), 1: Elevation(upperBound="2200")},
+        )
+        # time-of-day and next-day splits are not elevation splits
+        self.assertEqual(parse("MODERAT (2) dimarts.\nMARCAT (3) dimecres."), {})
+        self.assertEqual(parse("MODERAT (2) a migdia,\nFEBLE (1) la resta"), {})
+        self.assertEqual(parse(None), {})
+
+    def test_ES_CT_process_bulletin(self):
+        fixtures = self._fixture().parent
+        data = json.loads(
+            (fixtures / "test_ES_CT_2026_02_28.json").read_text(encoding="utf-8")
+        )
+        data_ca = copy.deepcopy(data)
+        data_ca[0]["perill_text"] = (
+            "MODERAT (2) per sobre de 2.200 m.\nFEBLE (1) per sota."
+        )
+        data[0]["grau_perill_secundari"] = "1"
+        png = (fixtures / "test_ES_CT_distribution.png").read_bytes()
+        urls = []
+
+        def fetch_json(url, headers):
+            urls.append(url)
+            return data_ca if url.endswith(";1") else data
+
+        def urlopen(url):
+            urls.append(url)
+            return mock.MagicMock(
+                __enter__=lambda s: io.BytesIO(png), __exit__=lambda *a: None
+            )
+
+        processor = avacore.processor_ES_CT.Processor()
+        processor.url = (
+            "https://bpa.icgc.cat/api/apiext/butlletiglobal?values=2026-02-28;3"
+        )
+        with (
+            mock.patch.object(processor, "_fetch_json", side_effect=fetch_json),
+            mock.patch.object(avacore.processor_ES_CT, "urlopen", side_effect=urlopen),
+        ):
+            bulletins = processor.process_bulletin("ES-CT-L")
+        self.assertIn(
+            "https://bpa.icgc.cat/butlletigenerator/assets/Distribucio_2026-02-28_Zona_1_Situacio_2.png",
+            urls,
+        )
+        bulletin = bulletins.bulletins[0]
+        self.assertEqual(
+            [(r.mainValue, r.elevation) for r in bulletin.dangerRatings],
+            [
+                ("moderate", Elevation(lowerBound="2200")),
+                ("low", Elevation(upperBound="2200")),
+            ],
+        )
+        problem = bulletin.avalancheProblems[0]
+        self.assertEqual(problem.aspects, ["N", "NE", "E", "W", "NW"])
+        self.assertEqual(problem.elevation, Elevation(lowerBound="2100"))
+        self.assertEqual(problem.avalancheSize, 1)
 
     def test_CZ(self):
         processor = avacore.processor_CZ.Processor()

@@ -3,9 +3,11 @@
     {
       "avalancheProblems": [
         {
+          "avalancheSize": 1,
           "problemType": "wind_slab"
         },
         {
+          "avalancheSize": 2,
           "problemType": "gliding_snow"
         }
       ],
@@ -44,9 +46,11 @@
     {
       "avalancheProblems": [
         {
+          "avalancheSize": 2,
           "problemType": "gliding_snow"
         },
         {
+          "avalancheSize": 1,
           "problemType": "wind_slab"
         }
       ],
@@ -89,9 +93,11 @@
     {
       "avalancheProblems": [
         {
+          "avalancheSize": 2,
           "problemType": "gliding_snow"
         },
         {
+          "avalancheSize": 1,
           "problemType": "wind_slab"
         }
       ],
@@ -134,9 +140,11 @@
     {
       "avalancheProblems": [
         {
+          "avalancheSize": 2,
           "problemType": "gliding_snow"
         },
         {
+          "avalancheSize": 1,
           "problemType": "wind_slab"
         }
       ],
@@ -179,9 +187,11 @@
     {
       "avalancheProblems": [
         {
+          "avalancheSize": 1,
           "problemType": "wind_slab"
         },
         {
+          "avalancheSize": 2,
           "problemType": "gliding_snow"
         }
       ],
@@ -224,12 +234,15 @@
     {
       "avalancheProblems": [
         {
+          "avalancheSize": 2,
           "problemType": "gliding_snow"
         },
         {
+          "avalancheSize": 1,
           "problemType": "wind_slab"
         },
         {
+          "avalancheSize": 1,
           "problemType": "wet_snow"
         }
       ],
@@ -272,9 +285,11 @@
     {
       "avalancheProblems": [
         {
+          "avalancheSize": 2,
           "problemType": "gliding_snow"
         },
         {
+          "avalancheSize": 1,
           "problemType": "wind_slab"
         }
       ],
