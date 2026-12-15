@@ -1,33 +1,64 @@
 {
   "avalancheProblems": {
-    "PL-12": [
+    "PL-12-01": [
       "no_distinct_avalanche_problem",
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "PL-12:am": [
+    "PL-12-01:am": [
       "no_distinct_avalanche_problem"
     ],
-    "PL-12:high": [
+    "PL-12-01:high": [
       "no_distinct_avalanche_problem",
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "PL-12:high:am": [
+    "PL-12-01:high:am": [
       "no_distinct_avalanche_problem"
     ],
-    "PL-12:high:pm": [
+    "PL-12-01:high:pm": [
       "persistent_weak_layers",
       "wind_slab"
     ],
-    "PL-12:low": [
+    "PL-12-01:low": [
       "no_distinct_avalanche_problem"
     ],
-    "PL-12:low:am": [
+    "PL-12-01:low:am": [
       "no_distinct_avalanche_problem"
     ],
-    "PL-12:low:pm": [],
-    "PL-12:pm": [
+    "PL-12-01:low:pm": [],
+    "PL-12-01:pm": [
+      "persistent_weak_layers",
+      "wind_slab"
+    ],
+    "PL-12-02": [
+      "no_distinct_avalanche_problem",
+      "persistent_weak_layers",
+      "wind_slab"
+    ],
+    "PL-12-02:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "PL-12-02:high": [
+      "no_distinct_avalanche_problem",
+      "persistent_weak_layers",
+      "wind_slab"
+    ],
+    "PL-12-02:high:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "PL-12-02:high:pm": [
+      "persistent_weak_layers",
+      "wind_slab"
+    ],
+    "PL-12-02:low": [
+      "no_distinct_avalanche_problem"
+    ],
+    "PL-12-02:low:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "PL-12-02:low:pm": [],
+    "PL-12-02:pm": [
       "persistent_weak_layers",
       "wind_slab"
     ]

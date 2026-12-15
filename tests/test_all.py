@@ -246,51 +246,60 @@ class TestAll(SnowTest):
         processor.fetch_time_dependant = False
         self._test_processor(processor, "NO-3016")
 
-    def test_PL_12_2026_11_24(self):
+    def test_PL_12_2026_11_20(self):
+        # separate bulletins for Tatry Wysokie and Tatry Zachodnie
         processor = avacore.processor_PL_12.Processor()
         bulletins = self._test_processor(processor, "PL-12")
-        self.assertEqual("2026-11-25", bulletins.main_date().isoformat())
-
-    def test_PL_12_2026_11_25(self):
-        processor = avacore.processor_PL_12.Processor()
-        bulletins = self._test_processor(processor, "PL-12")
-        self.assertEqual("2026-11-26", bulletins.main_date().isoformat())
+        self.assertEqual("2026-11-21", bulletins.main_date().isoformat())
+        self.assertEqual(
+            [["PL-12-01"], ["PL-12-02"]],
+            [b.get_region_list() for b in bulletins.bulletins],
+        )
+        self.assertEqual(
+            [
+                ("earlier", "considerable", "1700", None),
+                ("earlier", "moderate", None, "1700"),
+                ("later", "moderate", "1800", None),
+                ("later", "low", None, "1800"),
+            ],
+            [
+                (
+                    r.validTimePeriod,
+                    r.mainValue,
+                    r.elevation.lowerBound,
+                    r.elevation.upperBound,
+                )
+                for r in bulletins.bulletins[0].dangerRatings
+            ],
+        )
+        self.assertEqual(
+            ["steady", "increasing"],
+            [b.tendency[0].tendencyType for b in bulletins.bulletins],
+        )
 
     def test_PL_12_2026_12_07(self):
-        # morning/afternoon periods instead of allday
+        # morning/afternoon periods
         processor = avacore.processor_PL_12.Processor()
         bulletins = self._test_processor(processor, "PL-12")
         self.assertEqual("2026-12-08", bulletins.main_date().isoformat())
         [bulletin] = bulletins.bulletins
+        self.assertEqual(["PL-12-01", "PL-12-02"], bulletin.get_region_list())
         self.assertEqual(
             ["earlier", "later"],
             [r.validTimePeriod for r in bulletin.dangerRatings],
         )
-        self.assertEqual(
-            [
-                ("earlier", "no_distinct_avalanche_problem"),
-                ("later", "persistent_weak_layers"),
-                ("later", "wind_slab"),
-            ],
-            [(p.validTimePeriod, p.problemType) for p in bulletin.avalancheProblems],
-        )
-        self.assertEqual("increasing", bulletin.tendency[0].tendencyType)
 
-    def test_PL_12_2026_12_10(self):
-        # danger rating split at the treeline (icon, no metre value)
+    def test_PL_12_2026_12_14(self):
         processor = avacore.processor_PL_12.Processor()
         bulletins = self._test_processor(processor, "PL-12")
-        self.assertEqual("2026-12-11", bulletins.main_date().isoformat())
+        self.assertEqual("2026-12-15", bulletins.main_date().isoformat())
         [bulletin] = bulletins.bulletins
+        self.assertEqual("PLTOPR263076", bulletin.bulletinID)
         self.assertEqual(
-            [
-                ("moderate", "treeline", None),
-                ("low", None, "treeline"),
-            ],
-            [
-                (r.mainValue, r.elevation.lowerBound, r.elevation.upperBound)
-                for r in bulletin.dangerRatings
-            ],
+            "2026-12-14T17:21:00+01:00", bulletin.publicationTime.isoformat()
+        )
+        self.assertEqual(
+            "2026-12-15T20:00:00+01:00", bulletin.validTime.endTime.isoformat()
         )
 
     def test_PL_2026_10_16(self):

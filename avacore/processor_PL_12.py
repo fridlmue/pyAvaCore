@@ -13,177 +13,99 @@ You should have received a copy of the GNU General Public License
 along with pyAvaCore. If not, see <http://www.gnu.org/licenses/>.
 """
 
-from datetime import datetime
-import html as html_lib
+from datetime import date, datetime, timedelta
+import json
+import logging
 import re
+from urllib.error import HTTPError
 from zoneinfo import ZoneInfo
 
-from avacore.avabulletin import (
-    AvaBulletin,
-    AvalancheProblem,
-    DangerRating,
-    Elevation,
-    Region,
-    Tendency,
-    Texts,
-    ValidTime,
-)
+from avacore.avabulletin import AvaBulletin
 from avacore.avabulletins import Bulletins
-from avacore.processor import HtmlProcessor
+from avacore.processor import JsonProcessor
 
-ASPECTS = ["N", "NE", "E", "SE", "S", "SW", "W", "NW"]
-
-PERIODS = {
-    "allday": "all_day",
-    "morning": "earlier",
-    "afternoon": "later",
+regions = {
+    "CAAML_PLTAT01": "PL-12-01",  # Tatry Wysokie
+    "CAAML_PLTAT02": "PL-12-02",  # Tatry Zachodnie
 }
 
-# "tendencja bez zmian", "tendencja rosnąca" seen on lawiny.topr.pl;
-# "malejąca" assumed as the counterpart of "rosnąca"
-TENDENCIES = {
-    "bez zmian": "steady",
-    "rosnąca": "increasing",
-    "malejąca": "decreasing",
-}
+URL_DATE = re.compile(r"_(\d{4}-\d{2}-\d{2})\.json$")
+
+# TOPR timestamps lack the fraction separator and the timezone,
+# e.g. "2026-11-20 12:33:11000" or "2026-11-20T17:00:00000"
+TIMESTAMP = re.compile(r"(\d{4}-\d{2}-\d{2})[ T](\d{2}):(\d{2}):(\d{2})(\d{3})?$")
 
 
-class Processor(HtmlProcessor):
-    fetch_time_dependant = True
+def parse_time(value: str) -> datetime:
+    match = TIMESTAMP.match(value.strip())
+    if match is None:
+        return datetime.fromisoformat(value)
+    day, hour, minute, second, _ = match.groups()
+    return datetime.fromisoformat(f"{day}T{hour}:{minute}:{second}").replace(
+        tzinfo=ZoneInfo("Europe/Warsaw")
+    )
+
+
+class Processor(JsonProcessor):
+    """
+    Processor for the TOPR CAAML-like JSON -- https://lawiny.topr.pl/
+
+    The file caaml_{lang}_{date}.json is issued on the evening of {date} and
+    is valid for the following day. Given the URL for date D, the files
+    of D-1 (valid for D) and D (valid for D+1, if already published) are fetched.
+    """
 
     def process_bulletin(self, region_id) -> Bulletins:
-        html = self._fetch_url(self.url, {})
-        self.raw_data = html
-        self.raw_data_format = "html"
-        return self.parse_html(region_id, html)
+        match = URL_DATE.search(self.url)
+        if match is None:
+            return super().process_bulletin(region_id)
+        day = date.fromisoformat(match.group(1))
+        data = []
+        for issue_date in (day - timedelta(days=1), day):
+            url = URL_DATE.sub(f"_{issue_date.isoformat()}.json", self.url)
+            try:
+                data.extend(json.loads(self._fetch_url(url, {})))
+            except HTTPError as e:
+                if e.code != 404:
+                    raise
+                logging.info("No TOPR bulletin at %s", url)
+        if not data:
+            raise ValueError(f"No TOPR bulletin found for {self.url}")
+        self.raw_data = json.dumps(data, ensure_ascii=False)
+        self.raw_data_format = "json"
+        return self.parse_json(region_id, data)
 
-    def parse_html(self, region_id, html: str) -> Bulletins:
-        article = re.search(
-            r"<article class='topr-bulletin'.*?</article>", html, flags=re.DOTALL
-        )
-        if article is None:
-            raise ValueError(f"Could not find TOPR bulletin in {self.url}")
-        article = article.group()
-
-        def find(pattern: str) -> str:
-            match = re.search(pattern, article, flags=re.DOTALL)
-            if match is None:
-                raise ValueError(f"Could not find {pattern!r} in TOPR bulletin")
-            return html_lib.unescape(match.group(1).strip())
-
-        def parse_time(value: str) -> datetime:
-            return datetime.fromisoformat(value).replace(
-                tzinfo=ZoneInfo("Europe/Warsaw")
-            )
-
-        bulletin = AvaBulletin()
-        bulletin.regions = [Region(regionID=region_id)]
-        bulletin.publicationTime = parse_time(
-            find(r"<strong>Data publikacji:</strong>([^<]+)")
-        )
-        start_time = re.search(r"Obowiązuje od:</span>\s*<strong>([^<]+)", article)
-        bulletin.validTime = ValidTime(
-            startTime=parse_time(start_time.group(1).strip())
-            if start_time
-            else bulletin.publicationTime,
-            endTime=parse_time(find(r"<strong>Obowiązuje do:</strong>([^<]+)")),
-        )
-        bulletin.bulletinID = f"{region_id}_{bulletin.validTime.endTime.isoformat()}"
-
-        definitions = [
-            html_lib.unescape(text.strip())
-            for text in re.findall(
-                r"<span class='topr-mobile-def-label'>[^<]*</span>([^<]*)</p>",
-                article,
-            )
-        ]
-        if len(definitions) == 3:
-            bulletin.snowpackStructure = Texts(comment=" ".join(definitions[:2]))
-            bulletin.travelAdvisory = Texts(comment=definitions[2])
-
-        bulletin.avalancheActivity = Texts(
-            comment=find(r"<div class='avalanche-comment'><h4>[^<]*</h4><p>(.*?)</p>")
-        )
-
-        tendency = find(r"<span class='tendency-meta'>.*?</svg><span>([^<]+)</span>")
-        bulletin.tendency = [
-            Tendency(
-                comment=tendency,
-                tendencyType=next(
-                    (t for text, t in TENDENCIES.items() if text in tendency.lower()),
-                    None,
-                ),
-            )
-        ]
-
-        problem_list = article[article.index("<div class='problem-list'>") :]
-        periods = list(re.finditer(r"<div class='(\w+)-problems'>", problem_list))
-        for period, next_period in zip(periods, periods[1:] + [None]):
-            if period.group(1) not in PERIODS:
-                raise ValueError(f"Unknown TOPR period {period.group(1)!r}")
-            valid_time_period = PERIODS[period.group(1)]
-            section = problem_list[
-                period.end() : next_period.start() if next_period else None
+    def parse_json(self, region_id, data) -> Bulletins:
+        bulletins = Bulletins()
+        for report in data:
+            report_regions = [
+                {"regionID": regions[r["regionId"]], "name": r.get("name")}
+                for r in report.get("regions", [])
+                if r.get("regionId") in regions
             ]
-
-            danger_icon = re.search(
-                r"<div class='period-danger-icon'>(.*?)</svg>", section, re.DOTALL
-            ).group(1)
-            values = [
-                int(v)
-                for v in re.findall(r'class="rating-text"[^>]*>(\d)<', danger_icon)
-            ]
-            if len(set(values)) == 1:
-                rating = DangerRating(validTimePeriod=valid_time_period)
-                rating.set_mainValue_int(values[0])
-                bulletin.dangerRatings.append(rating)
-            else:
-                # a metre value, or the treeline icon with no number
-                match = re.search(r'class="elevation-text"[^>]*>(\d+)<', danger_icon)
-                bound = match.group(1) if match else "treeline"
-                for value, elevation in zip(
-                    values,
-                    [
-                        Elevation(lowerBound=bound),
-                        Elevation(upperBound=bound),
+            if not report_regions:
+                continue
+            tendency = report.get("tendency") or []
+            if isinstance(tendency, dict):
+                tendency = [tendency]
+            bulletin = AvaBulletin.from_dict(
+                {
+                    "bulletinID": report.get("bulletinId"),
+                    "lang": report["lang"].lower(),
+                    "regions": report_regions,
+                    "dangerRatings": [
+                        {k: v for k, v in r.items() if k != "customData"}
+                        for r in report.get("dangerRatings", [])
                     ],
-                ):
-                    rating = DangerRating(
-                        validTimePeriod=valid_time_period, elevation=elevation
-                    )
-                    rating.set_mainValue_int(value)
-                    bulletin.dangerRatings.append(rating)
+                    "avalancheProblems": report.get("avalancheProblems", []),
+                    "tendency": tendency,
+                    "source": report.get("source"),
+                    "highlights": report.get("highlights"),
+                }
+            )
+            bulletin.publicationTime = parse_time(report["publicationTime"])
+            bulletin.validTime.startTime = parse_time(report["validTime"]["startTime"])
+            bulletin.validTime.endTime = parse_time(report["validTime"]["endTime"])
+            bulletins.append(bulletin)
 
-            for row in section.split("<div class='problem-row'>")[1:]:
-                problem_type = re.search(r"data-problem='prb_(\w+?)_topr", row)
-                if problem_type is None:
-                    continue
-                problem = AvalancheProblem(validTimePeriod=valid_time_period)
-                problem.add_problemType(problem_type.group(1))
-
-                elevation_svg, compass_svg = row.split(
-                    "<div class='problem-svg compass'"
-                )[:2]
-                upper, lower = re.findall(
-                    r'<path d="M [^"]*" class="(elevation-\w+)"', elevation_svg
-                )[:2]
-                if upper != lower:
-                    bound = re.search(
-                        r'class="elevation-text"[^>]*>(\d+)<', elevation_svg
-                    )
-                    bound = bound.group(1) if bound else "treeline"
-                    problem.elevation = (
-                        Elevation(lowerBound=bound)
-                        if upper == "elevation-active"
-                        else Elevation(upperBound=bound)
-                    )
-
-                sectors = re.findall(r'<path d="m[^"]*" class="([^"]+)"', compass_svg)
-                problem.aspects = [
-                    aspect
-                    for aspect, sector in zip(ASPECTS, sectors)
-                    if sector == "exposure-active"
-                ]
-                bulletin.avalancheProblems.append(problem)
-
-        return Bulletins(bulletins=[bulletin])
+        return bulletins
