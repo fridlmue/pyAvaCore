@@ -103,10 +103,17 @@ class Processor(JsonProcessor):
         else:
             region_format, region_names = "UA-%02d", ATTNS_AREAS
         bulletins = Bulletins()
+        # OBJ contains one list per day shown on the map (today and the following
+        # days), so a warning spanning several days is listed several times
+        seen = set()
         for obj in (j for i in root["OBJ"] for j in i):
             publicationTime = datetime.strptime(root["UPD"], "%d.%m.%Y, %H:%M")
             publicationTime = publicationTime.replace(tzinfo=tzinfo)
             for a in obj["A"]:
+                key = (obj["R"], a["C"], a["T"], a["P"])
+                if key in seen:
+                    continue
+                seen.add(key)
                 [start, end] = a["P"].split(" &mdash; ")
                 fmt = "%d.%m, %H:%M %Y" if "," in start else "%d.%m %H:%M %Y"
                 year = publicationTime.year
