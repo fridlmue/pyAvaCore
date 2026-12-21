@@ -1,6 +1,9 @@
 {
   "bulletins": [
     {
+      "avalancheActivity": {
+        "comment": "Snowfall and strong winds throughout the day have created many fresh snow deposits lying on top of an \u201colder,\u201d harder layer; this situation adversely affects the stability of the snowpack. Pay special attention to areas with drifted snow in all concave formations, beneath ridges, beneath cliffs, and on vast snowfields. \n[ATTENTION: The translation is automatic]"
+      },
       "avalancheProblems": [
         {
           "aspects": [
@@ -56,7 +59,6 @@
           "validTimePeriod": "all_day"
         }
       ],
-      "highlights": "Snowfall and strong winds throughout the day have created many fresh snow deposits lying on top of an \u201colder,\u201d harder layer; this situation adversely affects the stability of the snowpack. Pay special attention to areas with drifted snow in all concave formations, beneath ridges, beneath cliffs, and on vast snowfields. \n[ATTENTION: The translation is automatic]",
       "lang": "en",
       "publicationTime": "2026-12-14T17:21:00+01:00",
       "regions": [

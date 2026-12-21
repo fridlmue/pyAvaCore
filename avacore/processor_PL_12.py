@@ -51,8 +51,10 @@ class Processor(JsonProcessor):
     Processor for the TOPR CAAML-like JSON -- https://lawiny.topr.pl/
 
     The file caaml_{lang}_{date}.json is issued on the evening of {date} and
-    is valid for the following day. Given the URL for date D, the files
-    of D-1 (valid for D) and D (valid for D+1, if already published) are fetched.
+    is valid for the following day. Given the URL for date D, the file of D
+    (valid for D+1) is used if already published, otherwise the file of D-1
+    (valid for D). Only one issue is returned, since all bulletins end up in
+    the same output file.
     """
 
     def process_bulletin(self, region_id) -> Bulletins:
@@ -60,11 +62,13 @@ class Processor(JsonProcessor):
         if match is None:
             return super().process_bulletin(region_id)
         day = date.fromisoformat(match.group(1))
-        data = []
-        for issue_date in (day - timedelta(days=1), day):
+        data = None
+        for issue_date in (day, day - timedelta(days=1)):
             url = URL_DATE.sub(f"_{issue_date.isoformat()}.json", self.url)
             try:
-                data.extend(json.loads(self._fetch_url(url, {})))
+                data = json.loads(self._fetch_url(url, {}))
+                if data:
+                    break
             except HTTPError as e:
                 if e.code != 404:
                     raise
@@ -100,7 +104,8 @@ class Processor(JsonProcessor):
                     "avalancheProblems": report.get("avalancheProblems", []),
                     "tendency": tendency,
                     "source": report.get("source"),
-                    "highlights": report.get("highlights"),
+                    # TOPR puts the full situation text into "highlights"
+                    "avalancheActivity": {"comment": report.get("highlights")},
                 }
             )
             bulletin.publicationTime = parse_time(report["publicationTime"])

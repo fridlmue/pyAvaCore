@@ -1,6 +1,9 @@
 {
   "bulletins": [
     {
+      "avalancheActivity": {
+        "comment": "By combining an antenna and cable analyzer, an advanced spectrum analyzer, a tracking generator, a polarization voltage splitter, a selective power meter, a signal generator, and a CW/P25/NXDN/DMR2/TETRA tester, and many other features in a single, lightweight, portable, and battery-powered design, the Site Master family of instruments are the most versatile tools available for the wireless network market. \n[ATTENTION: The translation is automatic]"
+      },
       "avalancheProblems": [
         {
           "aspects": [
@@ -74,7 +77,6 @@
           "validTimePeriod": "later"
         }
       ],
-      "highlights": "By combining an antenna and cable analyzer, an advanced spectrum analyzer, a tracking generator, a polarization voltage splitter, a selective power meter, a signal generator, and a CW/P25/NXDN/DMR2/TETRA tester, and many other features in a single, lightweight, portable, and battery-powered design, the Site Master family of instruments are the most versatile tools available for the wireless network market. \n[ATTENTION: The translation is automatic]",
       "lang": "en",
       "publicationTime": "2026-11-20T12:33:11+01:00",
       "regions": [
@@ -103,6 +105,9 @@
       }
     },
     {
+      "avalancheActivity": {
+        "comment": "By combining an antenna and cable analyzer, an advanced spectrum analyzer, a tracking generator, a polarization voltage splitter, a selective power meter, a signal generator, and a CW/P25/NXDN/DMR2/TETRA tester, and many other features in a single, lightweight, portable, and battery-powered design, the Site Master family of instruments are the most versatile tools available for the wireless network market. \n[ATTENTION: The translation is automatic]"
+      },
       "avalancheProblems": [
         {
           "aspects": [
@@ -176,7 +181,6 @@
           "validTimePeriod": "later"
         }
       ],
-      "highlights": "By combining an antenna and cable analyzer, an advanced spectrum analyzer, a tracking generator, a polarization voltage splitter, a selective power meter, a signal generator, and a CW/P25/NXDN/DMR2/TETRA tester, and many other features in a single, lightweight, portable, and battery-powered design, the Site Master family of instruments are the most versatile tools available for the wireless network market. \n[ATTENTION: The translation is automatic]",
       "lang": "en",
       "publicationTime": "2026-11-20T12:33:11+01:00",
       "regions": [

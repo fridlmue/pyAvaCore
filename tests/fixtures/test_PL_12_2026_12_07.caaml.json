@@ -1,6 +1,9 @@
 {
   "bulletins": [
     {
+      "avalancheActivity": {
+        "comment": "The precipitation forecast for tomorrow afternoon\u2014which may be accompanied by strong gusts of wind and will settle on the slippery, icy surface of old snow\u2014is likely to increase avalanche danger\n[ATTENTION: The translation is automatic]"
+      },
       "avalancheProblems": [
         {
           "aspects": [
@@ -67,7 +70,6 @@
           "validTimePeriod": "later"
         }
       ],
-      "highlights": "The precipitation forecast for tomorrow afternoon\u2014which may be accompanied by strong gusts of wind and will settle on the slippery, icy surface of old snow\u2014is likely to increase avalanche danger\n[ATTENTION: The translation is automatic]",
       "lang": "en",
       "publicationTime": "2026-12-07T17:57:56+01:00",
       "regions": [
