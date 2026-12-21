@@ -1123,7 +1123,12 @@
         "url": {
           "en": "https://lawiny.topr.pl/en/home-english/",
           "pl": "https://lawiny.topr.pl",
-          "api": "https://lawiny.topr.pl/",
+          "api": "https://lawiny.topr.pl/wp-content/uploads/caaml/caaml_{lang}_{date}.json",
+          "api:date": "https://lawiny.topr.pl/wp-content/uploads/caaml/caaml_{lang}_{date}.json",
+          "api:lang": [
+            "pl",
+            "en"
+          ],
           "mail": "mailto:topr@topr.pl",
           "facebook": "https://www.facebook.com/1909.topr/"
         }

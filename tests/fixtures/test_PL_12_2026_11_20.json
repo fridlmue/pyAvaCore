@@ -1,0 +1,250 @@
+[
+    {
+        "bulletinId": "PLTOPR263034",
+        "lang": "en",
+        "publicationTime": "2026-11-20 12:33:11000",
+        "validTime": {
+            "startTime": "2026-11-20T17:00:00000",
+            "endTime": "2026-11-21T20:00:00000"
+        },
+        "source": {
+            "provider": {
+                "name": "Tatrzańskie Ochotnicze Pogotowie Ratunkowe",
+                "website": "https:\/\/lawiny.topr.pl",
+                "contactPerson": {
+                    "name": "Marcin Witek"
+                }
+            }
+        },
+        "regions": [
+            {
+                "regionId": "CAAML_PLTAT01",
+                "name": "Tatry Wysokie",
+                "customData": {
+                    "id": "1001",
+                    "code": "TATWYS",
+                    "shortName": "Tatry Wysokie",
+                    "code_ref": null
+                }
+            }
+        ],
+        "dangerRatings": [
+            {
+                "mainValue": "considerable",
+                "validTimePeriod": "earlier",
+                "elevation": {
+                    "lowerBound": "1700"
+                },
+                "customData": {
+                    "mainValueTag": 3,
+                    "mainValueIco": "stp_considerable_topr.jpg",
+                    "mainValueName": "considerable"
+                }
+            },
+            {
+                "mainValue": "moderate",
+                "validTimePeriod": "earlier",
+                "elevation": {
+                    "upperBound": "1700"
+                },
+                "customData": {
+                    "mainValueTag": 2,
+                    "mainValueIco": "stp_moderate_topr.jpg",
+                    "mainValueName": "moderate"
+                }
+            },
+            {
+                "mainValue": "moderate",
+                "validTimePeriod": "later",
+                "elevation": {
+                    "lowerBound": "1800"
+                },
+                "customData": {
+                    "mainValueTag": 2,
+                    "mainValueIco": "stp_moderate_topr.jpg",
+                    "mainValueName": "moderate"
+                }
+            },
+            {
+                "mainValue": "low",
+                "validTimePeriod": "later",
+                "elevation": {
+                    "upperBound": "1800"
+                },
+                "customData": {
+                    "mainValueTag": 1,
+                    "mainValueIco": "stp_low_topr.jpg",
+                    "mainValueName": "low"
+                }
+            }
+        ],
+        "avalancheProblems": [
+            {
+                "problemType": "wind_slab",
+                "dangerRatingValue": null,
+                "validTimePeriod": "all_day",
+                "elevation": {
+                    "lowerBound": "1900"
+                },
+                "aspects": [
+                    "E",
+                    "W"
+                ]
+            },
+            {
+                "problemType": "gliding_snow",
+                "dangerRatingValue": null,
+                "validTimePeriod": "all_day",
+                "elevation": {
+                    "lowerBound": "1800"
+                },
+                "aspects": [
+                    "SE",
+                    "S",
+                    "SW"
+                ]
+            },
+            {
+                "problemType": "new_snow",
+                "dangerRatingValue": null,
+                "validTimePeriod": "all_day",
+                "elevation": {
+                    "lowerBound": "1700"
+                },
+                "aspects": [
+                    "N",
+                    "NE",
+                    "NW"
+                ]
+            }
+        ],
+        "highlights": "By combining an antenna and cable analyzer, an advanced spectrum analyzer, a tracking generator, a polarization voltage splitter, a selective power meter, a signal generator, and a CW\/P25\/NXDN\/DMR2\/TETRA tester, and many other features in a single, lightweight, portable, and battery-powered design, the Site Master family of instruments are the most versatile tools available for the wireless network market. \n[ATTENTION: The translation is automatic]",
+        "tendency": {
+            "tendencyType": "steady"
+        }
+    },
+    {
+        "bulletinId": "PLTOPR263035",
+        "lang": "en",
+        "publicationTime": "2026-11-20 12:33:11000",
+        "validTime": {
+            "startTime": "2026-11-20T17:00:00000",
+            "endTime": "2026-11-21T20:00:00000"
+        },
+        "source": {
+            "provider": {
+                "name": "Tatrzańskie Ochotnicze Pogotowie Ratunkowe",
+                "website": "https:\/\/lawiny.topr.pl",
+                "contactPerson": {
+                    "name": "Marcin Witek"
+                }
+            }
+        },
+        "regions": [
+            {
+                "regionId": "CAAML_PLTAT02",
+                "name": "Tatry Zachodnie",
+                "customData": {
+                    "id": "1002",
+                    "code": "TATZACH",
+                    "shortName": "Tatry Zachodnie",
+                    "code_ref": null
+                }
+            }
+        ],
+        "dangerRatings": [
+            {
+                "mainValue": "moderate",
+                "validTimePeriod": "earlier",
+                "elevation": {
+                    "lowerBound": "treeline"
+                },
+                "customData": {
+                    "mainValueTag": 2,
+                    "mainValueIco": "stp_moderate_topr.jpg",
+                    "mainValueName": "moderate"
+                }
+            },
+            {
+                "mainValue": "low",
+                "validTimePeriod": "earlier",
+                "elevation": {
+                    "upperBound": "treeline"
+                },
+                "customData": {
+                    "mainValueTag": 1,
+                    "mainValueIco": "stp_low_topr.jpg",
+                    "mainValueName": "low"
+                }
+            },
+            {
+                "mainValue": "high",
+                "validTimePeriod": "later",
+                "elevation": {
+                    "lowerBound": "2100"
+                },
+                "customData": {
+                    "mainValueTag": 4,
+                    "mainValueIco": "stp_high_topr.jpg",
+                    "mainValueName": "high"
+                }
+            },
+            {
+                "mainValue": "considerable",
+                "validTimePeriod": "later",
+                "elevation": {
+                    "upperBound": "2100"
+                },
+                "customData": {
+                    "mainValueTag": 3,
+                    "mainValueIco": "stp_considerable_topr.jpg",
+                    "mainValueName": "considerable"
+                }
+            }
+        ],
+        "avalancheProblems": [
+            {
+                "problemType": "wind_slab",
+                "dangerRatingValue": null,
+                "validTimePeriod": "all_day",
+                "elevation": {
+                    "lowerBound": "1900"
+                },
+                "aspects": [
+                    "E",
+                    "W"
+                ]
+            },
+            {
+                "problemType": "gliding_snow",
+                "dangerRatingValue": null,
+                "validTimePeriod": "all_day",
+                "elevation": {
+                    "lowerBound": "1800"
+                },
+                "aspects": [
+                    "SE",
+                    "S",
+                    "SW"
+                ]
+            },
+            {
+                "problemType": "new_snow",
+                "dangerRatingValue": null,
+                "validTimePeriod": "all_day",
+                "elevation": {
+                    "lowerBound": "1700"
+                },
+                "aspects": [
+                    "N",
+                    "NE",
+                    "NW"
+                ]
+            }
+        ],
+        "highlights": "By combining an antenna and cable analyzer, an advanced spectrum analyzer, a tracking generator, a polarization voltage splitter, a selective power meter, a signal generator, and a CW\/P25\/NXDN\/DMR2\/TETRA tester, and many other features in a single, lightweight, portable, and battery-powered design, the Site Master family of instruments are the most versatile tools available for the wireless network market. \n[ATTENTION: The translation is automatic]",
+        "tendency": {
+            "tendencyType": "increasing"
+        }
+    }
+]

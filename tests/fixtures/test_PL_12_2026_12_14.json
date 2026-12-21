@@ -1,0 +1,106 @@
+[
+    {
+        "bulletinId": "PLTOPR263076",
+        "lang": "en",
+        "publicationTime": "2026-12-14 17:21:00000",
+        "validTime": {
+            "startTime": "2026-12-14T17:00:00000",
+            "endTime": "2026-12-15T20:00:00000"
+        },
+        "source": {
+            "provider": {
+                "name": "Tatrzańskie Ochotnicze Pogotowie Ratunkowe",
+                "website": "https:\/\/lawiny.topr.pl",
+                "contactPerson": {
+                    "name": "Marcin Witek"
+                }
+            }
+        },
+        "regions": [
+            {
+                "regionId": "CAAML_PLTAT01",
+                "name": "Tatry Wysokie",
+                "customData": {
+                    "id": 1001,
+                    "code": "TATWYS",
+                    "shortName": "Tatry Wysokie",
+                    "code_ref": "CAAML_PLTAT02"
+                }
+            },
+            {
+                "regionId": "CAAML_PLTAT02",
+                "name": "Tatry Zachodnie",
+                "customData": {
+                    "id": 1002,
+                    "code": "TATZACH",
+                    "shortName": "Tatry Zachodnie"
+                }
+            }
+        ],
+        "dangerRatings": [
+            {
+                "mainValue": "considerable",
+                "validTimePeriod": "all_day",
+                "elevation": {
+                    "lowerBound": "1800"
+                },
+                "customData": {
+                    "mainValueTag": 3,
+                    "mainValueIco": "stp_considerable_topr.jpg",
+                    "mainValueName": "considerable"
+                }
+            },
+            {
+                "mainValue": "moderate",
+                "validTimePeriod": "all_day",
+                "elevation": {
+                    "upperBound": "1800"
+                },
+                "customData": {
+                    "mainValueTag": 2,
+                    "mainValueIco": "stp_moderate_topr.jpg",
+                    "mainValueName": "moderate"
+                }
+            }
+        ],
+        "avalancheProblems": [
+            {
+                "problemType": "persistent_weak_layers",
+                "dangerRatingValue": null,
+                "validTimePeriod": "all_day",
+                "elevation": {
+                    "lowerBound": "1800"
+                },
+                "aspects": [
+                    "N",
+                    "NE",
+                    "E",
+                    "W",
+                    "NW"
+                ]
+            },
+            {
+                "problemType": "wind_slab",
+                "dangerRatingValue": null,
+                "validTimePeriod": "all_day",
+                "elevation": {
+                    "lowerBound": "treeline"
+                },
+                "aspects": [
+                    "N",
+                    "NE",
+                    "E",
+                    "SE",
+                    "S",
+                    "SW",
+                    "W",
+                    "NW"
+                ]
+            }
+        ],
+        "highlights": "Snowfall and strong winds throughout the day have created many fresh snow deposits lying on top of an “older,” harder layer; this situation adversely affects the stability of the snowpack. Pay special attention to areas with drifted snow in all concave formations, beneath ridges, beneath cliffs, and on vast snowfields. \n[ATTENTION: The translation is automatic]",
+        "tendency": {
+            "tendencyType": "steady"
+        }
+    }
+]
