@@ -135,9 +135,7 @@ class Processor(JsonProcessor):
                         publicationTime=publicationTime,
                         validTime=ValidTime(
                             startTime=startTime,
-                            endTime=endTime
-                            if endTime > startTime2359
-                            else startTime2359,
+                            endTime=min(endTime, startTime2359),
                         ),
                         regions=[
                             Region(
