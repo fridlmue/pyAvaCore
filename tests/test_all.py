@@ -323,6 +323,10 @@ class TestAll(SnowTest):
         processor = avacore.processor_UA.Processor()
         self._test_processor(processor, "UA")
 
+    def test_UA_2026_12_21(self):
+        processor = avacore.processor_UA.Processor()
+        self._test_processor(processor, "UA")
+
     def test_RO_2026_11_24(self):
         processor = avacore.processor_caamlv6.Processor()
         self._test_processor(processor, "RO")
