@@ -19,6 +19,7 @@ import avacore.processor_IT_MeteoMont
 import avacore.processor_NO
 import avacore.processor_PL
 import avacore.processor_PL_12
+import avacore.processor_RO
 import avacore.processor_SE
 import avacore.processor_UA
 import avacore.processor_GB
@@ -328,5 +329,22 @@ class TestAll(SnowTest):
         self._test_processor(processor, "UA")
 
     def test_RO_2026_11_24(self):
-        processor = avacore.processor_caamlv6.Processor()
-        self._test_processor(processor, "RO")
+        processor = avacore.processor_RO.Processor()
+        bulletins = self._test_processor(processor, "RO")
+        self.assertEqual(
+            [(r.mainValue, r.elevation.toString()) for r in bulletins[0].dangerRatings],
+            [("moderate", ">1800"), ("low", "<1800")],
+        )
+        # no problem above 1800 m: no split derivable
+        self.assertEqual(
+            [(r.mainValue, r.elevation.toString()) for r in bulletins[2].dangerRatings],
+            [("low", "")],
+        )
+
+    def test_RO_2026_12_21(self):
+        processor = avacore.processor_RO.Processor()
+        bulletins = self._test_processor(processor, "RO")
+        self.assertEqual(
+            [(r.mainValue, r.elevation.toString()) for r in bulletins[1].dangerRatings],
+            [("moderate", ">1600"), ("low", "<1600")],
+        )

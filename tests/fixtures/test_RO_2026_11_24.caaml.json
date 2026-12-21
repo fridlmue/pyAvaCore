@@ -91,7 +91,17 @@
       },
       "dangerRatings": [
         {
+          "elevation": {
+            "lowerBound": "1800"
+          },
           "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "mainValue": "low",
           "validTimePeriod": "all_day"
         }
       ],
@@ -237,7 +247,17 @@
       },
       "dangerRatings": [
         {
+          "elevation": {
+            "lowerBound": "1800"
+          },
           "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "mainValue": "low",
           "validTimePeriod": "all_day"
         }
       ],

@@ -1,0 +1,232 @@
+{
+  "bulletins": [
+    {
+      "bulletinID": "27fdbe90-6610-41d3-a684-499ef95aee70",
+      "publicationTime": "2026-12-21T14:08:28.000Z",
+      "validTime": {
+        "startTime": "2026-12-21T18:00:00.000Z",
+        "endTime": "2026-12-22T18:00:00.000Z"
+      },
+      "unscheduled": false,
+      "lang": "en",
+      "regions": [
+        {
+          "regionID": "RO-4",
+          "name": "Fagaras"
+        },
+        {
+          "regionID": "RO-3",
+          "name": "Bucegi"
+        },
+        {
+          "regionID": "RO-1",
+          "name": "Rodnei"
+        },
+        {
+          "regionID": "RO-6",
+          "name": "Tarcu, Godeanu"
+        },
+        {
+          "regionID": "RO-2",
+          "name": "Bistritei, Ceahlau, Calimani"
+        },
+        {
+          "regionID": "RO-5",
+          "name": "Parang, Sureanu"
+        }
+      ],
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "frequency": "few",
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "avalancheSize": 2,
+          "validTimePeriod": "all_day",
+          "snowpackStability": "fair",
+          "dangerRatingValue": "moderate"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "frequency": "few",
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "avalancheSize": 1,
+          "validTimePeriod": "all_day",
+          "snowpackStability": "good",
+          "dangerRatingValue": "low"
+        }
+      ],
+      "avalancheActivity": {
+        "highlights": "Temperaturi diurne pozitive",
+        "comment": "."
+      },
+      "snowpackStructure": {
+        "comment": "."
+      },
+      "weatherReview": {
+        "comment": " ."
+      },
+      "weatherForecast": {
+        "comment": ".\n\n."
+      },
+      "tendency": [
+        {
+          "highlights": "",
+          "tendencyType": "decreasing",
+          "validTime": {
+            "endTime": "2026-12-23T18:00:00.000Z",
+            "startTime": "2026-12-22T18:00:00.000Z"
+          }
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-21"
+        }
+      }
+    },
+    {
+      "bulletinID": "4ea6e321-3b98-41a6-8f90-143d09be8200",
+      "publicationTime": "2026-12-21T14:08:28.000Z",
+      "validTime": {
+        "startTime": "2026-12-21T18:00:00.000Z",
+        "endTime": "2026-12-22T18:00:00.000Z"
+      },
+      "unscheduled": false,
+      "lang": "en",
+      "regions": [
+        {
+          "regionID": "RO-7",
+          "name": "Vladeasa, Muntele Mare, Gilau"
+        }
+      ],
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1600"
+          },
+          "frequency": "few",
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "avalancheSize": 1,
+          "validTimePeriod": "all_day",
+          "snowpackStability": "fair",
+          "dangerRatingValue": "moderate"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1600"
+          },
+          "frequency": "few",
+          "customData": {
+            "ALBINA": {
+              "avalancheType": "loose"
+            }
+          },
+          "problemType": "wet_snow",
+          "avalancheSize": 1,
+          "validTimePeriod": "all_day",
+          "snowpackStability": "good",
+          "dangerRatingValue": "low"
+        }
+      ],
+      "avalancheActivity": {
+        "highlights": ".",
+        "comment": "."
+      },
+      "snowpackStructure": {
+        "comment": "."
+      },
+      "weatherReview": {
+        "comment": " ."
+      },
+      "weatherForecast": {
+        "comment": ".\n\n."
+      },
+      "tendency": [
+        {
+          "highlights": "",
+          "tendencyType": "decreasing",
+          "validTime": {
+            "endTime": "2026-12-23T18:00:00.000Z",
+            "startTime": "2026-12-22T18:00:00.000Z"
+          }
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-21"
+        }
+      }
+    }
+  ]
+}
