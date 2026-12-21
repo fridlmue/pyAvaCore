@@ -1,0 +1,85 @@
+{
+  "avalancheProblems": {
+    "UA-002": [
+      "wet_snow"
+    ],
+    "UA-002:am": [
+      "wet_snow"
+    ],
+    "UA-002:high": [
+      "wet_snow"
+    ],
+    "UA-002:high:am": [
+      "wet_snow"
+    ],
+    "UA-002:high:pm": [
+      "wet_snow"
+    ],
+    "UA-002:low": [
+      "wet_snow"
+    ],
+    "UA-002:low:am": [
+      "wet_snow"
+    ],
+    "UA-002:low:pm": [
+      "wet_snow"
+    ],
+    "UA-002:pm": [
+      "wet_snow"
+    ],
+    "UA-004": [
+      "wet_snow"
+    ],
+    "UA-004:am": [
+      "wet_snow"
+    ],
+    "UA-004:high": [
+      "wet_snow"
+    ],
+    "UA-004:high:am": [
+      "wet_snow"
+    ],
+    "UA-004:high:pm": [
+      "wet_snow"
+    ],
+    "UA-004:low": [
+      "wet_snow"
+    ],
+    "UA-004:low:am": [
+      "wet_snow"
+    ],
+    "UA-004:low:pm": [
+      "wet_snow"
+    ],
+    "UA-004:pm": [
+      "wet_snow"
+    ],
+    "UA-006": [
+      "wet_snow"
+    ],
+    "UA-006:am": [
+      "wet_snow"
+    ],
+    "UA-006:high": [
+      "wet_snow"
+    ],
+    "UA-006:high:am": [
+      "wet_snow"
+    ],
+    "UA-006:high:pm": [
+      "wet_snow"
+    ],
+    "UA-006:low": [
+      "wet_snow"
+    ],
+    "UA-006:low:am": [
+      "wet_snow"
+    ],
+    "UA-006:low:pm": [
+      "wet_snow"
+    ],
+    "UA-006:pm": [
+      "wet_snow"
+    ]
+  }
+}

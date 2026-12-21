@@ -1263,17 +1263,17 @@
         "url": {
           "en": "https://www.meteo.gov.ua/en/Sniholavinni-poperedzhennya",
           "ua": "https://www.meteo.gov.ua/ua/Sniholavinni-poperedzhennya",
-          "api": "https://www.meteo.gov.ua/en/_attns-snigo.json",
+          "api": "https://www.meteo.gov.ua/en/_attns-snigolav.json",
           "mail": "mailto:hydro@meteo.gov.ua",
           "facebook": "https://www.facebook.com/lavyny.official/"
         }
       }
     ],
     "bbox": [
-      22.425485,
-      47.723622,
-      25.520932,
-      49.328778
+      22.7356,
+      47.7237,
+      25.3891,
+      49.1411
     ]
   }
 ]

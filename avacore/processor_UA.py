@@ -27,12 +27,25 @@ from avacore.avabulletins import Bulletins
 from avacore.processor import JsonProcessor
 
 
-ATTNS_REGIONS = {
+# https://www.meteo.gov.ua/en/_attns-snigo.json (until 2026-11-01): UA-01..UA-05
+ATTNS_AREAS = {
     1: "Western and central parts of Zakarpattia oblast",
     2: "Eastern part of Zakarpattia oblast",
     3: "Ivano-Frankivsk oblast",
     4: "Lviv oblast",
     5: "Chernivtsi oblast",
+}
+# https://www.meteo.gov.ua/en/_attns-snigolav.json (from 2026-11-01): UA-001..UA-008
+# https://www.meteo.gov.ua/en/_attns-snigolav.js
+ATTNS_REGIONS = {
+    1: "Midlands of western and central parts of Zakarpattia oblast",
+    2: "Highlands of western and central parts of Zakarpattia oblast",
+    3: "Midlands of eastern part of Zakarpattia oblast",
+    4: "Highlands of eastern part of Zakarpattia oblast",
+    5: "Midlands of Ivano-Frankivsk oblast",
+    6: "Highlands of Ivano-Frankivsk oblast",
+    7: "Mountains of Chernivtsi region",
+    8: "Mountains of Lviv region",
 }
 ATTNS_TYPES = {
     1: "Stable",  # new_snow https://www.meteo.gov.ua/_/img/5001.png
@@ -67,13 +80,13 @@ class A(TypedDict):
 class Obj(TypedDict):
     O: str  # noqa: E741
     U: str
-    R: int  # ATTNS_REGIONS
+    R: int  # ATTNS_AREAS (MAP=snigo) or ATTNS_REGIONS (MAP=snigolav)
     L: str
     A: List[A]
 
 
 class Root(TypedDict):
-    MAP: str
+    MAP: str  # "snigo" or "snigolav"
     UPD: str
     OBJ: List[List[Obj]]
 
@@ -85,6 +98,10 @@ class Processor(JsonProcessor):
         """
 
         tzinfo = ZoneInfo("Europe/Kyiv")
+        if root["MAP"] == "snigolav":
+            region_format, region_names = "UA-%03d", ATTNS_REGIONS
+        else:
+            region_format, region_names = "UA-%02d", ATTNS_AREAS
         bulletins = Bulletins()
         for obj in (j for i in root["OBJ"] for j in i):
             publicationTime = datetime.strptime(root["UPD"], "%d.%m.%Y, %H:%M")
@@ -97,8 +114,14 @@ class Processor(JsonProcessor):
                 startTime = startTime.replace(tzinfo=tzinfo)
                 if len(end) < 8:
                     end = start.split()[0] + " " + end
-                endTime = datetime.strptime(f"{end} {year}", fmt)
+                if startTime > publicationTime + timedelta(days=180):
+                    # e.g. 31.12 published on 01.01
+                    startTime = startTime.replace(year=year - 1)
+                endTime = datetime.strptime(f"{end} {startTime.year}", fmt)
                 endTime = endTime.replace(tzinfo=tzinfo)
+                if endTime < startTime:
+                    # e.g. 31.12 to 01.01
+                    endTime = endTime.replace(year=endTime.year + 1)
                 while startTime < endTime:
                     startTime2359 = startTime.replace(hour=23, minute=59, second=0)
                     bulletin = AvaBulletin(
@@ -111,8 +134,8 @@ class Processor(JsonProcessor):
                         ),
                         regions=[
                             Region(
-                                regionID="UA-%02d" % obj["R"],
-                                name=ATTNS_REGIONS[obj["R"]],
+                                regionID=region_format % obj["R"],
+                                name=region_names[obj["R"]],
                             )
                         ],
                         dangerRatings=[DangerRating().set_mainValue_int(a["C"] + 1)],
