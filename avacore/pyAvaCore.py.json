@@ -549,7 +549,7 @@
       {
         "name": "METEOMONT Esercito",
         "url": {
-          "it": "https://www.meteomont.org/BOLLETTINI/"
+          "it": "https://www.meteomont.com/bollettini-valanghe/"
         }
       }
     ],
@@ -586,7 +586,7 @@
       {
         "name": "METEOMONT Esercito",
         "url": {
-          "it": "https://www.meteomont.org/BOLLETTINI/"
+          "it": "https://www.meteomont.com/bollettini-valanghe/"
         }
       }
     ],
@@ -726,7 +726,7 @@
       {
         "name": "METEOMONT Esercito",
         "url": {
-          "it": "https://www.meteomont.org/BOLLETTINI/"
+          "it": "https://www.meteomont.com/bollettini-valanghe/"
         }
       }
     ],
@@ -772,7 +772,7 @@
       {
         "name": "METEOMONT Esercito",
         "url": {
-          "it": "https://www.meteomont.org/BOLLETTINI/"
+          "it": "https://www.meteomont.com/bollettini-valanghe/"
         }
       }
     ],
@@ -821,7 +821,7 @@
       {
         "name": "METEOMONT Esercito",
         "url": {
-          "it": "https://www.meteomont.org/BOLLETTINI/"
+          "it": "https://www.meteomont.com/bollettini-valanghe/"
         }
       }
     ],
@@ -870,7 +870,7 @@
       {
         "name": "METEOMONT Esercito",
         "url": {
-          "it": "https://www.meteomont.org/BOLLETTINI/"
+          "it": "https://www.meteomont.com/bollettini-valanghe/"
         }
       }
     ],
@@ -1006,12 +1006,6 @@
           "facebook": "https://www.facebook.com/carabinieri.it",
           "instagram": "https://www.instagram.com/armadeicarabinieri/?hl=en",
           "youtube": "https://www.youtube.com/channel/UCUDqf6fFfavY5bVw14358PA"
-        }
-      },
-      {
-        "name": "METEOMONT Esercito",
-        "url": {
-          "it": "https://www.meteomont.org/BOLLETTINI/"
         }
       }
     ],
