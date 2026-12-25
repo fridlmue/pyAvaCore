@@ -22,6 +22,7 @@ from avacore.avabulletin import (
     AvaBulletin,
     DangerRating,
     AvalancheProblem,
+    Elevation,
     Region,
 )
 from avacore.avabulletins import Bulletins
@@ -52,6 +53,10 @@ class PrevisioneValangaItem(TypedDict):
     quotaNeve: Optional[str]
     stSituazione1: Any
     stSituazione2: Any
+    # forecast below quotaFascia, the item itself is valid above
+    bassaQuota: Optional["PrevisioneValangaItem"]
+    quotaFascia: Optional[str]
+    gradoPericoloRiepImg: Optional[str]
 
 
 class Giorno(TypedDict):
@@ -109,18 +114,15 @@ class Processor(JsonProcessor):
             if self.add_eaws_id and id == bulletin.regions[0].regionID
         ):
             bulletin.regions.append(Region(regionID=eaws_id))
-        bulletin.dangerRatings = [
-            DangerRating().set_mainValue_int(int(valanga["colorePericolo1"] or "0")),
-            DangerRating().set_mainValue_int(int(valanga["colorePericolo2"] or "0")),
-        ]
-        problemType = problemTypes.get(valanga["situazioneTipoImg"], None)
-        if problemType:
-            bulletin.avalancheProblems = [
-                AvalancheProblem(
-                    problemType=problemType,
-                    # aspects=valanga["esposizioneImg"]
-                )
-            ]
+        low = valanga.get("bassaQuota")
+        altitude = valanga.get("quotaFascia")
+        if low and altitude:
+            self._add_forecast(bulletin, valanga, Elevation(lowerBound=altitude))
+            self._add_forecast(bulletin, low, Elevation(upperBound=altitude))
+        else:
+            self._add_forecast(bulletin, valanga, Elevation())
+            if low:
+                self._add_forecast(bulletin, low, Elevation())
         bulletin.customData = dict(
             MeteoMont=dict(
                 snowDepth=valanga["hNeve"],
@@ -130,13 +132,47 @@ class Processor(JsonProcessor):
         )
         return bulletin
 
+    @staticmethod
+    def _add_forecast(
+        bulletin: AvaBulletin, valanga: PrevisioneValangaItem, elevation: Elevation
+    ):
+        """Adds the danger ratings and the avalanche problem for the given elevation"""
+        # colorePericolo2 is empty or equals colorePericolo1 unless the danger changes
+        colors = [valanga["colorePericolo1"], valanga["colorePericolo2"]]
+        for value in dict.fromkeys(int(color) for color in colors if color):
+            rating = DangerRating(elevation=elevation).set_mainValue_int(value)
+            bulletin.dangerRatings.append(rating)
+        problemType = problemTypes.get(valanga["situazioneTipoImg"])
+        if problemType:
+            bulletin.avalancheProblems.append(
+                AvalancheProblem(
+                    problemType=problemType,
+                    aspects=aspects.get(valanga["esposizioneImg"]),
+                    elevation=elevation,
+                )
+            )
+
 
 problemTypes = {
+    "No_distinct_problem_c.jpg": "no_distinct_avalanche_problem",
     "neveBagnata.jpg": "wet_snow",
     "neveFresca.jpg": "new_snow",
     "neveScivolosa.jpg": "gliding_snow",
     "neveVecchia.jpg": "persistent_weak_layers",
     "neveVentata.jpg": "wind_slab",
+}
+
+# aspects as drawn in https://servizimeteomont.csifa.carabinieri.it/Img/Icone/All/
+# isolati.gif (isolated spots) and noNeve.gif (no snow) do not specify aspects
+aspects = {
+    "NAS.gif": ["N", "NE", "E", "SE", "S"],
+    "NESE.gif": ["NE", "E", "SE", "S", "SW"],
+    "NWSE.gif": ["NW", "N", "NE", "E", "SE"],
+    "tutte.gif": ["N", "NE", "E", "SE", "S", "SW", "W", "NW"],
+    "V.gif": ["NW", "N", "NE", "E"],
+    "ValSOL.gif": ["SE", "S", "SW", "W"],
+    "VS.gif": ["NW", "N", "NE"],
+    "WE.gif": ["W", "NW", "N", "NE", "E"],
 }
 
 eaws_regions = {
