@@ -242,6 +242,18 @@ class TestAll(SnowTest):
             sorted([d.isoformat() for d in bulletins.main_dates()]),
         )
 
+    def test_IT_MeteoMont_2026_12_25(self):
+        # separate forecasts above/below quotaFascia
+        processor = avacore.processor_IT_MeteoMont.Processor()
+        bulletins = self._test_processor(processor, "IT-MeteoMont")
+        self.assertEqual("2026-12-25", bulletins.main_date().isoformat())
+        ratings = bulletins.max_danger_ratings(bulletins.main_date())
+        self.assertEqual(3, ratings["IT-MeteoMont-01-1"])
+        self.assertEqual(3, ratings["IT-MeteoMont-01-1:high"])
+        self.assertEqual(2, ratings["IT-MeteoMont-01-1:low"])
+        self.assertEqual(1, ratings["IT-MeteoMont-13-3:low"])
+        self.assertEqual(0, ratings["IT-MeteoMont-10-1"])
+
     def test_NO(self):
         processor = avacore.processor_NO.Processor()
         processor.fetch_time_dependant = False

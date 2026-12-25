@@ -1,0 +1,967 @@
+{
+  "avalancheProblems": {
+    "IT-MeteoMont-01-1": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-1:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-1:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-01-1:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-01-1:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-01-1:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-1:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-1:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-1:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-2": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-2:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-2:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-01-2:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-01-2:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-01-2:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-2:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-2:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-2:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-3": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-3:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-3:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-01-3:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-01-3:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-01-3:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-3:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-3:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-01-3:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-1": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-1:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-1:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-02-1:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-02-1:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-02-1:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-1:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-1:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-1:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-2": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-2:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-2:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-02-2:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-02-2:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-02-2:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-2:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-2:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-2:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-3": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-3:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-3:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-02-3:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-02-3:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-02-3:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-3:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-3:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-02-3:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-04-1": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-04-1:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-04-1:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-04-1:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-04-1:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-04-1:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-04-1:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-04-1:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-04-1:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-04-2": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-04-2:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-04-2:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-04-2:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-04-2:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-04-2:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-04-2:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-04-2:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-04-2:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-04-3": [
+      "wet_snow",
+      "wet_snow"
+    ],
+    "IT-MeteoMont-04-3:am": [
+      "wet_snow",
+      "wet_snow"
+    ],
+    "IT-MeteoMont-04-3:high": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-04-3:high:am": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-04-3:high:pm": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-04-3:low": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-04-3:low:am": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-04-3:low:pm": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-04-3:pm": [
+      "wet_snow",
+      "wet_snow"
+    ],
+    "IT-MeteoMont-04-4": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-04-4:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-04-4:high": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-04-4:high:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-04-4:high:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-04-4:low": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-04-4:low:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-04-4:low:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-04-4:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-06-1": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-1:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-1:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-1:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-1:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-1:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-1:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-1:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-1:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-2": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-2:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-2:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-2:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-2:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-2:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-2:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-2:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-2:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-3": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-3:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-3:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-3:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-3:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-3:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-3:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-3:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-3:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-4": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-4:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-4:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-4:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-4:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-4:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-4:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-4:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-4:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-5": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-5:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-5:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-5:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-5:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-5:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-5:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-5:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-5:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-6": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-6:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-6:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-6:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-6:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-6:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-6:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-6:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-6:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-06-7": [
+      "wind_slab",
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-06-7:am": [
+      "wind_slab",
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-06-7:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-7:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-7:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-06-7:low": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-06-7:low:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-06-7:low:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-06-7:pm": [
+      "wind_slab",
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-07-1": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-07-1:am": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-07-1:high": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-07-1:high:am": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-07-1:high:pm": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-07-1:low": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-07-1:low:am": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-07-1:low:pm": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-07-1:pm": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-07-2": [],
+    "IT-MeteoMont-07-2:am": [],
+    "IT-MeteoMont-07-2:high": [],
+    "IT-MeteoMont-07-2:high:am": [],
+    "IT-MeteoMont-07-2:high:pm": [],
+    "IT-MeteoMont-07-2:low": [],
+    "IT-MeteoMont-07-2:low:am": [],
+    "IT-MeteoMont-07-2:low:pm": [],
+    "IT-MeteoMont-07-2:pm": [],
+    "IT-MeteoMont-08-1": [],
+    "IT-MeteoMont-08-1:am": [],
+    "IT-MeteoMont-08-1:high": [],
+    "IT-MeteoMont-08-1:high:am": [],
+    "IT-MeteoMont-08-1:high:pm": [],
+    "IT-MeteoMont-08-1:low": [],
+    "IT-MeteoMont-08-1:low:am": [],
+    "IT-MeteoMont-08-1:low:pm": [],
+    "IT-MeteoMont-08-1:pm": [],
+    "IT-MeteoMont-08-2": [
+      "wind_slab",
+      "wet_snow"
+    ],
+    "IT-MeteoMont-08-2:am": [
+      "wind_slab",
+      "wet_snow"
+    ],
+    "IT-MeteoMont-08-2:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-08-2:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-08-2:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-08-2:low": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-08-2:low:am": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-08-2:low:pm": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-08-2:pm": [
+      "wind_slab",
+      "wet_snow"
+    ],
+    "IT-MeteoMont-08-3": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-08-3:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-08-3:high": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-08-3:high:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-08-3:high:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-08-3:low": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-08-3:low:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-08-3:low:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-08-3:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-09-1": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-09-1:am": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-09-1:high": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-09-1:high:am": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-09-1:high:pm": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-09-1:low": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-09-1:low:am": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-09-1:low:pm": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-09-1:pm": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-09-2": [],
+    "IT-MeteoMont-09-2:am": [],
+    "IT-MeteoMont-09-2:high": [],
+    "IT-MeteoMont-09-2:high:am": [],
+    "IT-MeteoMont-09-2:high:pm": [],
+    "IT-MeteoMont-09-2:low": [],
+    "IT-MeteoMont-09-2:low:am": [],
+    "IT-MeteoMont-09-2:low:pm": [],
+    "IT-MeteoMont-09-2:pm": [],
+    "IT-MeteoMont-09-3": [],
+    "IT-MeteoMont-09-3:am": [],
+    "IT-MeteoMont-09-3:high": [],
+    "IT-MeteoMont-09-3:high:am": [],
+    "IT-MeteoMont-09-3:high:pm": [],
+    "IT-MeteoMont-09-3:low": [],
+    "IT-MeteoMont-09-3:low:am": [],
+    "IT-MeteoMont-09-3:low:pm": [],
+    "IT-MeteoMont-09-3:pm": [],
+    "IT-MeteoMont-10-1": [],
+    "IT-MeteoMont-10-1:am": [],
+    "IT-MeteoMont-10-1:high": [],
+    "IT-MeteoMont-10-1:high:am": [],
+    "IT-MeteoMont-10-1:high:pm": [],
+    "IT-MeteoMont-10-1:low": [],
+    "IT-MeteoMont-10-1:low:am": [],
+    "IT-MeteoMont-10-1:low:pm": [],
+    "IT-MeteoMont-10-1:pm": [],
+    "IT-MeteoMont-10-2": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-10-2:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-10-2:high": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-10-2:high:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-10-2:high:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-10-2:low": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-10-2:low:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-10-2:low:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-10-2:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-11-1": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-1:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-1:high": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-1:high:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-1:high:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-1:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-1:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-1:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-1:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-2": [
+      "persistent_weak_layers",
+      "wet_snow"
+    ],
+    "IT-MeteoMont-11-2:am": [
+      "persistent_weak_layers",
+      "wet_snow"
+    ],
+    "IT-MeteoMont-11-2:high": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-2:high:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-2:high:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-2:low": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-11-2:low:am": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-11-2:low:pm": [
+      "wet_snow"
+    ],
+    "IT-MeteoMont-11-2:pm": [
+      "persistent_weak_layers",
+      "wet_snow"
+    ],
+    "IT-MeteoMont-11-3": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-3:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-3:high": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-3:high:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-3:high:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-3:low": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-3:low:am": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-3:low:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-3:pm": [
+      "persistent_weak_layers"
+    ],
+    "IT-MeteoMont-11-4": [],
+    "IT-MeteoMont-11-4:am": [],
+    "IT-MeteoMont-11-4:high": [],
+    "IT-MeteoMont-11-4:high:am": [],
+    "IT-MeteoMont-11-4:high:pm": [],
+    "IT-MeteoMont-11-4:low": [],
+    "IT-MeteoMont-11-4:low:am": [],
+    "IT-MeteoMont-11-4:low:pm": [],
+    "IT-MeteoMont-11-4:pm": [],
+    "IT-MeteoMont-11-5": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-11-5:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-11-5:high": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-11-5:high:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-11-5:high:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-11-5:low": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-11-5:low:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-11-5:low:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-11-5:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-11-6": [],
+    "IT-MeteoMont-11-6:am": [],
+    "IT-MeteoMont-11-6:high": [],
+    "IT-MeteoMont-11-6:high:am": [],
+    "IT-MeteoMont-11-6:high:pm": [],
+    "IT-MeteoMont-11-6:low": [],
+    "IT-MeteoMont-11-6:low:am": [],
+    "IT-MeteoMont-11-6:low:pm": [],
+    "IT-MeteoMont-11-6:pm": [],
+    "IT-MeteoMont-11-7": [],
+    "IT-MeteoMont-11-7:am": [],
+    "IT-MeteoMont-11-7:high": [],
+    "IT-MeteoMont-11-7:high:am": [],
+    "IT-MeteoMont-11-7:high:pm": [],
+    "IT-MeteoMont-11-7:low": [],
+    "IT-MeteoMont-11-7:low:am": [],
+    "IT-MeteoMont-11-7:low:pm": [],
+    "IT-MeteoMont-11-7:pm": [],
+    "IT-MeteoMont-12-1": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-1:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-1:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-1:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-1:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-1:low": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-1:low:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-1:low:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-1:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-2": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-2:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-2:high": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-2:high:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-2:high:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-2:low": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-2:low:am": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-2:low:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-12-2:pm": [
+      "wind_slab"
+    ],
+    "IT-MeteoMont-13-1": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-1:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-1:high": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-1:high:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-1:high:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-1:low": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-1:low:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-1:low:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-1:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-2": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-2:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-2:high": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-2:high:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-2:high:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-2:low": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-2:low:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-2:low:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-2:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-3": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-3:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-3:high": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-3:high:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-3:high:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-3:low": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-3:low:am": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-3:low:pm": [
+      "no_distinct_avalanche_problem"
+    ],
+    "IT-MeteoMont-13-3:pm": [
+      "no_distinct_avalanche_problem"
+    ]
+  }
+}

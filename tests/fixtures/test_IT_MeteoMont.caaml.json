@@ -3,6 +3,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -17,10 +27,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -52,6 +58,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -66,10 +82,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -95,6 +107,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -109,10 +131,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -141,6 +159,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -155,10 +183,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -190,6 +214,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -204,10 +238,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -233,6 +263,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -247,10 +287,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -285,6 +321,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -299,10 +342,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -340,6 +379,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -354,10 +400,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -400,10 +442,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -455,10 +493,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -481,6 +515,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -495,10 +536,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -530,6 +567,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -544,10 +588,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -579,6 +619,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -593,10 +640,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -628,6 +671,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -642,10 +692,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -677,6 +723,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -691,10 +744,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -729,6 +778,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -743,10 +799,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -775,6 +827,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -789,10 +848,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -821,6 +876,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -835,10 +897,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -864,6 +922,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -878,10 +943,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -907,6 +968,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "new_snow"
         }
       ],
@@ -921,10 +992,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -950,6 +1017,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "new_snow"
         }
       ],
@@ -964,10 +1041,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -993,6 +1066,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "new_snow"
         }
       ],
@@ -1007,10 +1090,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -1050,10 +1129,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -1096,10 +1171,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -1122,6 +1193,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -1136,10 +1217,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -1177,10 +1254,6 @@
         {
           "mainValue": "no_snow",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "no_snow",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -1203,6 +1276,12 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -1217,10 +1296,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -1246,6 +1321,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -1260,10 +1345,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -1289,6 +1370,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -1303,10 +1394,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -1349,10 +1436,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -1389,10 +1472,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -1435,10 +1514,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -1475,10 +1550,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -1521,10 +1592,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -1561,10 +1628,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -1607,10 +1670,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -1645,10 +1704,6 @@
         {
           "mainValue": "no_snow",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "no_snow",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -1671,6 +1726,11 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -1688,10 +1748,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -1714,6 +1770,11 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -1731,10 +1792,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -1757,6 +1814,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -1771,10 +1838,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -1806,6 +1869,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -1820,10 +1893,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -1849,6 +1918,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -1863,10 +1942,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -1895,6 +1970,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -1909,10 +1994,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -1944,6 +2025,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -1958,10 +2049,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -1987,6 +2074,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -2001,10 +2098,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -2039,6 +2132,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -2053,10 +2153,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -2094,6 +2190,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -2108,10 +2211,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -2154,10 +2253,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -2209,10 +2304,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -2235,6 +2326,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -2249,10 +2347,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -2284,6 +2378,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -2298,10 +2399,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -2333,6 +2430,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -2347,10 +2451,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -2382,6 +2482,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -2396,10 +2503,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -2431,6 +2534,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -2445,10 +2555,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -2483,6 +2589,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -2497,10 +2610,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -2529,6 +2638,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -2543,10 +2659,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -2575,6 +2687,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -2589,10 +2708,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -2618,6 +2733,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -2632,10 +2754,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -2661,6 +2779,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "new_snow"
         }
       ],
@@ -2675,10 +2803,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -2704,6 +2828,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "new_snow"
         }
       ],
@@ -2718,10 +2852,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -2747,6 +2877,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "new_snow"
         }
       ],
@@ -2761,10 +2901,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -2807,10 +2943,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -2847,10 +2979,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -2893,10 +3021,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -2928,10 +3052,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "no_snow",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "no_snow",
           "validTimePeriod": "all_day"
@@ -2974,10 +3094,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -3000,6 +3116,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "new_snow"
         }
       ],
@@ -3014,10 +3140,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -3043,6 +3165,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "new_snow"
         }
       ],
@@ -3057,10 +3189,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -3086,6 +3214,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "new_snow"
         }
       ],
@@ -3129,6 +3267,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "new_snow"
         }
       ],
@@ -3172,6 +3320,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "new_snow"
         }
       ],
@@ -3215,6 +3373,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -3258,6 +3426,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -3318,10 +3496,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -3361,10 +3535,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -3387,6 +3557,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "new_snow"
         }
       ],
@@ -3401,10 +3581,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -3430,6 +3606,11 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -3444,10 +3625,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -3473,6 +3650,11 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -3487,10 +3669,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -3516,6 +3694,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -3530,10 +3718,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -3565,6 +3749,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -3579,10 +3773,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -3608,6 +3798,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -3622,10 +3822,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -3654,6 +3850,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -3668,10 +3874,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -3703,6 +3905,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -3717,10 +3929,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -3746,6 +3954,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -3760,10 +3978,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -3798,6 +4012,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -3812,10 +4033,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -3853,6 +4070,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -3867,10 +4091,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -3913,10 +4133,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -3968,10 +4184,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -3994,6 +4206,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -4008,10 +4227,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -4043,6 +4258,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -4057,10 +4279,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -4092,6 +4310,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -4106,10 +4331,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -4141,6 +4362,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -4155,10 +4383,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -4190,6 +4414,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -4204,10 +4435,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -4242,6 +4469,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -4256,10 +4490,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -4288,6 +4518,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -4302,10 +4539,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -4334,6 +4567,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -4348,10 +4588,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -4377,6 +4613,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -4391,10 +4634,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -4420,6 +4659,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -4434,10 +4683,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -4463,6 +4708,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -4477,10 +4732,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -4506,6 +4757,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -4520,10 +4781,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -4549,6 +4806,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -4563,10 +4830,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -4609,10 +4872,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -4652,10 +4911,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -4687,10 +4942,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "no_snow",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "no_snow",
           "validTimePeriod": "all_day"
@@ -4733,10 +4984,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -4759,6 +5006,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -4773,10 +5030,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -4802,6 +5055,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "new_snow"
         }
       ],
@@ -4816,10 +5079,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -4845,6 +5104,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "new_snow"
         }
       ],
@@ -4888,6 +5157,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -4931,6 +5210,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wind_slab"
         }
       ],
@@ -4974,6 +5263,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -5017,6 +5316,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -5031,10 +5340,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -5077,10 +5382,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -5120,10 +5421,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -5146,6 +5443,11 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -5160,10 +5462,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -5189,6 +5487,11 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -5203,10 +5506,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -5232,6 +5531,11 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -5246,10 +5550,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -5275,6 +5575,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -5289,10 +5599,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -5324,6 +5630,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -5338,10 +5654,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -5367,6 +5679,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -5381,10 +5703,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -5413,6 +5731,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -5427,10 +5755,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -5462,6 +5786,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -5476,10 +5810,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -5505,6 +5835,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -5519,10 +5859,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -5557,6 +5893,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -5571,10 +5914,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -5612,6 +5951,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -5626,10 +5972,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "considerable",
           "validTimePeriod": "all_day"
@@ -5672,10 +6014,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -5727,10 +6065,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -5753,6 +6087,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -5767,10 +6108,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -5802,6 +6139,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -5816,10 +6160,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -5851,6 +6191,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -5865,10 +6212,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -5900,6 +6243,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -5914,10 +6264,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -5949,6 +6295,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -5963,10 +6316,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -6001,6 +6350,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -6015,10 +6371,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -6047,6 +6399,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "persistent_weak_layers"
         }
       ],
@@ -6061,10 +6420,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -6093,6 +6448,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -6107,10 +6469,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -6136,6 +6494,13 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -6150,10 +6515,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -6179,6 +6540,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -6193,10 +6564,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -6222,6 +6589,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -6236,10 +6613,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -6265,6 +6638,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -6279,10 +6662,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -6325,10 +6704,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -6365,10 +6740,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -6411,10 +6782,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -6446,10 +6813,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "no_snow",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "no_snow",
           "validTimePeriod": "all_day"
@@ -6492,10 +6855,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -6518,6 +6877,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -6532,10 +6901,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -6561,6 +6926,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -6575,10 +6950,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "moderate",
           "validTimePeriod": "all_day"
@@ -6604,6 +6975,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -6647,6 +7028,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -6690,6 +7081,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -6733,6 +7134,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -6747,10 +7158,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -6776,6 +7183,16 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -6790,10 +7207,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -6836,10 +7249,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -6879,10 +7288,6 @@
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
-        },
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
         }
       ],
       "regions": [
@@ -6905,6 +7310,11 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -6919,10 +7329,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -6948,6 +7354,11 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -6962,10 +7373,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"
@@ -6991,6 +7398,11 @@
     {
       "avalancheProblems": [
         {
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
           "problemType": "wet_snow"
         }
       ],
@@ -7005,10 +7417,6 @@
         }
       },
       "dangerRatings": [
-        {
-          "mainValue": "low",
-          "validTimePeriod": "all_day"
-        },
         {
           "mainValue": "low",
           "validTimePeriod": "all_day"

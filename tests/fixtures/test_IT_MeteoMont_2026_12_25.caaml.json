@@ -1,0 +1,4187 @@
+{
+  "bulletins": [
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "7",
+          "snowDepthAltitude": "1600"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "CALABRIA / Appennino Calabro",
+          "regionID": "IT-MeteoMont-13-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "0",
+          "snowDepthAltitude": "1532"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "BASILICATA / Appennino Lucano",
+          "regionID": "IT-MeteoMont-13-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "0",
+          "snowDepthAltitude": "1400"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PUGLIA / Appennino Campano",
+          "regionID": "IT-MeteoMont-13-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "problemType": "wind_slab"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "8",
+          "snowDepthAltitude": "1790"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LAZIO / Monti Simbruini e Meta",
+          "regionID": "IT-MeteoMont-12-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "problemType": "wind_slab"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "9",
+          "snowDepthAltitude": "1825"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LAZIO / Terminillo Monti Reatini e Laga Ovest",
+          "regionID": "IT-MeteoMont-12-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "0",
+          "snowDepthAltitude": "1429"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "MOLISE / Matese",
+          "regionID": "IT-MeteoMont-11-7"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "0",
+          "snowDepthAltitude": "1490"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "MOLISE / Mainarde-Alto Molise",
+          "regionID": "IT-MeteoMont-11-6"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "0",
+          "snowDepthAltitude": "1729"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "ABRUZZO / Velino - Sirente",
+          "regionID": "IT-MeteoMont-11-5"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "0",
+          "snowDepthAltitude": "1520"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "ABRUZZO / P.N. Abruzzo",
+          "regionID": "IT-MeteoMont-11-4"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "3",
+          "snowDepth": "1",
+          "snowDepthAltitude": "1650"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "ABRUZZO / Majella",
+          "regionID": "IT-MeteoMont-11-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "problemType": "persistent_weak_layers"
+        },
+        {
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "problemType": "wet_snow"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "74",
+          "snowDepthAltitude": "2396"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "ABRUZZO / Gran Sasso Ovest",
+          "regionID": "IT-MeteoMont-11-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "0",
+          "snowDepthAltitude": "1380"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "ABRUZZO / Gran Sasso Est - Laga Est",
+          "regionID": "IT-MeteoMont-11-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "0",
+          "snowDepthAltitude": "1700"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "MARCHE / Appennino Umbro-Marchig. merid. - Monti Sibillini",
+          "regionID": "IT-MeteoMont-10-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "--",
+          "snowDepth": "--",
+          "snowDepthAltitude": "--"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "MARCHE / Appennino Umbro-Marchigiano settentrionale",
+          "regionID": "IT-MeteoMont-10-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "--",
+          "snowDepth": "--",
+          "snowDepthAltitude": "--"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "TOSCANA / Monte Amiata",
+          "regionID": "IT-MeteoMont-09-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "--",
+          "snowDepth": "--",
+          "snowDepthAltitude": "--"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "TOSCANA / Appennino Toscano meridionale",
+          "regionID": "IT-MeteoMont-09-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "problemType": "wet_snow"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "8",
+          "snowDepthAltitude": "1650"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "TOSCANA / Alpi Apuane - Appennino Toscano settentrionale",
+          "regionID": "IT-MeteoMont-09-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "12",
+          "snowDepthAltitude": "1450"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "EMILIA ROMAGNA / Appennino Romagnolo",
+          "regionID": "IT-MeteoMont-08-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "SE",
+            "S",
+            "SW",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "problemType": "wet_snow"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "10",
+          "snowDepthAltitude": "1840"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "EMILIA ROMAGNA / Appennino Emiliano Centrale",
+          "regionID": "IT-MeteoMont-08-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "--",
+          "snowDepth": "--",
+          "snowDepthAltitude": "--"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "EMILIA ROMAGNA / Appennino Emiliano Occidentale",
+          "regionID": "IT-MeteoMont-08-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "--",
+          "snowDepth": "--",
+          "snowDepthAltitude": "--"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LIGURIA / Appennino Ligure",
+          "regionID": "IT-MeteoMont-07-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
+          "problemType": "wet_snow"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "30",
+          "snowDepthAltitude": "1800"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LIGURIA / Alpi Liguri sud",
+          "regionID": "IT-MeteoMont-07-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "2400"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "elevation": {
+            "upperBound": "2400"
+          },
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "21",
+          "snowDepthAltitude": "1885"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2400"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2400"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PIEMONTE / Alpi Liguri nord",
+          "regionID": "IT-MeteoMont-06-7"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "45",
+          "snowDepthAltitude": "2305"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PIEMONTE / Alpi Marittime",
+          "regionID": "IT-MeteoMont-06-6"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "54",
+          "snowDepthAltitude": "2685"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PIEMONTE / Alpi Cozie sud",
+          "regionID": "IT-MeteoMont-06-5"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "57",
+          "snowDepthAltitude": "2280"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PIEMONTE / Alpi Cozie nord",
+          "regionID": "IT-MeteoMont-06-4"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "30",
+          "snowDepthAltitude": "2659"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PIEMONTE / Alpi Graie",
+          "regionID": "IT-MeteoMont-06-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "87",
+          "snowDepthAltitude": "2078"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PIEMONTE / Alpi Pennine",
+          "regionID": "IT-MeteoMont-06-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "109",
+          "snowDepthAltitude": "2453"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PIEMONTE / Alpi Lepontine",
+          "regionID": "IT-MeteoMont-06-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "5",
+          "snowDepthAltitude": "1441"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LOMBARDIA / Appennino Pavese",
+          "regionID": "IT-MeteoMont-04-4"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "problemType": "wet_snow"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "problemType": "wet_snow"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "60",
+          "snowDepthAltitude": "1780"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LOMBARDIA / Prealpi Lombarde",
+          "regionID": "IT-MeteoMont-04-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "125",
+          "snowDepthAltitude": "2080"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LOMBARDIA / Alpi Orobiche",
+          "regionID": "IT-MeteoMont-04-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "80",
+          "snowDepthAltitude": "2010"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LOMBARDIA / Alpi Retiche",
+          "regionID": "IT-MeteoMont-04-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "0",
+          "snowDepth": "61",
+          "snowDepthAltitude": "1990"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "VENETO / Prealpi",
+          "regionID": "IT-MeteoMont-02-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "W",
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "9",
+          "snowDepth": "78",
+          "snowDepthAltitude": "1860"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "VENETO / Dolomiti meridionali",
+          "regionID": "IT-MeteoMont-02-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "W",
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "12",
+          "snowDepth": "100",
+          "snowDepthAltitude": "2409"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "VENETO / Dolomiti settentrionali",
+          "regionID": "IT-MeteoMont-02-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "W",
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "1",
+          "snowDepth": "46",
+          "snowDepthAltitude": "1717"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "FRIULI VENEZIA GIULIA / Alpi Carniche occidentali",
+          "regionID": "IT-MeteoMont-01-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "W",
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "6",
+          "snowDepth": "79",
+          "snowDepthAltitude": "1983"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "FRIULI VENEZIA GIULIA / Alpi Carniche orientali",
+          "regionID": "IT-MeteoMont-01-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "W",
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-25"
+        },
+        "MeteoMont": {
+          "freshSnow": "2",
+          "snowDepth": "121",
+          "snowDepthAltitude": "1837"
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "FRIULI VENEZIA GIULIA / Alpi Giulie",
+          "regionID": "IT-MeteoMont-01-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-26T00:00:00+01:00",
+        "startTime": "2026-12-25T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "CALABRIA / Appennino Calabro",
+          "regionID": "IT-MeteoMont-13-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "BASILICATA / Appennino Lucano",
+          "regionID": "IT-MeteoMont-13-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PUGLIA / Appennino Campano",
+          "regionID": "IT-MeteoMont-13-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "problemType": "wind_slab"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LAZIO / Monti Simbruini e Meta",
+          "regionID": "IT-MeteoMont-12-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "problemType": "wind_slab"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LAZIO / Terminillo Monti Reatini e Laga Ovest",
+          "regionID": "IT-MeteoMont-12-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "MOLISE / Matese",
+          "regionID": "IT-MeteoMont-11-7"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "MOLISE / Mainarde-Alto Molise",
+          "regionID": "IT-MeteoMont-11-6"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "ABRUZZO / Velino - Sirente",
+          "regionID": "IT-MeteoMont-11-5"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "ABRUZZO / P.N. Abruzzo",
+          "regionID": "IT-MeteoMont-11-4"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "ABRUZZO / Majella",
+          "regionID": "IT-MeteoMont-11-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "problemType": "persistent_weak_layers"
+        },
+        {
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "ABRUZZO / Gran Sasso Ovest",
+          "regionID": "IT-MeteoMont-11-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "ABRUZZO / Gran Sasso Est - Laga Est",
+          "regionID": "IT-MeteoMont-11-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "MARCHE / Appennino Umbro-Marchig. merid. - Monti Sibillini",
+          "regionID": "IT-MeteoMont-10-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "MARCHE / Appennino Umbro-Marchigiano settentrionale",
+          "regionID": "IT-MeteoMont-10-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "TOSCANA / Monte Amiata",
+          "regionID": "IT-MeteoMont-09-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "TOSCANA / Appennino Toscano meridionale",
+          "regionID": "IT-MeteoMont-09-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "problemType": "wet_snow"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "TOSCANA / Alpi Apuane - Appennino Toscano settentrionale",
+          "regionID": "IT-MeteoMont-09-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "EMILIA ROMAGNA / Appennino Romagnolo",
+          "regionID": "IT-MeteoMont-08-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "SE",
+            "S",
+            "SW",
+            "W"
+          ],
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "problemType": "wet_snow"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "EMILIA ROMAGNA / Appennino Emiliano Centrale",
+          "regionID": "IT-MeteoMont-08-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "EMILIA ROMAGNA / Appennino Emiliano Occidentale",
+          "regionID": "IT-MeteoMont-08-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LIGURIA / Appennino Ligure",
+          "regionID": "IT-MeteoMont-07-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
+          "problemType": "wet_snow"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LIGURIA / Alpi Liguri sud",
+          "regionID": "IT-MeteoMont-07-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "lowerBound": "2400"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "elevation": {
+            "upperBound": "2400"
+          },
+          "problemType": "no_distinct_avalanche_problem"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2400"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2400"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PIEMONTE / Alpi Liguri nord",
+          "regionID": "IT-MeteoMont-06-7"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PIEMONTE / Alpi Marittime",
+          "regionID": "IT-MeteoMont-06-6"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PIEMONTE / Alpi Cozie sud",
+          "regionID": "IT-MeteoMont-06-5"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PIEMONTE / Alpi Cozie nord",
+          "regionID": "IT-MeteoMont-06-4"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E",
+            "SE"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PIEMONTE / Alpi Graie",
+          "regionID": "IT-MeteoMont-06-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PIEMONTE / Alpi Pennine",
+          "regionID": "IT-MeteoMont-06-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "PIEMONTE / Alpi Lepontine",
+          "regionID": "IT-MeteoMont-06-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "no_snow",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LOMBARDIA / Appennino Pavese",
+          "regionID": "IT-MeteoMont-04-4"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "problemType": "wet_snow"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "problemType": "wet_snow"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LOMBARDIA / Prealpi Lombarde",
+          "regionID": "IT-MeteoMont-04-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE"
+          ],
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2200"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2200"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LOMBARDIA / Alpi Orobiche",
+          "regionID": "IT-MeteoMont-04-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "NW",
+            "N",
+            "NE",
+            "E"
+          ],
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "LOMBARDIA / Alpi Retiche",
+          "regionID": "IT-MeteoMont-04-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "mainValue": "low",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "VENETO / Prealpi",
+          "regionID": "IT-MeteoMont-02-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "VENETO / Dolomiti meridionali",
+          "regionID": "IT-MeteoMont-02-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "2300"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "2300"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "VENETO / Dolomiti settentrionali",
+          "regionID": "IT-MeteoMont-02-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "FRIULI VENEZIA GIULIA / Alpi Carniche occidentali",
+          "regionID": "IT-MeteoMont-01-3"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "FRIULI VENEZIA GIULIA / Alpi Carniche orientali",
+          "regionID": "IT-MeteoMont-01-2"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    },
+    {
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-26"
+        },
+        "MeteoMont": {
+          "freshSnow": null,
+          "snowDepth": null,
+          "snowDepthAltitude": null
+        }
+      },
+      "dangerRatings": [
+        {
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        },
+        {
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "regions": [
+        {
+          "name": "FRIULI VENEZIA GIULIA / Alpi Giulie",
+          "regionID": "IT-MeteoMont-01-1"
+        }
+      ],
+      "source": {
+        "provider": {
+          "name": "METEOMONT Carabinieri",
+          "website": "https://meteomont.carabinieri.it/home?lang=en"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-27T00:00:00+01:00",
+        "startTime": "2026-12-26T00:00:00+01:00"
+      }
+    }
+  ]
+}
