@@ -67,37 +67,48 @@ The log files are written to `./logs` by default the folder can be adjusted by s
 A CLI output of the bulletin can be generated with the `--cli` parameter. Default is `n`, which gives no CLI output. With `y` a CLI output is generated in addition to the JSON files. With `o`, only the cli output is generated but no JSON files are written.
 
 ## Supported Regions
-At the moment the following regions are supported with the localization versions mentioned:
-- AD (Danger Ratings only)
-- AT Tirol (https://avalanche.report) (EN/DE/FR)
-- AT Kärnten (https://lawinenwarndienst.ktn.gv.at/) (DE)
-- AT Oberöstereich (https://www.land-oberoesterreich.gv.at/lawinenwarndienst.htm) (DE)
-- AT Niederösterreich (https://www.lawinenwarndienst-niederoesterreich.at/) (DE)
-- AT Salzburg (https://lawine.salzburg.at/) (EN/DE)
-- AT Styria (https://www.lawine-steiermark.at/) (EN/DE)
-- AT Vorarlberg (https://warndienste.cnv.at/dibos/lawine/index.html) (EN/DE)
-- CH (including FL) (https://www.slf.ch/en/index.html) (EN/DE)
-- CZ (https://www.horskasluzba.cz/cz/avalanche-json) (CZ)
-- DE Bavaria (https://www.lawinenwarndienst-bayern.de) (EN/DE)
-- ES Pyrenees Basque (http://www.aemet.es/xml/montana/p18tarn1.xml) (ES)
-- ES Pyrenees Catalan (https://bpa.icgc.cat) (ES)
-- ES Val d'Aran (https://lauegi.conselharan.org/) (EN/DE)
-- FR (https://meteofrance.com/meteo-montagne) (FR)
-- GB (https://www.sais.gov.uk/) (EN)
-- IS (https://en.vedur.is/avalanches/forecast) (IS/EN)
-- IT Bolzano (https://avalanche.report) (EN/DE)
-- IT Trentino (https://avalanche.report) (EN/DE)
-- IT Piemonte (https://bollettini.aineva.it/) (EN/DE/FR)
-- IT Valle d’Aosta (https://bollettini.aineva.it/) (EN/DE/FR)
-- IT Lombardia (https://bollettini.aineva.it/) (EN/DE/FR)
-- IT Veneto (https://bollettini.aineva.it/) (EN/DE/FR)
-- IT Friuli – Venezia Giulia (https://bollettini.aineva.it/) (EN/DE/FR)
-- IT Marche (https://bollettini.aineva.it/) (EN/DE/FR)
-- SI (http://meteo.arso.gov.si/) (SI)
-- SK (http://www.laviny.sk/) (SK)
-- NO (https://www.varsom.no) (NO/EN)
-- PL (https://www.gopr.pl/) (PL)
-- PL (https://lawiny.topr.pl/) (PL)
+
+At the moment, the following regions are supported. The languages refer to the bulletin texts; "ratings only" and "ratings and problems only" denote regions without bulletin texts.
+
+| Region ID | Region | Avalanche warning service | Languages |
+| --- | --- | --- | --- |
+| AD | Andorra | [SMA](https://www.meteo.ad/en/snowstate) | ratings only |
+| AT-02 | Austria: Kärnten | [LWD Kärnten](https://lawinenwarndienst.ktn.gv.at) | EN/CA/DE/ES/FR/IT/OC/SL |
+| AT-03 | Austria: Niederösterreich | [LWD Niederösterreich](https://www.lawinenwarndienst-niederoesterreich.at) | EN/DE |
+| AT-04 | Austria: Oberösterreich | [LWD Oberösterreich](https://oberoesterreich.avalanche-warnings.eu) | EN/DE |
+| AT-05 | Austria: Salzburg | [LWD Salzburg](https://lawine.salzburg.at/en) | EN/DE |
+| AT-06 | Austria: Steiermark | [LWD Steiermark](https://www.lawine-steiermark.at) | EN/DE/IT |
+| AT-07 | Austria: Tirol | [LWD Tirol](https://avalanche.report) | EN/CA/DE/ES/FR/IT/OC/SL |
+| AT-08 | Austria: Vorarlberg | [LWD Vorarlberg](https://warnung.vorarlberg.at/vtgdb/dist/index.html#//lwd_lagebericht_en.html) | EN/DE |
+| CH | Switzerland (including Liechtenstein) | [SLF](https://whiterisk.ch/en/conditions) | EN/DE/FR/IT |
+| CZ | Czechia | [HS ČR](https://www.horskasluzba.cz/cz/pocasi-na-horach/lavinova-predpoved) | CS |
+| DE-BY | Germany: Bayern | [LWD Bayern](https://lawinenwarndienst.bayern.de/) | EN/DE |
+| ES | Spain: AEMET regions | [AEMET](https://www.aemet.es/es/eltiempo/prediccion/montana/boletin_peligro_aludes) | ES |
+| ES-AR | Spain: Aragón | [Aludes Aragón](https://aludes.aragon.es/) | EN/CA/DE/ES/FR/IT/OC |
+| ES-CT | Spain: Catalunya | [ICGC](https://bpa.icgc.cat) | EN/CA/ES |
+| ES-CT-L | Spain: Val d'Aran | [Centre de Lauegi d'Aran](https://lauegi.report/en) | EN/CA/DE/ES/FR/IT/OC |
+| FI | Finland | [FMI](https://en.ilmatieteenlaitos.fi/avalanche-forecast) | ratings only |
+| FR | France | [Météo-France](https://meteofrance.com/meteo-montagne) | FR |
+| GB | Great Britain: Scotland | [SAIS](https://www.sais.gov.uk) | EN |
+| IS | Iceland | [IMO](https://en.vedur.is/avalanches/forecast/) | EN/IS |
+| IT-21 | Italy: Piemonte | [AINEVA](https://bollettini-en.aineva.it) | EN/DE/FR/IT |
+| IT-23 | Italy: Valle d'Aosta | [AINEVA](https://bollettini-en.aineva.it) | EN/DE/FR/IT |
+| IT-25 | Italy: Lombardia | [AINEVA](https://bollettini-en.aineva.it) | EN/DE/FR/IT |
+| IT-25-SO-LI | Italy: Livigno | [ALPSOLUT](https://www.livigno.eu/en/avalanche-bulletin) | ratings and problems only |
+| IT-32-BZ | Italy: Südtirol/Alto Adige | [AINEVA](https://avalanche.report) | EN/CA/DE/ES/FR/IT/OC/SL |
+| IT-32-TN | Italy: Trentino | [AINEVA](https://avalanche.report) | EN/CA/DE/ES/FR/IT/OC/SL |
+| IT-34 | Italy: Veneto | [AINEVA](https://bollettini-en.aineva.it) | EN/DE/FR/IT |
+| IT-36 | Italy: Friuli Venezia Giulia | [AINEVA](https://bollettini-en.aineva.it) | EN/DE/FR/IT |
+| IT-57 | Italy: Marche | [AINEVA](https://bollettini-en.aineva.it) | EN/DE/FR/IT |
+| IT-MeteoMont | Italy: MeteoMont regions | [METEOMONT Carabinieri](https://meteomont.carabinieri.it/home?lang=en) | ratings and problems only |
+| NO | Norway | [NVE](https://www.varsom.no/en/avalanches/avalanche-warnings/) | EN/NO |
+| PL | Poland (excluding Tatra) | [Górskie OPR](https://lawiny.gopr.pl/) | EN/PL |
+| PL-12 | Poland: Tatra | [Tatrzańskie OPR](https://lawiny.topr.pl/en/home-english/) | EN/PL |
+| RO | Romania | [ANM](https://www.meteoromania.ro/Upload-Produse/nivologie/nivologie.pdf) | RO |
+| SE | Sweden | [Naturvårdsverket](https://lavinprognoser.se/en/) | SV |
+| SI | Slovenia | [ARSO](https://meteo.arso.gov.si/met/en/weather/bulletin/mountain/avalanche/bulletin/) | EN/DE/IT/SL |
+| SK | Slovakia | [SLP+HZS](https://avalanches.sk/) | EN/SK |
+| UA | Ukraine | [Ukrainian Hydrometeorological Center](https://www.meteo.gov.ua/en/Sniholavinni-poperedzhennya) | ratings and problems only |
 
 ### RegionIDs
 
