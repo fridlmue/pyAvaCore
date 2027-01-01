@@ -317,12 +317,8 @@
           "api:date": "https://static-aludes.aragon.es/bulletins/{date}/{date}_{region}_{lang}_CAAMLv6.json",
           "api:lang": [
             "en",
-            "de",
-            "it",
             "fr",
-            "es",
-            "ca",
-            "oc"
+            "es"
           ]
         }
       }

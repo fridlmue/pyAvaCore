@@ -84,7 +84,7 @@ At the moment, the following regions are supported. The languages refer to the b
 | CZ | Czechia | [HS ČR](https://www.horskasluzba.cz/cz/pocasi-na-horach/lavinova-predpoved) | CS |
 | DE-BY | Germany: Bayern | [LWD Bayern](https://lawinenwarndienst.bayern.de/) | EN/DE |
 | ES | Spain: AEMET regions | [AEMET](https://www.aemet.es/es/eltiempo/prediccion/montana/boletin_peligro_aludes) | ES |
-| ES-AR | Spain: Aragón | [Aludes Aragón](https://aludes.aragon.es/) | EN/CA/DE/ES/FR/IT/OC |
+| ES-AR | Spain: Aragón | [Aludes Aragón](https://aludes.aragon.es/) | EN/ES/FR |
 | ES-CT | Spain: Catalunya | [ICGC](https://bpa.icgc.cat) | CA/ES |
 | ES-CT-L | Spain: Val d'Aran | [Centre de Lauegi d'Aran](https://lauegi.report/en) | EN/CA/DE/ES/FR/IT/OC |
 | FI | Finland | [FMI](https://en.ilmatieteenlaitos.fi/avalanche-forecast) | ratings only |
