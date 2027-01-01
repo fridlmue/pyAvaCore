@@ -116,6 +116,9 @@ class TestAll(SnowTest):
             "MODERAT (2) per sobre de 2.200 m.\nFEBLE (1) per sota."
         )
         data[0]["grau_perill_secundari"] = "1"
+        # texts are missing in English
+        data[0]["text_estat_mantell"] = None
+        data_ca[0]["text_estat_mantell"] = "Mantell nival"
         png = (fixtures / "test_ES_CT_distribution.png").read_bytes()
         urls = []
 
@@ -150,6 +153,7 @@ class TestAll(SnowTest):
                 ("low", Elevation(upperBound="2200")),
             ],
         )
+        self.assertEqual("Mantell nival", bulletin.avalancheActivity.comment)
         problem = bulletin.avalancheProblems[0]
         self.assertEqual(problem.aspects, ["N", "NE", "E", "W", "NW"])
         self.assertEqual(problem.elevation, Elevation(lowerBound="2100"))
