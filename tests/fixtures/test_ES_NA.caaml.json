@@ -1,0 +1,89 @@
+{
+  "bulletins": [
+    {
+      "avalancheActivity": {
+        "comment": "Problema de placas de viento. Problema de nieve h\u00fameda.\n\nMa\u00f1ana viernes se esperan acumulados de nieve reciente de entre 15-25 cm, que caer\u00e1 con m\u00e1s intensidad por la tarde por lo que el peligro ir\u00e1 aumentando a lo largo del d\u00eda. Las nevadas ir\u00e1n acompa\u00f1adas de vientos fuertes con rachas muy fuertes de componente oeste. Se formar\u00e1n placas de viento en todas las orientaciones, aunque especialmente en orientaciones este y sur. Podr\u00e1n desencadenarse f\u00e1cilmente ante una sobrecarga d\u00e9bil (un esquiador), ocasionando aludes de tama\u00f1o peque\u00f1o (1, riesgo de ca\u00edda) o localmente mediano (2, capaz de enterrar a una persona).\n\nAsimismo, con el ascenso de la cota de nieve, la lluvia por debajo de unos 1800 m podr\u00e1 dar lugar a purgas de nieve h\u00fameda, en general de tama\u00f1o peque\u00f1o (1) o localmente mediano (2) en zonas de acumulaci\u00f3n, principalmente durante la segunda mitad del d\u00eda."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "1800"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "upperBound": "1800"
+          },
+          "problemType": "wet_snow"
+        }
+      ],
+      "bulletinID": "ES-NA_2026-12-31T18:11:02+01:00",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-01"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-31T18:11:02+01:00",
+      "regions": [
+        {
+          "name": "Pirineo navarro",
+          "regionID": "ES-NA"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Durante la jornada de hoy jueves se est\u00e1n producido precipitaciones d\u00e9biles o localmente moderadas, con la cota de nieve descendiendo al nivel de los valles, acompa\u00f1adas de vientos fuertes del oeste y noroeste que propiciar\u00e1n la formaci\u00f3n de placas de viento. La nieve nueva se deposita sobre un manto en general encostrado e irregular, algo erosionado en solanas de cotas bajas y con grosores muy variables en cotas altas debido al efecto del viento. A las 8Z los espesores rondan los 60 cm a 1700 m."
+      },
+      "source": {
+        "provider": {
+          "name": "AEMET",
+          "website": "https://www.aemet.es/es/eltiempo/prediccion/montana/boletin_peligro_aludes"
+        }
+      },
+      "tendency": [
+        {
+          "comment": "Peligro en ascenso con la continuaci\u00f3n de las nevadas.",
+          "validTime": {
+            "endTime": "2027-01-02T23:59:59+01:00",
+            "startTime": "2027-01-02T00:00:00+01:00"
+          }
+        }
+      ],
+      "validTime": {
+        "endTime": "2027-01-01T23:59:59+01:00",
+        "startTime": "2027-01-01T00:00:00+01:00"
+      },
+      "weatherForecast": {
+        "comment": "Muy nuboso o cubierto. Visibilidad reducida. Se esperan precipitaciones moderadas a lo largo del d\u00eda. Cota de nieve: en ascenso, de 900-1000 a 1600-1800 metros al final. Temperaturas sin apenas cambios salvo algunos ascensos ligeros de las m\u00e1ximas. Heladas d\u00e9biles, moderadas en cotas altas. Soplar\u00e1n vientos moderados o fuertes de componente oeste, con rachas muy fuertes en cotas altas y zonas expuestas.\n\nDatos en la atm\u00f3sfera libre:\n\nAltitud de la isoterma de 0 \u00baC: Altitud de la isoterma de -10 \u00baC:\n\nViento a 1500 m: Viento a 3000 m:"
+      }
+    }
+  ]
+}

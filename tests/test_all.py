@@ -8,6 +8,7 @@ import xml.etree.ElementTree as ET
 from urllib.error import HTTPError
 from tests import SnowTest
 from avacore.avabulletin import Elevation
+import avacore.fpdf
 import avacore.processor_AD
 import avacore.processor_caamlv6
 import avacore.processor_ES_CT
@@ -172,19 +173,69 @@ class TestAll(SnowTest):
         processor = avacore.processor_CZ.Processor()
         self._test_processor(processor, "CZ")
 
-    def test_ES_am_pm(self):
+    def _es_processor(self, fixture):
+        pdf = (self._fixture("pdf").parent / fixture).read_bytes()
         processor = avacore.processor_ES.Processor()
-        self._test_processor(processor, "ES")
+        processor._fetch_pdf = lambda url: pdf
+        return processor
 
-    def test_ES(self):
-        processor = avacore.processor_ES.Processor()
-        self._test_processor(processor, "ES")
+    def test_ES_NA(self):
+        self._test_processor(self._es_processor("test_ES_NA.pdf"), "ES-NA")
+
+    def test_ES_PE(self):
+        # danger levels split by elevation, tables for the following days
+        self._test_processor(self._es_processor("test_ES_PE.pdf"), "ES-PE")
 
     def test_ES_off_season(self):
-        processor = avacore.processor_ES.Processor()
+        processor = self._es_processor("test_ES_off_season.pdf")
         with self.assertLogs(level="WARNING"):
-            bulletins = processor.parse_xml_file("ES", self._xml)
+            bulletins = processor.process_bulletin("ES-GU")
         self.assertEqual([], bulletins.bulletins)
+
+    def test_ES_danger_ratings(self):
+        pdf = (self._fixture("pdf").parent / "test_ES_PE.pdf").read_bytes()
+        page = avacore.fpdf.read_pages(pdf)[0]
+        sections = avacore.processor_ES.read_sections(page)
+        parse = avacore.processor_ES.parse_danger_ratings
+        # 2 above 1800m, 1 below
+        by_elevation = sections[0].distribution()
+        # 2, increasing to 3 at night
+        by_time = sections[1].distribution()
+        self.assertEqual(
+            [("earlier", "moderate"), ("later", "considerable")],
+            [(r.validTimePeriod, r.mainValue) for r in parse([3, 2], by_time)],
+        )
+        self.assertEqual(
+            [("1800", None, "high"), (None, "1800", "moderate")],
+            [
+                (r.elevation.lowerBound, r.elevation.upperBound, r.mainValue)
+                for r in parse([4, 2], by_elevation)
+            ],
+        )
+        # use the maximum if the distribution is unknown
+        with self.assertLogs(level="WARNING"):
+            ratings = parse([3, 2], sections[2].distribution())
+        self.assertEqual(["considerable"], [r.mainValue for r in ratings])
+
+    def test_ES_elevation(self):
+        width, left, top = 150, 86, 35
+        digits = avacore.processor_ES.DIGITS
+
+        def image(text):
+            rows = [bytearray(b"\xff" * 3 * width) for _ in range(115)]
+            for n, digit in enumerate(text):
+                for i, darkness in enumerate(digits.get(digit, "90" * 70)):
+                    x, y = left + 10 * n + i % 10, top + i // 10
+                    value = 255 - int(darkness) * 28
+                    rows[y][3 * x : 3 * x + 3] = bytes([value] * 3)
+            return avacore.fpdf.Image(0, 0, width, 115, rows)
+
+        parse = avacore.processor_ES.parse_elevation
+        for text in ("1800", "2200", "1950", "2347", "1600"):
+            self.assertEqual(text, parse(image(text), left, top))
+        for text in ("9999", "1?00", "900"):
+            with self.assertLogs(level="WARNING"):
+                self.assertIsNone(parse(image(text), left, top))
 
     def test_FI(self):
         processor = avacore.processor_FI.Processor()
