@@ -3,16 +3,16 @@
     {
       "customData": {
         "ALBINA": {
-          "mainDate": "2023-02-04"
+          "mainDate": "2027-01-01"
         }
       },
       "dangerRatings": [
         {
-          "mainValue": "moderate",
+          "mainValue": "low",
           "validTimePeriod": "all_day"
         }
       ],
-      "publicationTime": "2023-02-03T14:08:00",
+      "publicationTime": "2026-12-31T15:13:00",
       "regions": [
         {
           "name": "Kilpisj\u00e4rvi",
@@ -26,23 +26,23 @@
         }
       },
       "validTime": {
-        "endTime": "2023-02-04T23:59:59",
-        "startTime": "2023-02-04T00:00:00"
+        "endTime": "2027-01-01T23:59:59",
+        "startTime": "2027-01-01T00:00:00"
       }
     },
     {
       "customData": {
         "ALBINA": {
-          "mainDate": "2023-02-04"
+          "mainDate": "2027-01-01"
         }
       },
       "dangerRatings": [
         {
-          "mainValue": "moderate",
+          "mainValue": "low",
           "validTimePeriod": "all_day"
         }
       ],
-      "publicationTime": "2023-02-03T14:08:00",
+      "publicationTime": "2026-12-31T15:13:00",
       "regions": [
         {
           "name": "Saariselk\u00e4",
@@ -56,23 +56,17 @@
         }
       },
       "validTime": {
-        "endTime": "2023-02-04T23:59:59",
-        "startTime": "2023-02-04T00:00:00"
+        "endTime": "2027-01-01T23:59:59",
+        "startTime": "2027-01-01T00:00:00"
       }
     },
     {
       "customData": {
         "ALBINA": {
-          "mainDate": "2023-02-04"
+          "mainDate": "2027-01-01"
         }
       },
-      "dangerRatings": [
-        {
-          "mainValue": "moderate",
-          "validTimePeriod": "all_day"
-        }
-      ],
-      "publicationTime": "2023-02-03T14:08:00",
+      "publicationTime": "2026-12-31T15:13:00",
       "regions": [
         {
           "name": "Ounas-Pallas",
@@ -86,23 +80,23 @@
         }
       },
       "validTime": {
-        "endTime": "2023-02-04T23:59:59",
-        "startTime": "2023-02-04T00:00:00"
+        "endTime": "2027-01-01T23:59:59",
+        "startTime": "2027-01-01T00:00:00"
       }
     },
     {
       "customData": {
         "ALBINA": {
-          "mainDate": "2023-02-04"
+          "mainDate": "2027-01-01"
         }
       },
       "dangerRatings": [
         {
-          "mainValue": "moderate",
+          "mainValue": "low",
           "validTimePeriod": "all_day"
         }
       ],
-      "publicationTime": "2023-02-03T14:08:00",
+      "publicationTime": "2026-12-31T15:13:00",
       "regions": [
         {
           "name": "Yll\u00e4s-Levi",
@@ -116,23 +110,23 @@
         }
       },
       "validTime": {
-        "endTime": "2023-02-04T23:59:59",
-        "startTime": "2023-02-04T00:00:00"
+        "endTime": "2027-01-01T23:59:59",
+        "startTime": "2027-01-01T00:00:00"
       }
     },
     {
       "customData": {
         "ALBINA": {
-          "mainDate": "2023-02-04"
+          "mainDate": "2027-01-01"
         }
       },
       "dangerRatings": [
         {
-          "mainValue": "moderate",
+          "mainValue": "low",
           "validTimePeriod": "all_day"
         }
       ],
-      "publicationTime": "2023-02-03T14:08:00",
+      "publicationTime": "2026-12-31T15:13:00",
       "regions": [
         {
           "name": "Luosto-Pyh\u00e4",
@@ -146,23 +140,23 @@
         }
       },
       "validTime": {
-        "endTime": "2023-02-04T23:59:59",
-        "startTime": "2023-02-04T00:00:00"
+        "endTime": "2027-01-01T23:59:59",
+        "startTime": "2027-01-01T00:00:00"
       }
     },
     {
       "customData": {
         "ALBINA": {
-          "mainDate": "2023-02-04"
+          "mainDate": "2027-01-01"
         }
       },
       "dangerRatings": [
         {
-          "mainValue": "moderate",
+          "mainValue": "low",
           "validTimePeriod": "all_day"
         }
       ],
-      "publicationTime": "2023-02-03T14:08:00",
+      "publicationTime": "2026-12-31T15:13:00",
       "regions": [
         {
           "name": "Ruka",
@@ -176,8 +170,8 @@
         }
       },
       "validTime": {
-        "endTime": "2023-02-04T23:59:59",
-        "startTime": "2023-02-04T00:00:00"
+        "endTime": "2027-01-01T23:59:59",
+        "startTime": "2027-01-01T00:00:00"
       }
     }
   ]

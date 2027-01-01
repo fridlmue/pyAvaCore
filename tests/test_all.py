@@ -23,6 +23,7 @@ import avacore.processor_RO
 import avacore.processor_SE
 import avacore.processor_UA
 import avacore.processor_GB
+from avacore.png import png
 
 
 class TestAll(SnowTest):
@@ -173,8 +174,47 @@ class TestAll(SnowTest):
     def test_FI(self):
         processor = avacore.processor_FI.Processor()
         processor.raw_data = io.BytesIO(self._fixture("png").read_bytes())
-        processor.today = datetime.datetime.fromisoformat("2023-02-03T14:08:00")
         self._test_processor(processor, "FI")
+
+    def test_FI_danger_colors(self):
+        fixture = self._fixture("png").parent / "test_FI.png"
+        for color, rating in avacore.processor_FI.danger_colors.items():
+            width, height, px, _ = png.Reader(filename=str(fixture)).read()
+            px = [bytearray(row) for row in px]
+            for _, _, x, y in avacore.processor_FI.fi_regions:
+                x -= 35
+                px[y + 10][3 * x : 3 * x + 3] = color
+            data = io.BytesIO()
+            png.Writer(width, height, greyscale=False).write(data, px)
+            processor = avacore.processor_FI.Processor()
+            processor.raw_data = data
+            bulletins = processor.process_bulletin("FI").bulletins
+            self.assertEqual(
+                [[rating]] * 6,
+                [[r.mainValue for r in b.dangerRatings] for b in bulletins],
+            )
+
+    def test_FI_layout_changed(self):
+        # map of 2023 with symbols at different positions
+        data = self._fixture("png").read_bytes()
+        processor = avacore.processor_FI.Processor()
+        processor.raw_data = io.BytesIO(data)
+        with self.assertRaisesRegex(ValueError, "map layout changed"):
+            processor.process_bulletin("FI")
+        _, _, px, _ = png.Reader(bytes=data).read()
+        self.assertEqual(
+            datetime.datetime(2023, 2, 3, 15, 22),
+            avacore.processor_FI.parse_updated(list(px)),
+        )
+
+    def test_FI_read_glyphs(self):
+        glyphs = avacore.processor_FI.GLYPHS
+        for gap in (0, 1, 2):
+            for text in ("04.07.2028", "14:44", "19:56", "23:37"):
+                columns = [c for char in text for c in glyphs[char] + [0] * gap]
+                self.assertEqual(text, avacore.processor_FI.read_glyphs(columns))
+        with self.assertRaises(ValueError):
+            avacore.processor_FI.read_glyphs([0xFFFFF] * 13)
 
     def test_FR(self):
         processor = avacore.processor_FR.Processor()
