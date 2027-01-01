@@ -90,7 +90,7 @@ At the moment, the following regions are supported. The languages refer to the b
 | FI | Finland | [FMI](https://en.ilmatieteenlaitos.fi/avalanche-forecast) | ratings only |
 | FR | France | [Météo-France](https://meteofrance.com/meteo-montagne) | FR |
 | GB | Great Britain: Scotland | [SAIS](https://www.sais.gov.uk) | EN |
-| IS | Iceland | [IMO](https://en.vedur.is/avalanches/forecast/) | EN/IS |
+| IS | Iceland | [IMO](https://www.vedur.is/snjoflod/en/) | EN/IS |
 | IT-21 | Italy: Piemonte | [AINEVA](https://bollettini-en.aineva.it) | EN/DE/FR/IT |
 | IT-23 | Italy: Valle d'Aosta | [AINEVA](https://bollettini-en.aineva.it) | EN/DE/FR/IT |
 | IT-25 | Italy: Lombardia | [AINEVA](https://bollettini-en.aineva.it) | EN/DE/FR/IT |

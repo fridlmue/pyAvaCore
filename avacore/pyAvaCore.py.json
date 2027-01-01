@@ -491,10 +491,10 @@
       {
         "name": "IMO",
         "url": {
-          "en": "https://en.vedur.is/avalanches/forecast/",
-          "is": "https://www.vedur.is/",
-          "api": "https://xmlweather.vedur.is/avalanche?op=xml&type=status&lang=en",
-          "api:is": "https://xmlweather.vedur.is/avalanche?op=xml&type=status&lang=is",
+          "en": "https://www.vedur.is/snjoflod/en/",
+          "is": "https://www.vedur.is/snjoflod/",
+          "api": "https://www.vedur.is/snjoflod/api/avalanche/forecast/details/{micro_region}/?lang=en",
+          "api:is": "https://www.vedur.is/snjoflod/api/avalanche/forecast/details/{micro_region}/?lang=is",
           "facebook": "https://www.facebook.com/Vedurstofan",
           "twitter": "https://twitter.com/vedurstofan/"
         }

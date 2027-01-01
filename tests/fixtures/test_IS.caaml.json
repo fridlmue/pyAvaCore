@@ -2,18 +2,21 @@
   "bulletins": [
     {
       "avalancheActivity": {
-        "comment": "A child was buried 19.2. when snow collapsed on it from Hamarinn above Hverager\u00f0i. Another human triggered avalanche 19.2. in a small steep slope south of \u00deingvallavatn. A naturally triggered avalanche released in Reykjafell in Mosfellsb\u00e6r on 20.02.",
-        "highlights": "Severe blizzard in mountains on Monday evening will form windslabs in northwesterly aspects, and earlier much snow is had drifted in E-winds. Weak layers increase the likelihood of human triggered avalanches. Snowstorm on Tuesday will probably maintain instabilities."
+        "comment": "Several avalanches were reported on northwest-facing slopes in Bl\u00e1fj\u00f6ll on 26 and 27 December. Many small and large avalanches were observed on Tuesday between K\u00e1lfatindar and Skri\u00f0utindar.",
+        "highlights": "The snowpack is generally thin but windslabs have formed on southerly and westerly aspects in strong NE-winds this week. A weak layer was observed on north- and northwest-facing slopes in Bl\u00e1fj\u00f6ll last weekend, and several avalanches were reported in the area.\n "
       },
       "avalancheProblems": [
         {
           "aspects": [
-            "SW",
-            "W",
-            "NW",
-            "N",
-            "NE"
+            "E",
+            "SE",
+            "S",
+            "SW"
           ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "300"
+          },
           "problemType": "wind_slab"
         },
         {
@@ -27,121 +30,66 @@
             "W",
             "NW"
           ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "300"
+          },
           "problemType": "persistent_weak_layers"
         }
       ],
-      "bulletinID": "IS-SV-2022-02-21T16:40:51+00:00",
+      "bulletinID": "IS-SV-2026-12-30",
       "customData": {
         "ALBINA": {
-          "mainDate": "2022-02-22"
+          "mainDate": "2026-12-30"
         }
       },
       "dangerRatings": [
         {
-          "mainValue": "high",
+          "mainValue": "moderate",
           "validTimePeriod": "all_day"
         }
       ],
-      "publicationTime": "2022-02-21T16:40:51+00:00",
+      "publicationTime": "2026-12-30T13:35:27+00:00",
       "regions": [
         {
+          "name": "Su\u00f0vesturhorni\u00f0",
           "regionID": "IS-SV"
         }
       ],
       "snowpackStructure": {
-        "highlights": "Considerable new snow in very strong southeast winds on Monday evening, and earlier much snow had accumulated in west facing slopes due to prevailing easterly winds. Weak layers have been found in the area, differently deeply buried. This increases the likelihood of human triggered avalanches. Instabilities are expected to be maintained in strong southwest winds with snow on Tuesday."
+        "comment": "The snowpack is generally thin but windslabs have formed on southerly and westerly aspects in strong NE-winds this week. A weak layer was observed on north- and northwest-facing slopes in Bl\u00e1fj\u00f6ll last weekend, and several avalanches were reported in the area. People travelling in the mountains are therefore advised to exercise caution on north-facing slopes. A widespread touchy weak layer has been identified in the snowpack between K\u00e1lfatindar and Skri\u00f0utindar, northeast of the forecast area."
       },
       "source": {
         "provider": {
           "name": "IMO",
-          "website": "https://en.vedur.is/avalanches/forecast/"
+          "website": "https://www.vedur.is/snjoflod/en/"
         }
       },
-      "travelAdvisory": {
-        "comment": "Southeast severe blizzard in mountains on Monday evening and considerable new snow being added in northwest and west aspects. Two human triggered avalanches reported on the 19th of Feb. in the SW part of the country in small steep slopes. Considerable snow was before in the country, it has drifted in strong winds. Easterly winds have been prevailing so older unstable wind slabs are most likely in W-facing slopes. Weak layers have been found in the snow in the SW-corner and southern Westfjords. Cornices are widely and they may collapse.",
-        "highlights": "Southeast severe blizzard in mountains on Monday night. Human triggered avalanches in SW part. Unstable wind slabs in W-facing slopes. Weak layers in the SW-corner and southern Westfjords."
-      },
       "validTime": {
-        "endTime": "2022-02-22T19:00:00+00:00",
-        "startTime": "2022-02-21T19:00:00+00:00"
+        "endTime": "2026-12-30T23:59:59+00:00",
+        "startTime": "2026-12-30T00:00:00+00:00"
       },
       "weatherForecast": {
-        "highlights": "Su\u00f0austan\u00e1tt \u00e1 m\u00e1nudagskv\u00f6ld, 23-28 m/s, mikil snj\u00f3koma til fjalla og hl\u00fdnandi ve\u00f0ur. Su\u00f0vestan stormur e\u00f0a rok fram eftir degi \u00e1 \u00feri\u00f0judag, gengur \u00e1 me\u00f0 \u00e9ljum og k\u00f3lnar aftur. Heldur h\u00e6gari breytileg \u00e1tt um kv\u00f6ldi\u00f0, og d\u00e1l\u00edtil snj\u00f3koma. H\u00e6g nor\u00f0l\u00e6g e\u00f0a breytileg \u00e1tt \u00e1 mi\u00f0vikudag og fimmtudag, \u00feurrt og kalt \u00ed ve\u00f0ri."
+        "comment": "Strong northeasterly winds with occasional snow showers in the mountains on Wednesday. Winds will ease on Thursday, but northerly winds will prevail until Saturday. Otherwise, mostly dry conditions are expected over the coming days, with decreasing temperatures."
       }
     },
     {
       "avalancheActivity": {
-        "comment": "Cornices collapsed in Skutulsfj\u00f6r\u00f0ur 19.2. and triggered avalanches.",
-        "highlights": "Unstable windslabs in westerly aspects and increasing after ENE storm night to Tuesday. Windslabs expected in easterly aspects after strong SW on Tuesday. NE storm and snowfall on Wednesday that can create high avalanche danger in mountains."
+        "comment": "Several avalanches were reported on northwest-facing slopes in Bl\u00e1fj\u00f6ll on 26 and 27 December. Many small and large avalanches were observed on Tuesday between K\u00e1lfatindar and Skri\u00f0utindar.",
+        "highlights": "The snowpack is generally thin but windslabs have formed on southerly and westerly aspects in strong NE-winds this week. A weak layer was observed on north- and northwest-facing slopes in Bl\u00e1fj\u00f6ll last weekend, and several avalanches were reported in the area.\n "
       },
       "avalancheProblems": [
         {
           "aspects": [
-            "SW",
-            "W",
-            "NW",
-            "N",
-            "NE"
-          ],
-          "problemType": "wind_slab"
-        }
-      ],
-      "bulletinID": "IS-VN-2022-02-21T15:49:01+00:00",
-      "customData": {
-        "ALBINA": {
-          "mainDate": "2022-02-22"
-        }
-      },
-      "dangerRatings": [
-        {
-          "mainValue": "considerable",
-          "validTimePeriod": "all_day"
-        }
-      ],
-      "publicationTime": "2022-02-21T15:49:01+00:00",
-      "regions": [
-        {
-          "regionID": "IS-VN"
-        }
-      ],
-      "snowpackStructure": {
-        "highlights": "Much snow has been added in easterly winds. Most snow is therefore expected to have accumulated in W-facing slopes. Cornices have collapsed and triggered avalanches. Snow is thought mostly wind packed and stiff. Increased instability expected after ENE storm night to Tuesday and higher instability in NE storm on Wednesday."
-      },
-      "source": {
-        "provider": {
-          "name": "IMO",
-          "website": "https://en.vedur.is/avalanches/forecast/"
-        }
-      },
-      "travelAdvisory": {
-        "comment": "Southeast severe blizzard in mountains on Monday evening and considerable new snow being added in northwest and west aspects. Two human triggered avalanches reported on the 19th of Feb. in the SW part of the country in small steep slopes. Considerable snow was before in the country, it has drifted in strong winds. Easterly winds have been prevailing so older unstable wind slabs are most likely in W-facing slopes. Weak layers have been found in the snow in the SW-corner and southern Westfjords. Cornices are widely and they may collapse.",
-        "highlights": "Southeast severe blizzard in mountains on Monday night. Human triggered avalanches in SW part. Unstable wind slabs in W-facing slopes. Weak layers in the SW-corner and southern Westfjords."
-      },
-      "validTime": {
-        "endTime": "2022-02-22T19:00:00+00:00",
-        "startTime": "2022-02-21T19:00:00+00:00"
-      },
-      "weatherForecast": {
-        "highlights": "A-NA 20-25 m/s og hr\u00ed\u00f0arve\u00f0ur a\u00f0faran\u00f3tt \u00feri\u00f0judags. Breytilegur vindur \u00e1 \u00feri\u00f0judag, hv\u00f6ss SV-\u00e1tt me\u00f0 snj\u00f3komu um t\u00edma seinnipartinn. NA stormur me\u00f0 snj\u00f3komu \u00e1 mi\u00f0vikudag. Dregur \u00far vind og snj\u00f3komu \u00e1 fimmtudagsmorgun, h\u00e6gar \u00e1ttir yfir daginn og her\u00f0ir \u00e1 frosti."
-      }
-    },
-    {
-      "avalancheActivity": {
-        "comment": "Minor avalanches fell in \u00d3lafsfj\u00f6r\u00f0ur during the weekend in wild E-wind. Avalanche fell the night to Friday in Kerahnj\u00fakur\"s S-face. Two slabs were remotely triggered 12.2. (300-500 m) by a snowmobile in Burstabrekkudalur, SW-W aspect, 30-60 cm fracture line sliding on blue ice.",
-        "highlights": "There have been very strong E-winds last two days with wild snowdrift on ridges. Tonight the SE-winds will be picking up, turning to E with snowfall for a while and SW-winds tomorrow."
-      },
-      "avalancheProblems": [
-        {
-          "aspects": [
-            "N",
-            "NE",
             "E",
             "SE",
             "S",
-            "SW",
-            "W",
-            "NW"
+            "SW"
           ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "300"
+          },
           "problemType": "wind_slab"
         },
         {
@@ -155,69 +103,218 @@
             "W",
             "NW"
           ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "300"
+          },
           "problemType": "persistent_weak_layers"
         }
       ],
-      "bulletinID": "IS-TN-2022-02-21T19:27:54+00:00",
+      "bulletinID": "IS-SV-2026-12-31",
       "customData": {
         "ALBINA": {
-          "mainDate": "2022-02-22"
+          "mainDate": "2026-12-31"
         }
       },
       "dangerRatings": [
         {
-          "mainValue": "considerable",
+          "mainValue": "moderate",
           "validTimePeriod": "all_day"
         }
       ],
-      "publicationTime": "2022-02-21T19:27:54+00:00",
+      "publicationTime": "2026-12-30T13:35:27+00:00",
       "regions": [
         {
-          "regionID": "IS-TN"
+          "name": "Su\u00f0vesturhorni\u00f0",
+          "regionID": "IS-SV"
         }
       ],
       "snowpackStructure": {
-        "highlights": "New windslabs have formed in westerly aspects showing activity. Older windslabs are possible in most aspects due to variable wind directions lately and they can be unstable with icy firn surface below the slabs. Snowpit from Illvi\u00f0rishjn\u00fakur 19.2. showed a firm windslab on top of weaker layers. Stability tests gave medium results. Snowpit from Burstabrekkudalur 19.2. showed new snow on top of windslabs and stable firn underneath. Stability test gave medium results in the windslabs at 63 cm."
+        "comment": "The snowpack is generally thin but windslabs have formed on southerly and westerly aspects in strong NE-winds this week. A weak layer was observed on north- and northwest-facing slopes in Bl\u00e1fj\u00f6ll last weekend, and several avalanches were reported in the area. People travelling in the mountains are therefore advised to exercise caution on north-facing slopes. A widespread touchy weak layer has been identified in the snowpack between K\u00e1lfatindar and Skri\u00f0utindar, northeast of the forecast area."
       },
       "source": {
         "provider": {
           "name": "IMO",
-          "website": "https://en.vedur.is/avalanches/forecast/"
+          "website": "https://www.vedur.is/snjoflod/en/"
         }
       },
-      "travelAdvisory": {
-        "comment": "Southeast severe blizzard in mountains on Monday evening and considerable new snow being added in northwest and west aspects. Two human triggered avalanches reported on the 19th of Feb. in the SW part of the country in small steep slopes. Considerable snow was before in the country, it has drifted in strong winds. Easterly winds have been prevailing so older unstable wind slabs are most likely in W-facing slopes. Weak layers have been found in the snow in the SW-corner and southern Westfjords. Cornices are widely and they may collapse.",
-        "highlights": "Southeast severe blizzard in mountains on Monday night. Human triggered avalanches in SW part. Unstable wind slabs in W-facing slopes. Weak layers in the SW-corner and southern Westfjords."
-      },
       "validTime": {
-        "endTime": "2022-02-22T19:00:00+00:00",
-        "startTime": "2022-02-21T19:00:00+00:00"
+        "endTime": "2026-12-31T23:59:59+00:00",
+        "startTime": "2026-12-31T00:00:00+00:00"
       },
       "weatherForecast": {
-        "highlights": "Mj\u00f6g hv\u00f6ss SA-l\u00e6g \u00e1tt \u00ed n\u00f3tt me\u00f0 snj\u00f3komu um t\u00edma en sn\u00fdst \u00ed ekki s\u00ed\u00f0ur hvassa SV-\u00e1tt \u00e1 morgun \u00feri me\u00f0 snj\u00f3komu um t\u00edma \u00ed vesturfj\u00f6llum."
+        "comment": "Strong northeasterly winds with occasional snow showers in the mountains on Wednesday. Winds will ease on Thursday, but northerly winds will prevail until Saturday. Otherwise, mostly dry conditions are expected over the coming days, with decreasing temperatures."
       }
     },
     {
       "avalancheActivity": {
-        "comment": "No recent avalanches reported.",
-        "highlights": "Unstable wind slabs possible in various aspects, especially though west facing. SE-E storm with heavy snowfall night to Tuesday and increased avalanche danger expected because of that."
+        "comment": "Several avalanches were reported on northwest-facing slopes in Bl\u00e1fj\u00f6ll on 26 and 27 December. Many small and large avalanches were observed on Tuesday between K\u00e1lfatindar and Skri\u00f0utindar.",
+        "highlights": "The snowpack is generally thin but windslabs have formed on southerly and westerly aspects in strong NE-winds this week. A weak layer was observed on north- and northwest-facing slopes in Bl\u00e1fj\u00f6ll last weekend, and several avalanches were reported in the area.\n "
       },
       "avalancheProblems": [
         {
           "aspects": [
+            "E",
+            "SE",
+            "S",
+            "SW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "300"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
             "S",
             "SW",
             "W",
-            "NW",
-            "N"
+            "NW"
           ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "300"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "bulletinID": "IS-SV-2027-01-01",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-01"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T13:35:27+00:00",
+      "regions": [
+        {
+          "name": "Su\u00f0vesturhorni\u00f0",
+          "regionID": "IS-SV"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "The snowpack is generally thin but windslabs have formed on southerly and westerly aspects in strong NE-winds this week. A weak layer was observed on north- and northwest-facing slopes in Bl\u00e1fj\u00f6ll last weekend, and several avalanches were reported in the area. People travelling in the mountains are therefore advised to exercise caution on north-facing slopes. A widespread touchy weak layer has been identified in the snowpack between K\u00e1lfatindar and Skri\u00f0utindar, northeast of the forecast area."
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2027-01-01T23:59:59+00:00",
+        "startTime": "2027-01-01T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Strong northeasterly winds with occasional snow showers in the mountains on Wednesday. Winds will ease on Thursday, but northerly winds will prevail until Saturday. Otherwise, mostly dry conditions are expected over the coming days, with decreasing temperatures."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Several avalanches were reported on northwest-facing slopes in Bl\u00e1fj\u00f6ll on 26 and 27 December. Many small and large avalanches were observed on Tuesday between K\u00e1lfatindar and Skri\u00f0utindar.",
+        "highlights": "The snowpack is generally thin but windslabs have formed on southerly and westerly aspects in strong NE-winds this week. A weak layer was observed on north- and northwest-facing slopes in Bl\u00e1fj\u00f6ll last weekend, and several avalanches were reported in the area.\n "
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "E",
+            "SE",
+            "S",
+            "SW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "300"
+          },
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 2,
+          "elevation": {
+            "lowerBound": "300"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "bulletinID": "IS-SV-2027-01-02",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-02"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T13:35:27+00:00",
+      "regions": [
+        {
+          "name": "Su\u00f0vesturhorni\u00f0",
+          "regionID": "IS-SV"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "The snowpack is generally thin but windslabs have formed on southerly and westerly aspects in strong NE-winds this week. A weak layer was observed on north- and northwest-facing slopes in Bl\u00e1fj\u00f6ll last weekend, and several avalanches were reported in the area. People travelling in the mountains are therefore advised to exercise caution on north-facing slopes. A widespread touchy weak layer has been identified in the snowpack between K\u00e1lfatindar and Skri\u00f0utindar, northeast of the forecast area."
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2027-01-02T23:59:59+00:00",
+        "startTime": "2027-01-02T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Strong northeasterly winds with occasional snow showers in the mountains on Wednesday. Winds will ease on Thursday, but northerly winds will prevail until Saturday. Otherwise, mostly dry conditions are expected over the coming days, with decreasing temperatures."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Two small slab avalanches occurred on Kirkjub\u00f3lshl\u00ed\u00f0, and another reached the road near Spilling in S\u00fagandafj\u00f6r\u00f0ur on 29 December. Early Monday morning an avalanche fell from Ur\u00f0arsk\u00e1l above Flateyrarvegur.",
+        "highlights": "Further wind slab formation is expected on south-facing slopes over the coming days."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 2,
           "problemType": "wind_slab"
         }
       ],
-      "bulletinID": "IS-AF-2022-02-21T16:23:51+00:00",
+      "bulletinID": "IS-VN-2026-12-30",
       "customData": {
         "ALBINA": {
-          "mainDate": "2022-02-22"
+          "mainDate": "2026-12-30"
         }
       },
       "dangerRatings": [
@@ -226,31 +323,993 @@
           "validTimePeriod": "all_day"
         }
       ],
-      "publicationTime": "2022-02-21T16:23:51+00:00",
+      "publicationTime": "2026-12-30T16:01:09+00:00",
       "regions": [
         {
-          "regionID": "IS-AF"
+          "name": "Vestfir\u00f0ir, nor\u00f0anver\u00f0ir",
+          "regionID": "IS-VN"
         }
       ],
       "snowpackStructure": {
-        "highlights": "New wind slabs, that can be unstable, have formed in west facing slopes. Older windslabs exist in most aspects after variable winds but are considered rather local. A snow pit from Oddskar\u00f0 19.2. showed loose snow on top of wind packed snow and hard crust underneath. A stiff layer was 27-30 cm deep, and a compression test showed a fracture after heavy force where this layer meets the loose snow on top. The temperature gradient was also high over this intersection which can lead to crystallization and the formation of weak layers. SE and E storm with heavy snowfall the night to Tuesday is expected to lead to the formation of new unstable wind slabs in W and NW aspects. On Thursday snow is expected to accumulate in S facing slopes."
+        "comment": "Unstable wind slabs may have formed on south-facing slopes due to significant snowfall and strong northeasterly winds in recent days. Further wind slab formation is expected on slopes with similar aspects over the coming days."
       },
       "source": {
         "provider": {
           "name": "IMO",
-          "website": "https://en.vedur.is/avalanches/forecast/"
+          "website": "https://www.vedur.is/snjoflod/en/"
         }
       },
-      "travelAdvisory": {
-        "comment": "Southeast severe blizzard in mountains on Monday evening and considerable new snow being added in northwest and west aspects. Two human triggered avalanches reported on the 19th of Feb. in the SW part of the country in small steep slopes. Considerable snow was before in the country, it has drifted in strong winds. Easterly winds have been prevailing so older unstable wind slabs are most likely in W-facing slopes. Weak layers have been found in the snow in the SW-corner and southern Westfjords. Cornices are widely and they may collapse.",
-        "highlights": "Southeast severe blizzard in mountains on Monday night. Human triggered avalanches in SW part. Unstable wind slabs in W-facing slopes. Weak layers in the SW-corner and southern Westfjords."
-      },
       "validTime": {
-        "endTime": "2022-02-22T19:00:00+00:00",
-        "startTime": "2022-02-21T19:00:00+00:00"
+        "endTime": "2026-12-30T23:59:59+00:00",
+        "startTime": "2026-12-30T00:00:00+00:00"
       },
       "weatherForecast": {
-        "highlights": "\u00c1k\u00f6f snj\u00f3koma og skafrenningur \u00ed SA- og A-stormi e\u00f0a -roki a\u00f0faran\u00f3tt \u00feri\u00f0judags. Sn\u00fdst \u00ed sunnan\u00e1tt \u00e1 \u00feri\u00f0judagsmorgun og styttir upp. Fremur h\u00e6g breytileg \u00e1tt \u00e1 \u00feri\u00f0judag og mi\u00f0vikudag, l\u00edtilsh\u00e1ttar ofankoma \u00ed h\u00e6gum vindi a\u00f0faran\u00f3tt mi\u00f0vikudags. Hvassar nor\u00f0l\u00e6gar \u00e1ttir \u00e1 fimmtudag me\u00f0 snj\u00f3komu."
+        "comment": "Strong northeasterly winds and snow showers are expected over the next few days. Winds will temporarily ease on Friday before shifting to northerly in the evening, with increasing wind speeds and snowfall. Temperatures will also gradually decrease over the following days."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Two small slab avalanches occurred on Kirkjub\u00f3lshl\u00ed\u00f0, and another reached the road near Spilling in S\u00fagandafj\u00f6r\u00f0ur on 29 December. Early Monday morning an avalanche fell from Ur\u00f0arsk\u00e1l above Flateyrarvegur.",
+        "highlights": "Further wind slab formation is expected on south-facing slopes over the coming days."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 2,
+          "problemType": "wind_slab"
+        }
+      ],
+      "bulletinID": "IS-VN-2026-12-31",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-31"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T16:01:09+00:00",
+      "regions": [
+        {
+          "name": "Vestfir\u00f0ir, nor\u00f0anver\u00f0ir",
+          "regionID": "IS-VN"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Unstable wind slabs may have formed on south-facing slopes due to significant snowfall and strong northeasterly winds in recent days. Further wind slab formation is expected on slopes with similar aspects over the coming days."
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-31T23:59:59+00:00",
+        "startTime": "2026-12-31T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Strong northeasterly winds and snow showers are expected over the next few days. Winds will temporarily ease on Friday before shifting to northerly in the evening, with increasing wind speeds and snowfall. Temperatures will also gradually decrease over the following days."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Two small slab avalanches occurred on Kirkjub\u00f3lshl\u00ed\u00f0, and another reached the road near Spilling in S\u00fagandafj\u00f6r\u00f0ur on 29 December. Early Monday morning an avalanche fell from Ur\u00f0arsk\u00e1l above Flateyrarvegur.",
+        "highlights": "Further wind slab formation is expected on south-facing slopes over the coming days."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 2,
+          "problemType": "wind_slab"
+        }
+      ],
+      "bulletinID": "IS-VN-2027-01-01",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-01"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T16:01:09+00:00",
+      "regions": [
+        {
+          "name": "Vestfir\u00f0ir, nor\u00f0anver\u00f0ir",
+          "regionID": "IS-VN"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Unstable wind slabs may have formed on south-facing slopes due to significant snowfall and strong northeasterly winds in recent days. Further wind slab formation is expected on slopes with similar aspects over the coming days."
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2027-01-01T23:59:59+00:00",
+        "startTime": "2027-01-01T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Strong northeasterly winds and snow showers are expected over the next few days. Winds will temporarily ease on Friday before shifting to northerly in the evening, with increasing wind speeds and snowfall. Temperatures will also gradually decrease over the following days."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Two small slab avalanches occurred on Kirkjub\u00f3lshl\u00ed\u00f0, and another reached the road near Spilling in S\u00fagandafj\u00f6r\u00f0ur on 29 December. Early Monday morning an avalanche fell from Ur\u00f0arsk\u00e1l above Flateyrarvegur.",
+        "highlights": "Further wind slab formation is expected on south-facing slopes over the coming days."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 2,
+          "problemType": "wind_slab"
+        }
+      ],
+      "bulletinID": "IS-VN-2027-01-02",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-02"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T16:01:09+00:00",
+      "regions": [
+        {
+          "name": "Vestfir\u00f0ir, nor\u00f0anver\u00f0ir",
+          "regionID": "IS-VN"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Unstable wind slabs may have formed on south-facing slopes due to significant snowfall and strong northeasterly winds in recent days. Further wind slab formation is expected on slopes with similar aspects over the coming days."
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2027-01-02T23:59:59+00:00",
+        "startTime": "2027-01-02T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Strong northeasterly winds and snow showers are expected over the next few days. Winds will temporarily ease on Friday before shifting to northerly in the evening, with increasing wind speeds and snowfall. Temperatures will also gradually decrease over the following days."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Numerous avalanches have released over the past week including three avalanches that fell on Siglufjar\u00f0avegur and one along \u00d3lafsfjar\u00f0am\u00fali on Monday.",
+        "highlights": "Unstable windslabs are widespread and are expected to continue to developing during the forecast period. Weak layers and signs of instability have been observed in the snowpack. Caution and analysis of local snowpack conditions is advised especially where wind slabs have formed over an existing weak layer."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 3,
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 3,
+          "elevation": {
+            "lowerBound": "400"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "bulletinID": "IS-TN-2026-12-30",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-30"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T15:46:17+00:00",
+      "regions": [
+        {
+          "name": "Tr\u00f6llaskagi, utanver\u00f0ur",
+          "regionID": "IS-TN"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Thick unstable wind slabs are expected to have formed due to snowfall in strong NE winds over the past few days. Wind slabs are expected to continue developing on S- and W-facing slopes in NE-winds on Wednesday and Thursday. A weak layer with faceted crystals was observed at 30 cm, close to the ground, in a a snow pit taken on H\u00f3lakotshyrna close to \u00d3lafsfj\u00f6r\u00f0ur on 27. December. Weaknesses in the snowpack may exacerbate due to a steep temperature gradient in the snowpack expected on Friday. "
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-30T23:59:59+00:00",
+        "startTime": "2026-12-30T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "NE-blizzard on Wednesday. Temperatures drop with snowshowers in NE-winds on Thursday. Snow showers on Friday in calm winds that increase in the evening to strong NW-W winds. Snowshowers on Saturday in strong NW-W variable winds. "
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Numerous avalanches have released over the past week including three avalanches that fell on Siglufjar\u00f0avegur and one along \u00d3lafsfjar\u00f0am\u00fali on Monday.",
+        "highlights": "Unstable windslabs are widespread and are expected to continue to developing during the forecast period. Weak layers and signs of instability have been observed in the snowpack. Caution and analysis of local snowpack conditions is advised especially where wind slabs have formed over an existing weak layer."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 3,
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 3,
+          "elevation": {
+            "lowerBound": "400"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "bulletinID": "IS-TN-2026-12-31",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-31"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T15:46:17+00:00",
+      "regions": [
+        {
+          "name": "Tr\u00f6llaskagi, utanver\u00f0ur",
+          "regionID": "IS-TN"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Thick unstable wind slabs are expected to have formed due to snowfall in strong NE winds over the past few days. Wind slabs are expected to continue developing on S- and W-facing slopes in NE-winds on Wednesday and Thursday. A weak layer with faceted crystals was observed at 30 cm, close to the ground, in a a snow pit taken on H\u00f3lakotshyrna close to \u00d3lafsfj\u00f6r\u00f0ur on 27. December. Weaknesses in the snowpack may exacerbate due to a steep temperature gradient in the snowpack expected on Friday. "
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-31T23:59:59+00:00",
+        "startTime": "2026-12-31T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "NE-blizzard on Wednesday. Temperatures drop with snowshowers in NE-winds on Thursday. Snow showers on Friday in calm winds that increase in the evening to strong NW-W winds. Snowshowers on Saturday in strong NW-W variable winds. "
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Numerous avalanches have released over the past week including three avalanches that fell on Siglufjar\u00f0avegur and one along \u00d3lafsfjar\u00f0am\u00fali on Monday.",
+        "highlights": "Unstable windslabs are widespread and are expected to continue to developing during the forecast period. Weak layers and signs of instability have been observed in the snowpack. Caution and analysis of local snowpack conditions is advised especially where wind slabs have formed over an existing weak layer."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 3,
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 3,
+          "elevation": {
+            "lowerBound": "400"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "bulletinID": "IS-TN-2027-01-01",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-01"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T15:46:17+00:00",
+      "regions": [
+        {
+          "name": "Tr\u00f6llaskagi, utanver\u00f0ur",
+          "regionID": "IS-TN"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Thick unstable wind slabs are expected to have formed due to snowfall in strong NE winds over the past few days. Wind slabs are expected to continue developing on S- and W-facing slopes in NE-winds on Wednesday and Thursday. A weak layer with faceted crystals was observed at 30 cm, close to the ground, in a a snow pit taken on H\u00f3lakotshyrna close to \u00d3lafsfj\u00f6r\u00f0ur on 27. December. Weaknesses in the snowpack may exacerbate due to a steep temperature gradient in the snowpack expected on Friday. "
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2027-01-01T23:59:59+00:00",
+        "startTime": "2027-01-01T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "NE-blizzard on Wednesday. Temperatures drop with snowshowers in NE-winds on Thursday. Snow showers on Friday in calm winds that increase in the evening to strong NW-W winds. Snowshowers on Saturday in strong NW-W variable winds. "
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Numerous avalanches have released over the past week including three avalanches that fell on Siglufjar\u00f0avegur and one along \u00d3lafsfjar\u00f0am\u00fali on Monday.",
+        "highlights": "Unstable windslabs are widespread and are expected to continue to developing during the forecast period. Weak layers and signs of instability have been observed in the snowpack. Caution and analysis of local snowpack conditions is advised especially where wind slabs have formed over an existing weak layer."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 3,
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 3,
+          "elevation": {
+            "lowerBound": "400"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "bulletinID": "IS-TN-2027-01-02",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-02"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T15:46:17+00:00",
+      "regions": [
+        {
+          "name": "Tr\u00f6llaskagi, utanver\u00f0ur",
+          "regionID": "IS-TN"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Thick unstable wind slabs are expected to have formed due to snowfall in strong NE winds over the past few days. Wind slabs are expected to continue developing on S- and W-facing slopes in NE-winds on Wednesday and Thursday. A weak layer with faceted crystals was observed at 30 cm, close to the ground, in a a snow pit taken on H\u00f3lakotshyrna close to \u00d3lafsfj\u00f6r\u00f0ur on 27. December. Weaknesses in the snowpack may exacerbate due to a steep temperature gradient in the snowpack expected on Friday. "
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2027-01-02T23:59:59+00:00",
+        "startTime": "2027-01-02T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "NE-blizzard on Wednesday. Temperatures drop with snowshowers in NE-winds on Thursday. Snow showers on Friday in calm winds that increase in the evening to strong NW-W winds. Snowshowers on Saturday in strong NW-W variable winds. "
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "No reports of recent avalanches. ",
+        "highlights": "Unstable windslabs are widespread and are expected to continue to developing during the forecast period. Existing weak layers are expected above 800 m. Caution and analysis of local snowpack conditions is advised especially where wind slabs have formed over an existing weak layer."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W"
+          ],
+          "avalancheSize": 3,
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 3,
+          "elevation": {
+            "lowerBound": "900"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "bulletinID": "IS-EY-2026-12-30",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-30"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T16:46:29+00:00",
+      "regions": [
+        {
+          "name": "Eyjafj\u00f6r\u00f0ur, innanver\u00f0ur",
+          "regionID": "IS-EY"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Thick unstable wind slabs are expected to have formed due to snowfall in strong NE winds over the past few days. In Hl\u00ed\u00f0arfjall, 30-45 cm wind-drifted snow accumulated over a 12 hour period on Wednesday. Wind slabs are expected to continue developing on S- and W-facing slopes in NE-winds on Wednesday and Thursday. Buried weak layers may still be present above 800 m on all aspects. "
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-30T23:59:59+00:00",
+        "startTime": "2026-12-30T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "NE-blizzard on Wednesday. Temperatures drop with snowshowers in calm variable winds on Thursday and Friday. Snowshowers in strong NW-W winds early on Saturday with winds easing in the afternoon. "
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "No reports of recent avalanches. ",
+        "highlights": "Unstable windslabs are widespread and are expected to continue to developing during the forecast period. Existing weak layers are expected above 800 m. Caution and analysis of local snowpack conditions is advised especially where wind slabs have formed over an existing weak layer."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W"
+          ],
+          "avalancheSize": 3,
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 3,
+          "elevation": {
+            "lowerBound": "900"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "bulletinID": "IS-EY-2026-12-31",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-31"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T16:46:29+00:00",
+      "regions": [
+        {
+          "name": "Eyjafj\u00f6r\u00f0ur, innanver\u00f0ur",
+          "regionID": "IS-EY"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Thick unstable wind slabs are expected to have formed due to snowfall in strong NE winds over the past few days. In Hl\u00ed\u00f0arfjall, 30-45 cm wind-drifted snow accumulated over a 12 hour period on Wednesday. Wind slabs are expected to continue developing on S- and W-facing slopes in NE-winds on Wednesday and Thursday. Buried weak layers may still be present above 800 m on all aspects. "
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-31T23:59:59+00:00",
+        "startTime": "2026-12-31T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "NE-blizzard on Wednesday. Temperatures drop with snowshowers in calm variable winds on Thursday and Friday. Snowshowers in strong NW-W winds early on Saturday with winds easing in the afternoon. "
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "No reports of recent avalanches. ",
+        "highlights": "Unstable windslabs are widespread and are expected to continue to developing during the forecast period. Existing weak layers are expected above 800 m. Caution and analysis of local snowpack conditions is advised especially where wind slabs have formed over an existing weak layer."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W"
+          ],
+          "avalancheSize": 3,
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 3,
+          "elevation": {
+            "lowerBound": "900"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "bulletinID": "IS-EY-2027-01-01",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-01"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T16:46:29+00:00",
+      "regions": [
+        {
+          "name": "Eyjafj\u00f6r\u00f0ur, innanver\u00f0ur",
+          "regionID": "IS-EY"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Thick unstable wind slabs are expected to have formed due to snowfall in strong NE winds over the past few days. In Hl\u00ed\u00f0arfjall, 30-45 cm wind-drifted snow accumulated over a 12 hour period on Wednesday. Wind slabs are expected to continue developing on S- and W-facing slopes in NE-winds on Wednesday and Thursday. Buried weak layers may still be present above 800 m on all aspects. "
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2027-01-01T23:59:59+00:00",
+        "startTime": "2027-01-01T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "NE-blizzard on Wednesday. Temperatures drop with snowshowers in calm variable winds on Thursday and Friday. Snowshowers in strong NW-W winds early on Saturday with winds easing in the afternoon. "
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "No reports of recent avalanches. ",
+        "highlights": "Unstable windslabs are widespread and are expected to continue to developing during the forecast period. Existing weak layers are expected above 800 m. Caution and analysis of local snowpack conditions is advised especially where wind slabs have formed over an existing weak layer."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W"
+          ],
+          "avalancheSize": 3,
+          "problemType": "wind_slab"
+        },
+        {
+          "aspects": [
+            "N",
+            "NE",
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W",
+            "NW"
+          ],
+          "avalancheSize": 3,
+          "elevation": {
+            "lowerBound": "900"
+          },
+          "problemType": "persistent_weak_layers"
+        }
+      ],
+      "bulletinID": "IS-EY-2027-01-02",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-02"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "considerable",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T16:46:29+00:00",
+      "regions": [
+        {
+          "name": "Eyjafj\u00f6r\u00f0ur, innanver\u00f0ur",
+          "regionID": "IS-EY"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Thick unstable wind slabs are expected to have formed due to snowfall in strong NE winds over the past few days. In Hl\u00ed\u00f0arfjall, 30-45 cm wind-drifted snow accumulated over a 12 hour period on Wednesday. Wind slabs are expected to continue developing on S- and W-facing slopes in NE-winds on Wednesday and Thursday. Buried weak layers may still be present above 800 m on all aspects. "
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2027-01-02T23:59:59+00:00",
+        "startTime": "2027-01-02T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "NE-blizzard on Wednesday. Temperatures drop with snowshowers in calm variable winds on Thursday and Friday. Snowshowers in strong NW-W winds early on Saturday with winds easing in the afternoon. "
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Several small loose snow avalanches occurred high on south-facing slopes on Christmas Day.",
+        "highlights": "Wind slabs are expected to form on south-facing slopes due to strong northerly winds over the coming days. They are unlikely to stabilize in the cold temperatures that follow."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W"
+          ],
+          "avalancheSize": 2,
+          "problemType": "wind_slab"
+        }
+      ],
+      "bulletinID": "IS-AF-2026-12-30",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-30"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T13:45:15+00:00",
+      "regions": [
+        {
+          "name": "Austfir\u00f0ir",
+          "regionID": "IS-AF"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Snow cover is generally thin across the forecast area, although wind slabs have formed in gullies and depressions. A snow pit dug on a south-facing slope at 550m elevation in Oddskar\u00f0 on 29 December revealed a weak layer at a depth of 8 cm (CT0). Further wind slab formation is expected on south-facing slopes due to strong northerly winds over the coming days. "
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-30T23:59:59+00:00",
+        "startTime": "2026-12-30T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Northeasterly winds shifting to northwesterly on Thursday morning, with snow showers in the mountains. Winds will increase to 15\u201320 m/s on Thursday night, with snowfall. Snowshowers are expected to fall until Saturday."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Several small loose snow avalanches occurred high on south-facing slopes on Christmas Day.",
+        "highlights": "Wind slabs are expected to form on south-facing slopes due to strong northerly winds over the coming days. They are unlikely to stabilize in the cold temperatures that follow."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W"
+          ],
+          "avalancheSize": 2,
+          "problemType": "wind_slab"
+        }
+      ],
+      "bulletinID": "IS-AF-2026-12-31",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2026-12-31"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T13:45:15+00:00",
+      "regions": [
+        {
+          "name": "Austfir\u00f0ir",
+          "regionID": "IS-AF"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Snow cover is generally thin across the forecast area, although wind slabs have formed in gullies and depressions. A snow pit dug on a south-facing slope at 550m elevation in Oddskar\u00f0 on 29 December revealed a weak layer at a depth of 8 cm (CT0). Further wind slab formation is expected on south-facing slopes due to strong northerly winds over the coming days. "
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2026-12-31T23:59:59+00:00",
+        "startTime": "2026-12-31T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Northeasterly winds shifting to northwesterly on Thursday morning, with snow showers in the mountains. Winds will increase to 15\u201320 m/s on Thursday night, with snowfall. Snowshowers are expected to fall until Saturday."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Several small loose snow avalanches occurred high on south-facing slopes on Christmas Day.",
+        "highlights": "Wind slabs are expected to form on south-facing slopes due to strong northerly winds over the coming days. They are unlikely to stabilize in the cold temperatures that follow."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W"
+          ],
+          "avalancheSize": 2,
+          "problemType": "wind_slab"
+        }
+      ],
+      "bulletinID": "IS-AF-2027-01-01",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-01"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T13:45:15+00:00",
+      "regions": [
+        {
+          "name": "Austfir\u00f0ir",
+          "regionID": "IS-AF"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Snow cover is generally thin across the forecast area, although wind slabs have formed in gullies and depressions. A snow pit dug on a south-facing slope at 550m elevation in Oddskar\u00f0 on 29 December revealed a weak layer at a depth of 8 cm (CT0). Further wind slab formation is expected on south-facing slopes due to strong northerly winds over the coming days. "
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2027-01-01T23:59:59+00:00",
+        "startTime": "2027-01-01T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Northeasterly winds shifting to northwesterly on Thursday morning, with snow showers in the mountains. Winds will increase to 15\u201320 m/s on Thursday night, with snowfall. Snowshowers are expected to fall until Saturday."
+      }
+    },
+    {
+      "avalancheActivity": {
+        "comment": "Several small loose snow avalanches occurred high on south-facing slopes on Christmas Day.",
+        "highlights": "Wind slabs are expected to form on south-facing slopes due to strong northerly winds over the coming days. They are unlikely to stabilize in the cold temperatures that follow."
+      },
+      "avalancheProblems": [
+        {
+          "aspects": [
+            "E",
+            "SE",
+            "S",
+            "SW",
+            "W"
+          ],
+          "avalancheSize": 2,
+          "problemType": "wind_slab"
+        }
+      ],
+      "bulletinID": "IS-AF-2027-01-02",
+      "customData": {
+        "ALBINA": {
+          "mainDate": "2027-01-02"
+        }
+      },
+      "dangerRatings": [
+        {
+          "mainValue": "moderate",
+          "validTimePeriod": "all_day"
+        }
+      ],
+      "publicationTime": "2026-12-30T13:45:15+00:00",
+      "regions": [
+        {
+          "name": "Austfir\u00f0ir",
+          "regionID": "IS-AF"
+        }
+      ],
+      "snowpackStructure": {
+        "comment": "Snow cover is generally thin across the forecast area, although wind slabs have formed in gullies and depressions. A snow pit dug on a south-facing slope at 550m elevation in Oddskar\u00f0 on 29 December revealed a weak layer at a depth of 8 cm (CT0). Further wind slab formation is expected on south-facing slopes due to strong northerly winds over the coming days. "
+      },
+      "source": {
+        "provider": {
+          "name": "IMO",
+          "website": "https://www.vedur.is/snjoflod/en/"
+        }
+      },
+      "validTime": {
+        "endTime": "2027-01-02T23:59:59+00:00",
+        "startTime": "2027-01-02T00:00:00+00:00"
+      },
+      "weatherForecast": {
+        "comment": "Northeasterly winds shifting to northwesterly on Thursday morning, with snow showers in the mountains. Winds will increase to 15\u201320 m/s on Thursday night, with snowfall. Snowshowers are expected to fall until Saturday."
       }
     }
   ]

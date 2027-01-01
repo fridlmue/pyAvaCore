@@ -27,6 +27,39 @@
     "IS-AF:pm": [
       "wind_slab"
     ],
+    "IS-EY": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IS-EY:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IS-EY:high": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IS-EY:high:am": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IS-EY:high:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
+    "IS-EY:low": [
+      "wind_slab"
+    ],
+    "IS-EY:low:am": [
+      "wind_slab"
+    ],
+    "IS-EY:low:pm": [
+      "wind_slab"
+    ],
+    "IS-EY:pm": [
+      "wind_slab",
+      "persistent_weak_layers"
+    ],
     "IS-SV": [
       "wind_slab",
       "persistent_weak_layers"
@@ -47,18 +80,9 @@
       "wind_slab",
       "persistent_weak_layers"
     ],
-    "IS-SV:low": [
-      "wind_slab",
-      "persistent_weak_layers"
-    ],
-    "IS-SV:low:am": [
-      "wind_slab",
-      "persistent_weak_layers"
-    ],
-    "IS-SV:low:pm": [
-      "wind_slab",
-      "persistent_weak_layers"
-    ],
+    "IS-SV:low": [],
+    "IS-SV:low:am": [],
+    "IS-SV:low:pm": [],
     "IS-SV:pm": [
       "wind_slab",
       "persistent_weak_layers"
@@ -84,16 +108,13 @@
       "persistent_weak_layers"
     ],
     "IS-TN:low": [
-      "wind_slab",
-      "persistent_weak_layers"
+      "wind_slab"
     ],
     "IS-TN:low:am": [
-      "wind_slab",
-      "persistent_weak_layers"
+      "wind_slab"
     ],
     "IS-TN:low:pm": [
-      "wind_slab",
-      "persistent_weak_layers"
+      "wind_slab"
     ],
     "IS-TN:pm": [
       "wind_slab",

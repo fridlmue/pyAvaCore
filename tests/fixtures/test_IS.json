@@ -1,0 +1,197 @@
+[
+  {
+    "regionId": "SV",
+    "regionName": "Suðvesturhornið",
+    "keypoints": "The snowpack is generally thin but windslabs have formed on southerly and westerly aspects in strong NE-winds this week. A weak layer was observed on north- and northwest-facing slopes in Bláfjöll last weekend, and several avalanches were reported in the area.\n ",
+    "recentAvalanches": "Several avalanches were reported on northwest-facing slopes in Bláfjöll on 26 and 27 December. Many small and large avalanches were observed on Tuesday between Kálfatindar and Skriðutindar.",
+    "weatherForecast": "Strong northeasterly winds with occasional snow showers in the mountains on Wednesday. Winds will ease on Thursday, but northerly winds will prevail until Saturday. Otherwise, mostly dry conditions are expected over the coming days, with decreasing temperatures.",
+    "snowpack": "The snowpack is generally thin but windslabs have formed on southerly and westerly aspects in strong NE-winds this week. A weak layer was observed on north- and northwest-facing slopes in Bláfjöll last weekend, and several avalanches were reported in the area. People travelling in the mountains are therefore advised to exercise caution on north-facing slopes. A widespread touchy weak layer has been identified in the snowpack between Kálfatindar and Skriðutindar, northeast of the forecast area.",
+    "createdAt": "2026-12-30T13:35:27.188844",
+    "validFrom": "2026-12-30T00:00:00",
+    "validTo": "2027-01-02T00:00:00",
+    "problems": [
+      {
+        "type": "WindDrift",
+        "height": "Above",
+        "heightMeters": 300,
+        "aspectFrom": "E",
+        "aspectTo": "Sw",
+        "probability": "Possible",
+        "size": 2,
+        "description": ""
+      },
+      {
+        "type": "WeakLayer",
+        "height": "Above",
+        "heightMeters": 300,
+        "aspectFrom": "N",
+        "aspectTo": "Nw",
+        "probability": "Possible",
+        "size": 2,
+        "description": ""
+      }
+    ],
+    "dangers": {
+      "2026-12-26T00:00:00": "StableToModerate",
+      "2026-12-27T00:00:00": "StableToModerate",
+      "2026-12-28T00:00:00": "StableToModerate",
+      "2026-12-29T00:00:00": "StableToModerate",
+      "2026-12-30T00:00:00": "StableToModerate",
+      "2026-12-31T00:00:00": "StableToModerate",
+      "2027-01-01T00:00:00": "StableToModerate",
+      "2027-01-02T00:00:00": "StableToModerate"
+    }
+  },
+  {
+    "regionId": "VN",
+    "regionName": "Vestfirðir, norðanverðir",
+    "keypoints": "Further wind slab formation is expected on south-facing slopes over the coming days.",
+    "recentAvalanches": "Two small slab avalanches occurred on Kirkjubólshlíð, and another reached the road near Spilling in Súgandafjörður on 29 December. Early Monday morning an avalanche fell from Urðarskál above Flateyrarvegur.",
+    "weatherForecast": "Strong northeasterly winds and snow showers are expected over the next few days. Winds will temporarily ease on Friday before shifting to northerly in the evening, with increasing wind speeds and snowfall. Temperatures will also gradually decrease over the following days.",
+    "snowpack": "Unstable wind slabs may have formed on south-facing slopes due to significant snowfall and strong northeasterly winds in recent days. Further wind slab formation is expected on slopes with similar aspects over the coming days.",
+    "createdAt": "2026-12-30T16:01:09.631993",
+    "validFrom": "2026-12-30T00:00:00",
+    "validTo": "2027-01-02T00:00:00",
+    "problems": [
+      {
+        "type": "WindDrift",
+        "height": "All",
+        "heightMeters": 0,
+        "aspectFrom": "E",
+        "aspectTo": "Nw",
+        "probability": "Possible",
+        "size": 2,
+        "description": ""
+      }
+    ],
+    "dangers": {
+      "2026-12-26T00:00:00": "ModerateToPoor",
+      "2026-12-27T00:00:00": "ModerateToPoor",
+      "2026-12-28T00:00:00": "StableToModerate",
+      "2026-12-29T00:00:00": "StableToModerate",
+      "2026-12-30T00:00:00": "ModerateToPoor",
+      "2026-12-31T00:00:00": "ModerateToPoor",
+      "2027-01-01T00:00:00": "ModerateToPoor",
+      "2027-01-02T00:00:00": "ModerateToPoor"
+    }
+  },
+  {
+    "regionId": "TN",
+    "regionName": "Tröllaskagi, utanverður",
+    "keypoints": "Unstable windslabs are widespread and are expected to continue to developing during the forecast period. Weak layers and signs of instability have been observed in the snowpack. Caution and analysis of local snowpack conditions is advised especially where wind slabs have formed over an existing weak layer.",
+    "recentAvalanches": "Numerous avalanches have released over the past week including three avalanches that fell on Siglufjarðavegur and one along Ólafsfjarðamúli on Monday.",
+    "weatherForecast": "NE-blizzard on Wednesday. Temperatures drop with snowshowers in NE-winds on Thursday. Snow showers on Friday in calm winds that increase in the evening to strong NW-W winds. Snowshowers on Saturday in strong NW-W variable winds. ",
+    "snowpack": "Thick unstable wind slabs are expected to have formed due to snowfall in strong NE winds over the past few days. Wind slabs are expected to continue developing on S- and W-facing slopes in NE-winds on Wednesday and Thursday. A weak layer with faceted crystals was observed at 30 cm, close to the ground, in a a snow pit taken on Hólakotshyrna close to Ólafsfjörður on 27. December. Weaknesses in the snowpack may exacerbate due to a steep temperature gradient in the snowpack expected on Friday. ",
+    "createdAt": "2026-12-30T15:46:17.797097",
+    "validFrom": "2026-12-30T00:00:00",
+    "validTo": "2027-01-02T00:00:00",
+    "problems": [
+      {
+        "type": "WindDrift",
+        "height": "All",
+        "heightMeters": 0,
+        "aspectFrom": "N",
+        "aspectTo": "Nw",
+        "probability": "Likely",
+        "size": 3,
+        "description": ""
+      },
+      {
+        "type": "WeakLayer",
+        "height": "Above",
+        "heightMeters": 400,
+        "aspectFrom": "N",
+        "aspectTo": "Nw",
+        "probability": "Possible",
+        "size": 3,
+        "description": ""
+      }
+    ],
+    "dangers": {
+      "2026-12-26T00:00:00": "ModerateToPoor",
+      "2026-12-27T00:00:00": "ModerateToPoor",
+      "2026-12-28T00:00:00": "ModerateToPoor",
+      "2026-12-29T00:00:00": "ModerateToPoor",
+      "2026-12-30T00:00:00": "ModerateToPoor",
+      "2026-12-31T00:00:00": "ModerateToPoor",
+      "2027-01-01T00:00:00": "ModerateToPoor",
+      "2027-01-02T00:00:00": "ModerateToPoor"
+    }
+  },
+  {
+    "regionId": "EY",
+    "regionName": "Eyjafjörður, innanverður",
+    "keypoints": "Unstable windslabs are widespread and are expected to continue to developing during the forecast period. Existing weak layers are expected above 800 m. Caution and analysis of local snowpack conditions is advised especially where wind slabs have formed over an existing weak layer.",
+    "recentAvalanches": "No reports of recent avalanches. ",
+    "weatherForecast": "NE-blizzard on Wednesday. Temperatures drop with snowshowers in calm variable winds on Thursday and Friday. Snowshowers in strong NW-W winds early on Saturday with winds easing in the afternoon. ",
+    "snowpack": "Thick unstable wind slabs are expected to have formed due to snowfall in strong NE winds over the past few days. In Hlíðarfjall, 30-45 cm wind-drifted snow accumulated over a 12 hour period on Wednesday. Wind slabs are expected to continue developing on S- and W-facing slopes in NE-winds on Wednesday and Thursday. Buried weak layers may still be present above 800 m on all aspects. ",
+    "createdAt": "2026-12-30T16:46:29.160046",
+    "validFrom": "2026-12-30T00:00:00",
+    "validTo": "2027-01-02T00:00:00",
+    "problems": [
+      {
+        "type": "WindDrift",
+        "height": "All",
+        "heightMeters": 0,
+        "aspectFrom": "Ne",
+        "aspectTo": "W",
+        "probability": "Likely",
+        "size": 3,
+        "description": ""
+      },
+      {
+        "type": "WeakLayer",
+        "height": "Above",
+        "heightMeters": 900,
+        "aspectFrom": "N",
+        "aspectTo": "Nw",
+        "probability": "Possible",
+        "size": 3,
+        "description": ""
+      }
+    ],
+    "dangers": {
+      "2026-12-26T00:00:00": "ModerateToPoor",
+      "2026-12-27T00:00:00": "ModerateToPoor",
+      "2026-12-28T00:00:00": "StableToModerate",
+      "2026-12-29T00:00:00": "StableToModerate",
+      "2026-12-30T00:00:00": "ModerateToPoor",
+      "2026-12-31T00:00:00": "ModerateToPoor",
+      "2027-01-01T00:00:00": "ModerateToPoor",
+      "2027-01-02T00:00:00": "ModerateToPoor"
+    }
+  },
+  {
+    "regionId": "AF",
+    "regionName": "Austfirðir",
+    "keypoints": "Wind slabs are expected to form on south-facing slopes due to strong northerly winds over the coming days. They are unlikely to stabilize in the cold temperatures that follow.",
+    "recentAvalanches": "Several small loose snow avalanches occurred high on south-facing slopes on Christmas Day.",
+    "weatherForecast": "Northeasterly winds shifting to northwesterly on Thursday morning, with snow showers in the mountains. Winds will increase to 15–20 m/s on Thursday night, with snowfall. Snowshowers are expected to fall until Saturday.",
+    "snowpack": "Snow cover is generally thin across the forecast area, although wind slabs have formed in gullies and depressions. A snow pit dug on a south-facing slope at 550m elevation in Oddskarð on 29 December revealed a weak layer at a depth of 8 cm (CT0). Further wind slab formation is expected on south-facing slopes due to strong northerly winds over the coming days. ",
+    "createdAt": "2026-12-30T13:45:15.544223",
+    "validFrom": "2026-12-30T00:00:00",
+    "validTo": "2027-01-02T00:00:00",
+    "problems": [
+      {
+        "type": "WindDrift",
+        "height": "All",
+        "heightMeters": 0,
+        "aspectFrom": "E",
+        "aspectTo": "W",
+        "probability": "Possible",
+        "size": 2,
+        "description": ""
+      }
+    ],
+    "dangers": {
+      "2026-12-26T00:00:00": "StableToModerate",
+      "2026-12-27T00:00:00": "StableToModerate",
+      "2026-12-28T00:00:00": "StableToModerate",
+      "2026-12-29T00:00:00": "StableToModerate",
+      "2026-12-30T00:00:00": "StableToModerate",
+      "2026-12-31T00:00:00": "StableToModerate",
+      "2027-01-01T00:00:00": "StableToModerate",
+      "2027-01-02T00:00:00": "StableToModerate"
+    }
+  }
+]
