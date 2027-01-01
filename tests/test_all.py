@@ -29,6 +29,14 @@ from avacore.png import png
 
 
 class TestAll(SnowTest):
+    def test_CZ_no_danger_level(self):
+        data = json.loads(self._json.with_name("test_CZ.json").read_text("utf-8"))
+        data[0]["warning_level"] = 0
+        bulletins = avacore.processor_CZ.Processor().parse_json("CZ", data)
+        self.assertEqual([], bulletins[0].dangerRatings)
+        self.assertTrue(bulletins[0].avalancheActivity.comment)
+        self.assertEqual("moderate", bulletins[1].dangerRatings[0].mainValue)
+
     def test_AD(self):
         processor = avacore.processor_AD.Processor()
         self._test_processor(processor, "AD")
