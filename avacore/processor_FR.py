@@ -26,6 +26,7 @@ from zoneinfo import ZoneInfo
 
 
 from avacore.avabulletin import (
+    AvalancheProblem,
     AvaBulletin,
     DangerRating,
     Region,
@@ -165,9 +166,18 @@ class Processor(XmlProcessor):
             for resume in cartoucherisque.iter(tag="RESUME"):
                 report.avalancheActivity = Texts(highlights=resume.text)
 
+        for situation in root.iter(tag="SitAvalTyp"):
+            for key in ("SAT1", "SAT2"):
+                problem_type = problem_types.get(situation.get(key))
+                if problem_type:
+                    report.avalancheProblems.append(
+                        AvalancheProblem(problemType=problem_type)
+                    )
+
         for stabilite in root.iter(tag="STABILITE"):
             for texte in stabilite.iter(tag="TEXTE"):
-                report.avalancheActivity = Texts(comment=texte.text)
+                report.avalancheActivity = report.avalancheActivity or Texts()
+                report.avalancheActivity.comment = texte.text
 
         for qualite in root.iter(tag="QUALITE"):
             for texte in qualite.iter(tag="TEXTE"):
@@ -246,6 +256,16 @@ class Processor(XmlProcessor):
 
         return reports
 
+
+# "situations avalancheuses typiques", main (SAT1) and secondary (SAT2)
+problem_types = {
+    "1": "new_snow",
+    "2": "wind_slab",
+    "3": "persistent_weak_layers",
+    "4": "wet_snow",
+    "5": "gliding_snow",
+    "6": "no_distinct_avalanche_problem",
+}
 
 fr_regions = [
     "FR-01",

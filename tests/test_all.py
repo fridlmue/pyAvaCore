@@ -230,6 +230,19 @@ class TestAll(SnowTest):
         root = ET.fromstring(xml.encode("utf-8"))
         return avacore.processor_FR.Processor().parse_xml("FR", root)[0]
 
+    def test_FR_problems(self):
+        bulletin = self._parse_FR(
+            ("<STABILITE>", '<STABILITE><SitAvalTyp SAT1="2" SAT2="4"/>'),
+            ("(?s)<RESUME>.*?</RESUME>", "<RESUME>Plaques</RESUME>"),
+        )
+        self.assertEqual(
+            ["wind_slab", "wet_snow"],
+            [p.problemType for p in bulletin.avalancheProblems],
+        )
+        # the summary is kept in addition to the text
+        self.assertEqual("Plaques", bulletin.avalancheActivity.highlights)
+        self.assertTrue(bulletin.avalancheActivity.comment)
+
     def test_FR_later_danger_ratings(self):
         # only the lower part increases during the day
         bulletin = self._parse_FR(
