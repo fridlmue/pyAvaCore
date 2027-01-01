@@ -1,0 +1,13 @@
+{
+  "maxDangerRatings": {
+    "ES-NA": 2,
+    "ES-NA:am": 2,
+    "ES-NA:high": 2,
+    "ES-NA:high:am": 2,
+    "ES-NA:high:pm": 2,
+    "ES-NA:low": 2,
+    "ES-NA:low:am": 2,
+    "ES-NA:low:pm": 2,
+    "ES-NA:pm": 2
+  }
+}

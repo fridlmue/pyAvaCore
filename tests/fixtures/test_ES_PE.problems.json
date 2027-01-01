@@ -1,0 +1,34 @@
+{
+  "avalancheProblems": {
+    "ES-PE": [
+      "wet_snow",
+      "wind_slab"
+    ],
+    "ES-PE:am": [
+      "wet_snow",
+      "wind_slab"
+    ],
+    "ES-PE:high": [
+      "wind_slab"
+    ],
+    "ES-PE:high:am": [
+      "wind_slab"
+    ],
+    "ES-PE:high:pm": [
+      "wind_slab"
+    ],
+    "ES-PE:low": [
+      "wet_snow"
+    ],
+    "ES-PE:low:am": [
+      "wet_snow"
+    ],
+    "ES-PE:low:pm": [
+      "wet_snow"
+    ],
+    "ES-PE:pm": [
+      "wet_snow",
+      "wind_slab"
+    ]
+  }
+}

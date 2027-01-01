@@ -402,7 +402,7 @@
         "name": "AEMET",
         "url": {
           "es": "https://www.aemet.es/es/eltiempo/prediccion/montana/boletin_peligro_aludes",
-          "api": "http://www.aemet.es/xml/montana/p18tarn1.xml",
+          "api": "https://www.aemet.es/documentos/es/eltiempo/prediccion/montana/boletin_peligro_aludes/BPA_{micro_region}.pdf",
           "mail": "mailto:gsanza@aemet.es",
           "twitter": "https://twitter.com/AEMET_Esp",
           "youtube": "https://www.youtube.com/channel/UCd-ceYPisAtCmmoZa26I-5g/feed"
