@@ -25,6 +25,7 @@ import avacore.processor_RO
 import avacore.processor_SE
 import avacore.processor_UA
 import avacore.processor_GB
+from avacore.pyAvaCore import BulletinProvider
 from avacore.png import png
 
 
@@ -311,13 +312,44 @@ class TestAll(SnowTest):
 
     def test_IS(self):
         processor = avacore.processor_IS.Processor()
-        self._test_processor(processor, "IS")
+        bulletins = self._test_processor(processor, "IS")
+        # one bulletin per day within validFrom and validTo
+        self.assertEqual(
+            ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"],
+            sorted(d.isoformat() for d in bulletins.main_dates()),
+        )
+
+    def test_IS_danger_changes(self):
+        forecast = json.loads(self._json.with_name("test_IS.json").read_text("utf-8"))[
+            0
+        ]
+        days = ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
+        dangers = ["Stable", "Poor", "NoForecast", "Unstable"]
+        forecast["dangers"] = {f"{d}T00:00:00": v for d, v in zip(days, dangers)}
+        with self.assertLogs(level="WARNING"):
+            bulletins = avacore.processor_IS.Processor().parse_json("IS", [forecast])
+        self.assertEqual(
+            {"2026-12-30": "low", "2026-12-31": "high", "2027-01-02": "very_high"},
+            {
+                b.main_date().isoformat(): b.dangerRatings[0].mainValue
+                for b in bulletins.bulletins
+            },
+        )
 
     def test_IS_off_season(self):
         processor = avacore.processor_IS.Processor()
+        processor.url = BulletinProvider.get("IS", lang="en").url
+        urls = []
+
+        def fetch_url(url, headers):
+            urls.append(url)
+            return ""  # HTTP 204
+
+        processor._fetch_url = fetch_url
         with self.assertLogs(level="WARNING"):
-            bulletins = processor.parse_xml_file("IS", self._xml)
+            bulletins = processor.process_bulletin("IS")
         self.assertEqual([], bulletins.bulletins)
+        self.assertEqual(5, len(set(urls)))
 
     def test_IT_Livigno(self):
         processor = avacore.processor_IT_Livigno.Processor()
