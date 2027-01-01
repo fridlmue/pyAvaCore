@@ -13,6 +13,7 @@ You should have received a copy of the GNU General Public License
 along with pyAvaCore. If not, see <http://www.gnu.org/licenses/>.
 """
 
+import copy
 from datetime import datetime
 from urllib.error import HTTPError
 from urllib.request import urlopen, Request
@@ -210,7 +211,8 @@ class Processor(XmlProcessor):
                     danger_rating_pm.elevation.auto_select(risque.attrib.get("LOC1"))
                     pm_danger_ratings.append(danger_rating_pm)
                 else:
-                    pm_danger_ratings.append(am_danger_ratings[0])
+                    # copy, since validTimePeriod is changed below
+                    pm_danger_ratings.append(copy.copy(am_danger_ratings[0]))
                 if not risque.attrib.get("EVOLURISQUE2") == "":
                     pm_available = True
                     danger_rating_pm2 = DangerRating(aspects=danger_rating_pre.aspects)
@@ -220,7 +222,7 @@ class Processor(XmlProcessor):
                     danger_rating_pm2.elevation.auto_select(risque.attrib.get("LOC2"))
                     pm_danger_ratings.append(danger_rating_pm2)
                 elif len(am_danger_ratings) > 1:
-                    pm_danger_ratings.append(am_danger_ratings[1])
+                    pm_danger_ratings.append(copy.copy(am_danger_ratings[1]))
 
         report.bulletinID = (
             report.regions[0].regionID + "_" + str(report.publicationTime.isoformat())

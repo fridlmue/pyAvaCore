@@ -2,7 +2,9 @@ import copy
 import datetime
 import json
 import io
+import re
 from unittest import mock
+import xml.etree.ElementTree as ET
 from urllib.error import HTTPError
 from tests import SnowTest
 from avacore.avabulletin import Elevation
@@ -219,6 +221,36 @@ class TestAll(SnowTest):
     def test_FR(self):
         processor = avacore.processor_FR.Processor()
         self._test_processor(processor, "FR")
+
+    def _parse_FR(self, *replacements):
+        xml = self._fixture("xml").with_name("test_FR.xml").read_text(encoding="utf-8")
+        for pattern, replacement in replacements:
+            xml, count = re.subn(pattern, replacement, xml, count=1)
+            self.assertEqual(1, count)
+        root = ET.fromstring(xml.encode("utf-8"))
+        return avacore.processor_FR.Processor().parse_xml("FR", root)[0]
+
+    def test_FR_later_danger_ratings(self):
+        # only the lower part increases during the day
+        bulletin = self._parse_FR(
+            (
+                "<RISQUE [^>]*>",
+                '<RISQUE RISQUE1="2" EVOLURISQUE1="3" LOC1="&lt;1800" ALTITUDE="1800" '
+                'RISQUE2="3" EVOLURISQUE2="" LOC2="&gt;1800" />',
+            )
+        )
+        self.assertEqual(
+            [
+                ("earlier", "<1800", "moderate"),
+                ("earlier", ">1800", "considerable"),
+                ("later", "<1800", "considerable"),
+                ("later", ">1800", "considerable"),
+            ],
+            [
+                (r.validTimePeriod, r.elevation.toString(), r.mainValue)
+                for r in bulletin.dangerRatings
+            ],
+        )
 
     def test_FR_skips_missing_massifs(self):
         xml = (self._fixture("xml").parent / "test_FR.xml").read_text(encoding="utf-8")
